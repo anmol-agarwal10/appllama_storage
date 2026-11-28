@@ -19977,6 +19977,602 @@
     ]
   },
   {
+    "id": "1137406490",
+    "slug": "weather-pro-radar-alerts",
+    "name": "Weather Pro · Radar Alerts",
+    "subtitle": "Forecast, Rain & Storm Alerts",
+    "publisher": "",
+    "icon": "apps/weather-pro-radar-alerts/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$70K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.6",
+    "ratings_count": "262K",
+    "rank": "#1",
+    "total_screens": 32,
+    "stills_count": 31,
+    "videos_count": 1,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/weather-pro-radar-alerts/5d14f68d2750e69623fd2b80dca38815504a0c8f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/weather-pro-radar-alerts/5e5d8e81ced23c02ac3c66645f26562574a0d31d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/weather-pro-radar-alerts/fe3a5dce7fcb945342ae8ed05c28ab70effffc46.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 04",
+            "src": "apps/weather-pro-radar-alerts/55354d562626b01e4b77a41dbed5f98dd61bdd50.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 05",
+            "src": "apps/weather-pro-radar-alerts/08b058fad30ae2a741c4f4d76f2118e6ef95b752.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/weather-pro-radar-alerts/40246e1b6d69ae8ac65ed80de74d33cf8a45d6db.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/weather-pro-radar-alerts/3b952ceea9bbf75b2d62ae644ac1d83ff5110c3e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/weather-pro-radar-alerts/f9f3b0d1b56bc8b16d1cb4d1f861bdd20343a8e6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/weather-pro-radar-alerts/02be6dda8269239ce98ae67cab5a75d79b444844.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/weather-pro-radar-alerts/f0f37b3c68f1b60f511028fa75328af458a118ef.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/weather-pro-radar-alerts/f0404c86c28397f156e4b54bd7849625554fd67d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/weather-pro-radar-alerts/fa3f23de5e21cab6f196162213952f9e8b4cb7ff.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/weather-pro-radar-alerts/393dd62b184955a882558715a501fc10996ac60e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/weather-pro-radar-alerts/6e9f7c78c67cb3795476b213316d6150d81402e9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/weather-pro-radar-alerts/5b6e65c5a858da56abee14c6800c37a4bdce29da.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/weather-pro-radar-alerts/192386c42f6c2cc6d468b908c36c3b185f6c816a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/weather-pro-radar-alerts/66f5d73543184c7fa2ed864fec5775824fb9857b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/weather-pro-radar-alerts/4ad5a10af9307857f833b623353cfc275bbc7adf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/weather-pro-radar-alerts/fc6a5d791cb4d53b3c97c3633f2b0f7d6905b8a2.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 20",
+            "src": "apps/weather-pro-radar-alerts/a1ce0950c93d8a0214857810470d9a75a7ec7525.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/weather-pro-radar-alerts/01047e4ae02e06160f4469d24d0ad71fbc86de20.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 22",
+            "src": "apps/weather-pro-radar-alerts/aa7118a0d49d7cd876cf7d7c853b8e7abd953a44.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/weather-pro-radar-alerts/a16c4e40714c662d701adec9c58abedf053e4b8c.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/weather-pro-radar-alerts/90355ceda85ce60054d496c253729dbda0869a96.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/weather-pro-radar-alerts/f4f62e8a89bb591456062412f3e61ab83fc4ee8e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/weather-pro-radar-alerts/87040296131f2a1c95fc9469460456278810e97c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/weather-pro-radar-alerts/7a0644c8535db497dbec4a5d23979617022fbfe5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/weather-pro-radar-alerts/8c547d448788711f5a0cda441f11009839e5ea42.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/weather-pro-radar-alerts/9121952042c8297db49ba411c12a7fc5dc25cc15.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/weather-pro-radar-alerts/f1fa3be64e8a151796108cf29c617f577b220e98.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/weather-pro-radar-alerts/314a14afa75e8879298115c5ac9cf4e004f1ee80.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/weather-pro-radar-alerts/80268cb1998ebc9cae90f0f66b1640c106d596db.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1187285712",
+    "slug": "weekly-planner-diary-notes",
+    "name": "Weekly Planner - Diary, Notes",
+    "subtitle": "Visual calendar & to do list",
+    "publisher": "",
+    "icon": "apps/weekly-planner-diary-notes/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$20K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.7",
+    "ratings_count": "15.7K",
+    "rank": "#1",
+    "total_screens": 66,
+    "stills_count": 63,
+    "videos_count": 3,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/weekly-planner-diary-notes/895246ed6a5a0f0ffae1bd5ccc30882ac070d821.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/weekly-planner-diary-notes/3b8884cc86edc9d387391c5aa615a45c1c7d11aa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/weekly-planner-diary-notes/d89634027c40e8734887976119bf69dd99ab9195.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/weekly-planner-diary-notes/9ba7a03a865ff34f5e9dea9846f7676018479a31.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/weekly-planner-diary-notes/4057e4f3ca9d17b47c72a1d3c5fc1b2ed4a976ea.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/weekly-planner-diary-notes/d22737d00b09a63ccf7b75662a7fccb1d5a93480.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/weekly-planner-diary-notes/0e65d3b36b896d6e94830bce5d1e08fdf4658e40.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/weekly-planner-diary-notes/7bbf33d8282d8ddc7a20e7bcc312e23c32b088e1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/weekly-planner-diary-notes/cecc2173671771ae7615a57fc6db726ec9d5615d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/weekly-planner-diary-notes/e44f1fa7b2e8cf84b3eb241ff05766cc2494dc5e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/weekly-planner-diary-notes/4ed2f029bb375f602f3a40604c6d9ae4bf05a806.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/weekly-planner-diary-notes/888ec135a688b9fb8dfb412ef5a3066b0d411644.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/weekly-planner-diary-notes/6376ebac1adc59023f360a25628b397ece2bd851.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/weekly-planner-diary-notes/ab228ea125b5a26431c2b24574b04702b6532f3b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/weekly-planner-diary-notes/429dc36d5627b4f5534a7edd0901275916b967c7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/weekly-planner-diary-notes/99a4b6913a279258392c0643a27e9e41e2553c60.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/weekly-planner-diary-notes/c588c57caa8cdcc4467be9039db626f104755801.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/weekly-planner-diary-notes/5a1657b0f6a52a24244468433b5cc8fb20306d09.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/weekly-planner-diary-notes/da04a177c289b5b489176d999daa8e539084a85f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/weekly-planner-diary-notes/c5ac49498586f15f827ac3122a6a61ce787215b5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/weekly-planner-diary-notes/9842564a7f66017970b5d29d78207e2fcd9b1166.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/weekly-planner-diary-notes/6c79869975afdf97f5e02f6eab41c07391656218.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/weekly-planner-diary-notes/69ce25f43b3bb25331f45e89951054930b0b899e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/weekly-planner-diary-notes/53c46f419670be3003d413ddbc0e037920ca709f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/weekly-planner-diary-notes/cac5dcaa60fbd9805bd2778767ab62873657e9ad.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/weekly-planner-diary-notes/3db16f8b01c4628042bb2a24aa7c53139fa93531.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/weekly-planner-diary-notes/556a331c8937babadaebd65902eab0a8a8fc8d92.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/weekly-planner-diary-notes/080517c3bc99c8dcec3a4e19c7c86bd1aa2c39ea.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/weekly-planner-diary-notes/e655aa3a8290a60882e15e18793c4e9429246e47.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/weekly-planner-diary-notes/22516d2f1725176400d7da9a5a02aa637f2c99a5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/weekly-planner-diary-notes/67dcab5e7194fd2f220e039a1a12b4f8b8112f76.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/weekly-planner-diary-notes/24b8f89d66c387b8a47c8af8f123068e8e8d1079.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/weekly-planner-diary-notes/f20f7f3f7ab7a1f9caf66e652380b5fad77be7bb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/weekly-planner-diary-notes/235560516a9b9adce64bfb47fc7d0fb2d232a3a9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/weekly-planner-diary-notes/b16d0289ccf31ebaa95e3a1bc88bb4a7c7b9b6d5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/weekly-planner-diary-notes/c56c8c33af61ecf18a2a3a96ce20087f50026597.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/weekly-planner-diary-notes/29a11750bb52060a03085c4b064b53844f2db24c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/weekly-planner-diary-notes/39c40c64b99bb3c110d54423197fb735f19f2874.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/weekly-planner-diary-notes/eecac27e38747a248053640eee81b46c530e387e.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 40",
+            "src": "apps/weekly-planner-diary-notes/16277aee5d4ab905f20e758760368ca81394f9d7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/weekly-planner-diary-notes/00d7e95ca7f06b1d4a409be73ca2b84fdd769941.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/weekly-planner-diary-notes/d411284e033c935b761f30622c5f03e55d0a90cf.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 43",
+            "src": "apps/weekly-planner-diary-notes/3d7dde504fbc11d47b7c7621ec4a92a6dc9fad51.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/weekly-planner-diary-notes/9c7db8ea30527066a49e7a83735c4560d3b90a36.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/weekly-planner-diary-notes/9867559694d13cce39ad53389a78cf05382eb12c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/weekly-planner-diary-notes/0bab40b41e0f67c5d0226562764061da31f2abdc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/weekly-planner-diary-notes/45b95f915263cac4730b1b743a7da0b79821cdea.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/weekly-planner-diary-notes/66cc5c01879fb313a5e28e34ae5565958f4ece0a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/weekly-planner-diary-notes/5b6314afaab910ddfebf522ac271f001c398b27a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/weekly-planner-diary-notes/fb9ddf596fcea8ebeef2c03c2a488ab0e55d0a76.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/weekly-planner-diary-notes/dba27a5541154ae41343049e28d943041a6b2943.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/weekly-planner-diary-notes/faae74c427c87062dfe9e9f9929dfd6c43518cf6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/weekly-planner-diary-notes/8a8d21220d44a61c69a507929ffa95356c5cea04.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/weekly-planner-diary-notes/84847837e82b200dcc62e9c196df895ab7811ca1.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/weekly-planner-diary-notes/5229fcec21c413a8e1bade6b00d5902f91f3f4b6.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/weekly-planner-diary-notes/f46a847de6c1bd7103b7a8c5065c6695f6aa9a80.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/weekly-planner-diary-notes/7d710e351dd013c8e8d3910c83d42a55f38d54a1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/weekly-planner-diary-notes/3c9c446e4248833e01393c372b2268c4c9913fdf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/weekly-planner-diary-notes/08f185337f361ac4803ef42ba8376d6ec28f25bc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/weekly-planner-diary-notes/0d5cf1dc7fbe659e6d234526e65eedb8a7cfdf2e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/weekly-planner-diary-notes/54488f9d8ef852f9a32642640672d26b7a90beab.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 62",
+            "src": "apps/weekly-planner-diary-notes/baeab6ac7079ea9e92a7b961cdaa7fd41bcdffe5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/weekly-planner-diary-notes/c2c4e1165e98d783f3243e4f4d76afa8654128ad.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 64",
+            "src": "apps/weekly-planner-diary-notes/0f1ca3f92ce31432b7e3ad594f532681951e0bf2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 65",
+            "src": "apps/weekly-planner-diary-notes/4b58a2d5b62977b9ce5d8ece24f084c5c7f97c9f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 66",
+            "src": "apps/weekly-planner-diary-notes/74468e6e40114673c3e8ec8cda7b3e7026e70091.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "202611101538",
     "slug": "whispy-ai-create-your-story",
     "name": "Whispy AI: Create Your Story",
