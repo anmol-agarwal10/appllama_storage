@@ -8461,6 +8461,544 @@
     ]
   },
   {
+    "id": "6754113879",
+    "slug": "gloabi-your-ai-not-theirs",
+    "name": "Gloabi - Your AI, Not Theirs",
+    "subtitle": "Your Own Personal AI & Network",
+    "publisher": "",
+    "icon": "apps/gloabi-your-ai-not-theirs/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$24.99",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "5",
+    "ratings_count": "6",
+    "rank": "#1",
+    "total_screens": 97,
+    "stills_count": 94,
+    "videos_count": 3,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/gloabi-your-ai-not-theirs/69a72cdef72a0a6206559c5a0d30bf892b3d8d9f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/gloabi-your-ai-not-theirs/ddc2aab2442f9352f525f72b6de49f669f5270f6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/gloabi-your-ai-not-theirs/4660e4ff3a4b97eccb743a6cec811c663ffe45b7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/gloabi-your-ai-not-theirs/fc3de1b7eca34dd5eade7c9d7f7aea88e6912f51.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/gloabi-your-ai-not-theirs/aebbc9c546e09be10862a03cf171cf4528991609.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/gloabi-your-ai-not-theirs/d39f665e8d10769698c7a73347b82db3df5fad9f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/gloabi-your-ai-not-theirs/4b6dc883d4a9dded10bb925e8a7b9508f8be86d4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/gloabi-your-ai-not-theirs/d2d4b209c4da3830fce76827da2dbdbf68cccf20.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/gloabi-your-ai-not-theirs/f0a136c33a7be76d251b88ed22946b4d99725da1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/gloabi-your-ai-not-theirs/bd53d29f97ef19234ac16f1f7d2e49416b431f99.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/gloabi-your-ai-not-theirs/e6afd2f69b9d1c8f678626e1cbaa1a5c54f74cbd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/gloabi-your-ai-not-theirs/b5660950c157bc3465f85ae3f867a998957b8907.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/gloabi-your-ai-not-theirs/a3a4782da249681a9b5f764432c91c8c50b81745.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/gloabi-your-ai-not-theirs/4a966279aee30b777a2d450b6d9c45e4ef7ae3b4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/gloabi-your-ai-not-theirs/7d84c8b11dc2998f62d8f842c2e9ae0290e74ae7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/gloabi-your-ai-not-theirs/a80cd1b5afc1fbbd7b1916e3bf8947bdb52ad450.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/gloabi-your-ai-not-theirs/068ad2aefcbfa52d6846dd7e217f24ea71c9636d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/gloabi-your-ai-not-theirs/c22c5c36566ed02009142d80eed4378f04553c65.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/gloabi-your-ai-not-theirs/1baa49e2c607d31c03c0b9319d3d5b2c2dad4128.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/gloabi-your-ai-not-theirs/e2e413b576de845b5fcf0d10216abd35accf3e63.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/gloabi-your-ai-not-theirs/40f497127860c628723e1977db9d942c1d80c516.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/gloabi-your-ai-not-theirs/e14bad59f6cb937370ff2ee599833a6d7ff98b3f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/gloabi-your-ai-not-theirs/6622c82729c17ec906ea766c28d5303ab5028f19.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/gloabi-your-ai-not-theirs/6439d9c23d95cfc221f340d326dad61355ae9acb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/gloabi-your-ai-not-theirs/ba2a61a2a307d19d38985ba5f71103146f405914.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/gloabi-your-ai-not-theirs/c01742c670be8d8c0c57fb41287b222a02579cd6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/gloabi-your-ai-not-theirs/ce7d0f5588f4b114bd16b3cbd8ad57bb4a7f8f0c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/gloabi-your-ai-not-theirs/89275103313bbfb43e10e4c27f439457e422d4cc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/gloabi-your-ai-not-theirs/22ed5366d63686c91d7a55523e6bc1a03dd240e2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/gloabi-your-ai-not-theirs/5f8e0aa18b44a6e6eca810b20b4132c2ef632fe8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/gloabi-your-ai-not-theirs/a5069741c8a61bf46a58ab9487af1886fe9421aa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/gloabi-your-ai-not-theirs/6c92a5acf3b8e0976d2973cce51b804605870349.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/gloabi-your-ai-not-theirs/dd0499b7cc732b1ba36e7f3edbdcaddd655068ab.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/gloabi-your-ai-not-theirs/9492cd8ea750685bdd2024490ba5bd291a7de56e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/gloabi-your-ai-not-theirs/1cc8e27e7570a5e6b87aa857755accfe1a4715c6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/gloabi-your-ai-not-theirs/dc746a051d6999a71d8cc7e6dbf1c7ffef3f33a6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/gloabi-your-ai-not-theirs/ef9135a044cdc4920a0dd0ec55c206fa170a9095.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/gloabi-your-ai-not-theirs/1e9cf5d7eb82bc4b6fe91c24ac224933b6f9484d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/gloabi-your-ai-not-theirs/f6e79a83f873068df73eb931431259f0796d9bb5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/gloabi-your-ai-not-theirs/865836a62b3adbc1be8e06277237ac5b81a1ff6c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/gloabi-your-ai-not-theirs/b892e188a977d4b858a9ee73d2fef2fa30b52d4c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/gloabi-your-ai-not-theirs/a091b64c1ade10f9bf3951e96bd5f129fb9b9a6c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/gloabi-your-ai-not-theirs/95c6d99c3d8056e2abbc2cbc9c68c0db72296a69.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/gloabi-your-ai-not-theirs/07965283e154f50729818139c4a35bcb931fe573.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/gloabi-your-ai-not-theirs/60c1f6cf81ab2f1bf6d91d72847c3b2b0c0b9474.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/gloabi-your-ai-not-theirs/0fa4f5a4e9848f6a26dee5262b12daf33f4ef435.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/gloabi-your-ai-not-theirs/a3730a1263f54764ee611e5bf446465d2d5e1891.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/gloabi-your-ai-not-theirs/06335316c48aaaa1c0676ea0f6ed6bed1998ad40.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/gloabi-your-ai-not-theirs/05fb89173e0520cc14f3528ff2ae0845406cc1a5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/gloabi-your-ai-not-theirs/01dca22aad419e6bc1524406f9f28a1c35a31af6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/gloabi-your-ai-not-theirs/a4dc134e9f549860a2a31874b7c4e6a5b59aec12.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/gloabi-your-ai-not-theirs/bc492c7a0f1c794fc08f1f0ff32521dddd5f099f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/gloabi-your-ai-not-theirs/7c1c0a0e0c4ccde3b665b518006f2141b878b24d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/gloabi-your-ai-not-theirs/7def0dd1cc8480a8ce94ef800daa5c196670f43a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/gloabi-your-ai-not-theirs/585edb5645d19f848cb8737b536cbebac12dabd0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/gloabi-your-ai-not-theirs/9ce49fb58323b9f7ca7171f65ca1b563db7ba4b3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/gloabi-your-ai-not-theirs/3ee99b4be79fd2f7c1dc517a0fe7ff1e30c008b5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/gloabi-your-ai-not-theirs/fd78e68827ba9f968d8d3add0622fb644996d50a.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 59",
+            "src": "apps/gloabi-your-ai-not-theirs/632a005427258d94674d9b4c62c9f0ee3b652667.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/gloabi-your-ai-not-theirs/f95f41996c7ebe85d648d4edcd55f0c544ccb729.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/gloabi-your-ai-not-theirs/38e93c888833257efe4cf5aa75f78dbf2b97c96a.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 62",
+            "src": "apps/gloabi-your-ai-not-theirs/92431fe47af37fb6174c36e1b9ec38ee55b9b291.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/gloabi-your-ai-not-theirs/1cfebb15eb5d2bd2bf8930fff282bf6349247437.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 64",
+            "src": "apps/gloabi-your-ai-not-theirs/4745f6b73d5cde08e79c35e6972686a78fe01d43.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 65",
+            "src": "apps/gloabi-your-ai-not-theirs/ed8917bcbab648728fb12e4140e7516e7a1d9e91.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 66",
+            "src": "apps/gloabi-your-ai-not-theirs/a6412a668f57c456ce14ad366df85e74c330d2db.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 67",
+            "src": "apps/gloabi-your-ai-not-theirs/624fb991825ee75e0ac6275a720c2df9d8ba98e4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 68",
+            "src": "apps/gloabi-your-ai-not-theirs/875edeccb71a7a1ee1b0436abc825f183fc9594d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 69",
+            "src": "apps/gloabi-your-ai-not-theirs/ada3803b107c9569ac7be48f8b6a0f2f78538e00.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 70",
+            "src": "apps/gloabi-your-ai-not-theirs/a76e68e11a7c9df1c1088cc3ad366d11b52bb0b2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 71",
+            "src": "apps/gloabi-your-ai-not-theirs/a8aa28772d6dfe11c6320cf7d8f2562af7fcce84.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 72",
+            "src": "apps/gloabi-your-ai-not-theirs/84313e8d684400fc2c924fc3fe02db4e963496ab.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 73",
+            "src": "apps/gloabi-your-ai-not-theirs/6b0a6e5bb242b42086ff75b66d102830c0e294be.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 74",
+            "src": "apps/gloabi-your-ai-not-theirs/1da212bf098b3824ee7744a3af70d491569e911e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 75",
+            "src": "apps/gloabi-your-ai-not-theirs/9375d4b1fb054cde1c586c277ef8ed41c750f501.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 76",
+            "src": "apps/gloabi-your-ai-not-theirs/5dd6fad8158e32a7f80261c736abbaf1e4a5fd3e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 77",
+            "src": "apps/gloabi-your-ai-not-theirs/0c5f4d9bb2286d055b9664afd6614c62960fe582.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 78",
+            "src": "apps/gloabi-your-ai-not-theirs/c4d50c04d1e57b45b7c0fc8129624c14b3d7c7e6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 79",
+            "src": "apps/gloabi-your-ai-not-theirs/93de21666bc93e00b75e00964564d9e6df80954a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 80",
+            "src": "apps/gloabi-your-ai-not-theirs/3d2b8b36a5c9cd449a41163fdb81c7424251547d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 81",
+            "src": "apps/gloabi-your-ai-not-theirs/c98e413544cb31522c182f86590718bef73388dc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 82",
+            "src": "apps/gloabi-your-ai-not-theirs/e7498a82aa613f1ebc8bef6cccceb1121019cfca.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 83",
+            "src": "apps/gloabi-your-ai-not-theirs/4fed3cbadada00ad0bef01be05c8c10dea6e6d35.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 84",
+            "src": "apps/gloabi-your-ai-not-theirs/7d400da5091d7eef6da7ae623b648ac2c784fefb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 85",
+            "src": "apps/gloabi-your-ai-not-theirs/b38a45db0bea2048aad807b894c97850baaa7881.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 86",
+            "src": "apps/gloabi-your-ai-not-theirs/59ef40750c9d2c6fd060184e1495483e31690d82.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 87",
+            "src": "apps/gloabi-your-ai-not-theirs/ae82be8a0295c0f885ed20b5cc386ab5b94f7dd7.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 88",
+            "src": "apps/gloabi-your-ai-not-theirs/b50f7dd0f13653cf9400d763f22c67e3905b8dab.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 89",
+            "src": "apps/gloabi-your-ai-not-theirs/b7ae225a0d1b2a5f641307668f2efcb0869ca9d9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 90",
+            "src": "apps/gloabi-your-ai-not-theirs/81d632984ce38b986c4c5c32c982b4e2a69c0c7a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 91",
+            "src": "apps/gloabi-your-ai-not-theirs/fd8f4db5b582139fcbfd914f65ce3968642a9e45.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 92",
+            "src": "apps/gloabi-your-ai-not-theirs/02b6cfedec3d03fa4dba91366087c97850aae78d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 93",
+            "src": "apps/gloabi-your-ai-not-theirs/3e3402cbf113610559891825503a1ac515c26bf5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 94",
+            "src": "apps/gloabi-your-ai-not-theirs/affb27f77970f201df0e672fd650e9803e08d26a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 95",
+            "src": "apps/gloabi-your-ai-not-theirs/2d3f9937a0524ced4aecb07ec122a19b8b941453.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 96",
+            "src": "apps/gloabi-your-ai-not-theirs/b4b35cbc2ea19454e30afc0f0387ab251bad6bab.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 97",
+            "src": "apps/gloabi-your-ai-not-theirs/76a1ea83a06e0094ecfb011ecfc5e21329652921.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "202611101538",
     "slug": "glow-diet-coach-meal-plans",
     "name": "Glow: Diet Coach & Meal Plans",
