@@ -9386,6 +9386,344 @@ window.APP_DATA = [
     ]
   },
   {
+    "id": "838981369",
+    "slug": "guitar-tuner-easy-tune-chords",
+    "name": "Guitar Tuner Easy tune chords",
+    "subtitle": "Acoustic ukulele,electric bass",
+    "publisher": "",
+    "icon": "apps/guitar-tuner-easy-tune-chords/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$20K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.6",
+    "ratings_count": "46K",
+    "rank": "#1",
+    "total_screens": 57,
+    "stills_count": 55,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/guitar-tuner-easy-tune-chords/6c8775ce6b51093abcf1444e9e5f28dd36c3897f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/guitar-tuner-easy-tune-chords/1b57ae47c33fd43ab3e5656c2a5767395a586fa6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/guitar-tuner-easy-tune-chords/a75f3c43f7dc76c437d866bf65a6785c7cef9262.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/guitar-tuner-easy-tune-chords/a251c909b4529642febca1379459ab59aa1c1cb4.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/guitar-tuner-easy-tune-chords/9e25300e4481735a064eb36d8766f4e2875072b8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/guitar-tuner-easy-tune-chords/3f413010bb63ed5cf709077a7a166d25b546777b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/guitar-tuner-easy-tune-chords/d07dd98637c4436fa090db05027bd181b9f65528.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/guitar-tuner-easy-tune-chords/e03f3fd2cbaa2a000bc4190c7934f9302a48aa18.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/guitar-tuner-easy-tune-chords/d180a2ac0918d305f03b7e1a707583fc6ffc7cea.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/guitar-tuner-easy-tune-chords/e655dfc4c03317291533629bc11d7ffdd8b080a7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/guitar-tuner-easy-tune-chords/628f16c8cd34bbeb73b3c6b86a990cafb3982619.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/guitar-tuner-easy-tune-chords/a5881226c238742e78f7ecfe317edf2b5d907375.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/guitar-tuner-easy-tune-chords/4a3d0312f15738f9f150ff2bd8070810bb634312.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/guitar-tuner-easy-tune-chords/562ab5d5e45a6b63bf399c4f6c8f14460afca39c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/guitar-tuner-easy-tune-chords/9f44dea96321ac6df9befeef9ceb3d821c7c7b94.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/guitar-tuner-easy-tune-chords/a0edca6fd1f09c283d81d711b82e105d983d9161.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/guitar-tuner-easy-tune-chords/61e07c8104c97b0a6e246b0e0110aa6e1f440076.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/guitar-tuner-easy-tune-chords/4765b719ad102579811d7edd673c00c9b4515399.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/guitar-tuner-easy-tune-chords/f5e7dccac3f73687814e16483040ae95eebdd461.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/guitar-tuner-easy-tune-chords/eb2abba675d43a6b3fc1987d444dfc36b9ae0179.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/guitar-tuner-easy-tune-chords/3adae3041769518da1e8178ed3717e0d11d3cf4b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/guitar-tuner-easy-tune-chords/c2fdefc3a221ea44b20e6e4bed5c966b5786ef8b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/guitar-tuner-easy-tune-chords/bbe9318589cb445f0f41fa7df0ea077ba0967e7f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/guitar-tuner-easy-tune-chords/291ad598c0c3ac1b84e6e6f03be0196e33b3e243.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/guitar-tuner-easy-tune-chords/478064a16149b1abf3113f83c58ca045ff33ec44.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/guitar-tuner-easy-tune-chords/eb58a339a67e8cae4237337fd7b01efbdb754d5c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/guitar-tuner-easy-tune-chords/06364908229d1c8c6d2e729d540dbee6eb10f5bd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/guitar-tuner-easy-tune-chords/281ede5be7e868847b75fc724e86f47550b96633.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/guitar-tuner-easy-tune-chords/52afe0818cc0b401fee48e1194dd9c6cb171fcee.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/guitar-tuner-easy-tune-chords/065a0f0e1918f52afb46f7481b3022671d54690a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/guitar-tuner-easy-tune-chords/a0be5d7b8eb757a61ca8c3edf2b5511c206efc99.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/guitar-tuner-easy-tune-chords/254bf14d0b0c2701f382a6c2e1a50dfd59544371.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/guitar-tuner-easy-tune-chords/aa900e160496dd0484f83657b9b6b73fa51e9b0e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/guitar-tuner-easy-tune-chords/80edb676557a51f59e26e399d880d913f25fe92b.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 35",
+            "src": "apps/guitar-tuner-easy-tune-chords/988e96bc9103f0a4274220c82ed8478a375a5b5d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/guitar-tuner-easy-tune-chords/624ae667a53c7202834cef0ae012cca503e885fc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/guitar-tuner-easy-tune-chords/23889600dc322825f2f978f2ff793ad61a14a19c.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 38",
+            "src": "apps/guitar-tuner-easy-tune-chords/f0abc192e77cf1f68fc64c5dd8570841f3525c59.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/guitar-tuner-easy-tune-chords/600896e4e9685e77d1a6b28fff8f643e1942e3ec.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/guitar-tuner-easy-tune-chords/b33b4ff5800f3a12f219e71d451d04dd3b84f4b1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/guitar-tuner-easy-tune-chords/3c4109c4c2b84be7a181143732e6a635c8266471.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/guitar-tuner-easy-tune-chords/71f47e5dbadc3b57ba9b964cb68b10a8349010c9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/guitar-tuner-easy-tune-chords/d1efe816b88991fd1b19434f5575890606f174f2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/guitar-tuner-easy-tune-chords/4156188fc3b5e6856ef68e5401efdf70505d1597.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/guitar-tuner-easy-tune-chords/9467cc379c38bb9126e822be8be5110511cfde86.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/guitar-tuner-easy-tune-chords/fecbe226ac20721640e34f871abb5102ba56e088.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/guitar-tuner-easy-tune-chords/46e5463dc5b7941cf7da73c681a1c8b963f52a64.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/guitar-tuner-easy-tune-chords/4f4aceb33928b43fd62b15969c541d10264635e4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/guitar-tuner-easy-tune-chords/151277ebaa30a8119d3bffe98c383594d60e236a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/guitar-tuner-easy-tune-chords/eb7159e4eae01f0559f7b841f177e43c07076a08.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/guitar-tuner-easy-tune-chords/10cc5d9016eca5d17238089c244d2b9ce3b820f3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/guitar-tuner-easy-tune-chords/a598c7dae0b1fdbf327c0623245e2c40609e3371.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/guitar-tuner-easy-tune-chords/9e0723ac0202b010bcf4cd555c83c9495d8e75b8.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/guitar-tuner-easy-tune-chords/aa2576df847b1f16136a2d78507accb1f783802a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/guitar-tuner-easy-tune-chords/108871eb6bd8d35e6d6e5b34d7ae89d04466d561.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/guitar-tuner-easy-tune-chords/24d3cb0ef5a65850c47ad11a2370bbc967f2d0e5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/guitar-tuner-easy-tune-chords/13f4b3966f24e9060c1fb5abadbe1347128b5ae1.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6471968553",
     "slug": "hunting-game-irl-manhunt",
     "name": "Hunting Game: IRL Manhunt",
