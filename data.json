@@ -12132,6 +12132,274 @@
     ]
   },
   {
+    "id": "1639572325",
+    "slug": "labbet-photo-video-editing",
+    "name": "Labbet: Photo & Video Editing",
+    "subtitle": "Grain, Textures & Film effects",
+    "publisher": "",
+    "icon": "apps/labbet-photo-video-editing/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$65K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.7",
+    "ratings_count": "427",
+    "rank": "#1",
+    "total_screens": 43,
+    "stills_count": 42,
+    "videos_count": 1,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/labbet-photo-video-editing/3f7a66f70b1a2b95f0a3b1194e0ee68a57ac4be5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/labbet-photo-video-editing/1f350b08a44ea1e7948f00b44ca34735599288e8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/labbet-photo-video-editing/b2c3307c879faab5fc03674b3dfecbf51c8096b3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/labbet-photo-video-editing/6ce19e83e0bb60cf58345e91db8e5794da751732.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/labbet-photo-video-editing/1f59a1bdee9944245bb8ffb4513faea189a69ac7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/labbet-photo-video-editing/39236a62eb89bb5883c1e3c098534f785ba16500.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/labbet-photo-video-editing/7fd37f53ff3f64f75835de29adea31d972cc22e6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/labbet-photo-video-editing/325d93fbb9889b40602a14cf95084f6386c07f2d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/labbet-photo-video-editing/38165cad6965b7c3e196b3ef59f31423c5bcc404.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/labbet-photo-video-editing/4d0fc2c25bb5917718d0849e59d705f30d64bd61.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/labbet-photo-video-editing/bad7b542c9ec5f285ee6f72ca8c924f2c60b1fdc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/labbet-photo-video-editing/0de15ed637015b87e7ff30d8dbb8d7655f3d6cd9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/labbet-photo-video-editing/99ec70953ec69f86acaee4828556ad41c0b24c33.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/labbet-photo-video-editing/e5e6a56a6cb925dd0018da8ac534a1f999af38af.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/labbet-photo-video-editing/73f866ec3e4eb8cd31e146925796b2534c548407.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/labbet-photo-video-editing/880bea2dded17dfefcf066e3e81b8793fff35f00.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/labbet-photo-video-editing/5de9ed81dada03614dfc59309ab76fb63e0e195c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/labbet-photo-video-editing/f57cb7836709b433acd615f93bfb5d429e994d38.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/labbet-photo-video-editing/3a2f32d5c70a1a9d9fb4bba7b835ac2a769b7fbd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/labbet-photo-video-editing/12799a4201cc7ec230d0b60118e18cb922ba7dee.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/labbet-photo-video-editing/a56db3eebb16803c2ea06c1f6a603b63d1b09ac9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/labbet-photo-video-editing/a17687238966faf4871c50ef49853e6b840f5f6e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/labbet-photo-video-editing/783d352888fcc1af26aa78f610575b849461e8dd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/labbet-photo-video-editing/98998b9dfe62e5ad0d55b1573c2f872df0ff4f50.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/labbet-photo-video-editing/99c659f980935c322c504084adf082ce8171515a.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 26",
+            "src": "apps/labbet-photo-video-editing/12f1382debb6f783c4ee4712eddd94aee8f5b44f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/labbet-photo-video-editing/5565cdda0de9198f51bc83cf0fb0e326161977d8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/labbet-photo-video-editing/3158fbbcb5df28bea79f2e3b1f405eb13554f9ad.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 29",
+            "src": "apps/labbet-photo-video-editing/24dde0e26d68966fbeef63a3c833e2baeb701a18.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/labbet-photo-video-editing/a224cb261e425e799bdf4cc237c5a5c9c572087a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/labbet-photo-video-editing/99647b795d5cc3891022dfc4ffae1c488ee8d9d6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/labbet-photo-video-editing/d394201ff174cf0ae2f4b841571c95fcb001a767.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/labbet-photo-video-editing/9b9504994b6d82cff2633abc8ba487a98a7eda63.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/labbet-photo-video-editing/3f714682b6bf08d2a70d852d2e5bd5adee203df3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/labbet-photo-video-editing/159e72d8fc2604801abb624fcf156ae5801c4cc5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/labbet-photo-video-editing/242a73bf055975a57c634203a0cd3f1fe147b7bb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/labbet-photo-video-editing/7b49d6fa5532e49487f420f57818fbe9d99805ee.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/labbet-photo-video-editing/d73eb7206734587c82e7024bcd856075f2df2200.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/labbet-photo-video-editing/91df489e09173078568e7e13014080e257e693d0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/labbet-photo-video-editing/49b9aee8238ba0da1c99145c2711d7a16dcaf1c7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/labbet-photo-video-editing/b4ddf76d62b21dcb5238429c025fb5e3534fcee6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/labbet-photo-video-editing/a626a61bb159323a2f9d0a3f12ab0cc1490df771.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/labbet-photo-video-editing/9ee798f545eaa84d3f96b7dae3bf2ef410aca65d.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6758730467",
     "slug": "layla-ai-trip-planner",
     "name": "Layla – AI Trip Planner",
@@ -22631,6 +22899,399 @@
           {
             "title": "Screen 32",
             "src": "apps/weather-pro-radar-alerts/80268cb1998ebc9cae90f0f66b1640c106d596db.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6736407724",
+    "slug": "weatherwise-app",
+    "name": "WeatherWise.app",
+    "subtitle": "Live Super-Res Weather Radar",
+    "publisher": "",
+    "icon": "apps/weatherwise-app/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$100K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.6",
+    "ratings_count": "812",
+    "rank": "#1",
+    "total_screens": 68,
+    "stills_count": 66,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/weatherwise-app/62c49e8d3d10e5b7e8ecda2dff306c09e1a58269.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/weatherwise-app/e07a3f70229d5bfb62a0f82332824acc343e7f90.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/weatherwise-app/514ee57fe95be8cd8d9eba6e9b78a7e87fe5c28d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/weatherwise-app/49a2b750e9b1181900204ea6136c84066b7d83cf.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/weatherwise-app/934190347b93d423583948ed56ee1b75f3d6a6e7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/weatherwise-app/4e358da9bbb109cd4179931bb6fc7b79b14052fe.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/weatherwise-app/625b8e700ebe4e6aae46b5a82c5cb2192a45c9fd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/weatherwise-app/baa296f782cf121a3d4002f54d4e5b7911f4bdbf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/weatherwise-app/acb4b83531c51a390e9c6ebfc1c2fe1daa10e9bd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/weatherwise-app/dc68c624e4420bb14bf4258ebc6fda9d6d514ef9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/weatherwise-app/fed937dbb5d175ee4a3c6f9ec459c8079202e993.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/weatherwise-app/46c699a011549f012e34d268152ddd743fb4bc71.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/weatherwise-app/4b4beb32ff44695c8355e09b15c8753207892fd4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/weatherwise-app/40b5adb88769d41cde15466327612730a84bbde3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/weatherwise-app/c3cabd80b2b046d0608dc7b4d96b5f0b7f1aa26f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/weatherwise-app/6cace5980e8a1e6398f2793aa3b728d5de026348.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/weatherwise-app/a7eed0f8f9dfcc0762778913ed662941faf28f56.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/weatherwise-app/6af07d79a55d6e6fea4e08ffde856be58591e3c7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/weatherwise-app/18bb4cbfcfec01c188ec93a7e32c7a94a01a7cb5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/weatherwise-app/d6e1cc6da07564dc1b67e2badf8ec66b17be35ae.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/weatherwise-app/957985ab82e7c5a954d04bb798fc14abc3e97cfc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/weatherwise-app/e5595b54275c9d75f5e7df86375b9696f03b571f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/weatherwise-app/c692cd6be6b5827ce77bded9e95e2861b3008664.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/weatherwise-app/0a0de47ae16ddb2cb9aa10d33605fb7a89b6ddfc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/weatherwise-app/7cdeb4408e82b45b4d01faf9730824036be1d0bf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/weatherwise-app/6d02b2fac8d1869d626fe710900c250c6049bc67.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/weatherwise-app/83c1c5e4775488afcd9d4df66ff434e64f3a3037.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/weatherwise-app/9a393c7c18aee6a4c9ef9f57d449c0f5c97c52d3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/weatherwise-app/8432a15e83fc0b53f5103238bfd5639cbae02ad9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/weatherwise-app/38b67d6ed4ece9d9e1cfd08a84e2a0193757b661.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/weatherwise-app/d40e679c95557652775ce6e8848dcb6546220a9b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/weatherwise-app/94197415a786a2dd343374910b3b3febc00e5f75.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/weatherwise-app/1e9df7ed240eb09745bc2b68f7b9a4b4337a7125.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/weatherwise-app/9e2528b733abcb57ca8fedab5802d82ab7d61738.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/weatherwise-app/d392b71a407b7abf04053f8fa9e766908ef412db.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/weatherwise-app/0abaca5916f1446bb2c7c8f0baffe61552f5b52f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/weatherwise-app/638b34925248483d9f931192bde1c04f212e96ce.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/weatherwise-app/8fc522d1b4d26b2e6251cc2c631cdde0acccae36.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/weatherwise-app/90046b25ed95db43f9238174f4bcadc0e0bd7dcb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/weatherwise-app/853408641d4b03df54eea643e12c7842c8e8b284.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 41",
+            "src": "apps/weatherwise-app/24d5f4ebb1e6266c528d8187c180e93e8a22c62e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/weatherwise-app/60776974eeeb5bab5c2a34833e23444994a8d28d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/weatherwise-app/85b833b180a449d06e660b584f86250a470fc9a6.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 44",
+            "src": "apps/weatherwise-app/6429a49b83d2f542e36d8c2ddd98f7fff1d434d4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/weatherwise-app/ac7ec0c45a2d2b47718c2d2f38daca9e6c37b8ad.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/weatherwise-app/f9dd450c5382e699e5d65634f2b98f6669a76f29.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/weatherwise-app/b15fe64d5d503d97f7f7c76ee2dfbb4359d67c25.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/weatherwise-app/d73f112d9ec1ae3aab470d8ceb70fbb51330c7d2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/weatherwise-app/d76708cb4242ef843b894af0b9f91b239725ee1c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/weatherwise-app/0f1f2fdd5e3861e4e7e890719958e73d6965481f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/weatherwise-app/4cabc1e75c9ae6663220cea856ab11683a4bf6b6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/weatherwise-app/b2d7bd04ce13e1be91a2416fc6d9a76121d4ad3c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/weatherwise-app/144edd3c6ce21359679af1e1f3faecf3d11bc1a4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/weatherwise-app/65e484bee2ade8cf9055fd82582ea5be4ce53fb5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/weatherwise-app/92d5e8059f1e760901a40b714eb40478b0abcb47.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/weatherwise-app/faeafe9db2638ef4740f28430ab5b49f7e992cbb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/weatherwise-app/8585b4fcef55ddfa43bc895dd34df88a5b7c1463.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/weatherwise-app/8463fae1a02cc0b7d1e236a8f0af4cace8e555e8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/weatherwise-app/82a53c4d13bdb602f200d03665825282b2574775.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/weatherwise-app/71cf4cdc7e0f4dc7407fca56933cee6a3d613fac.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/weatherwise-app/4add9bd4c467e9653c0c84d4a7b8674e38040ba2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 62",
+            "src": "apps/weatherwise-app/b3b0bfefe71604ef140e02bf7323036bf6ba8cb7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/weatherwise-app/30bf38abe9f80f500ef601b6c550c5a603e135da.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 64",
+            "src": "apps/weatherwise-app/66426a939d2c11d32a9cd28d322049567209710f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 65",
+            "src": "apps/weatherwise-app/99286b26c24e86059865e839a32ddcebf911b4c7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 66",
+            "src": "apps/weatherwise-app/e54e2c73466396a0b9466c1dd5777c1d7b377e79.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 67",
+            "src": "apps/weatherwise-app/fdb715f47478893a2e2c3aec7b8829e24a40c6e3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 68",
+            "src": "apps/weatherwise-app/9c89d3bd95dd6873317949a3e7808a82772cf3c4.webp",
             "is_video": false
           }
         ]
