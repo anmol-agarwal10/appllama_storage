@@ -5577,6 +5577,289 @@
     ]
   },
   {
+    "id": "1491200353",
+    "slug": "famio-find-my-family-friends",
+    "name": "Famio: Find My Family, Friends",
+    "subtitle": "Phone locator & GPS tracker",
+    "publisher": "",
+    "icon": "apps/famio-find-my-family-friends/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$75K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.4",
+    "ratings_count": "18K",
+    "rank": "#1",
+    "total_screens": 46,
+    "stills_count": 44,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/famio-find-my-family-friends/158a0ce5970352ff6a4f8e26f52381603068d6ae.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/famio-find-my-family-friends/6793472153495d0f7295741863714540018065a9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/famio-find-my-family-friends/59657306ca1ee7e457be2b5b4ad63261da564d97.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/famio-find-my-family-friends/820c2322c7372167ba7c058e7ba4ab24f060825c.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/famio-find-my-family-friends/d002a2ea79d5f9af5b1acb1a590f0a4d39f39c62.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/famio-find-my-family-friends/fd476b95db345604c9ca09c81c3896040686d50e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/famio-find-my-family-friends/dab0c208838cb488bdf2a1f46c5e18628cc2067e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/famio-find-my-family-friends/89637cd09ba742f44ca69ca56e69406e95e93ce7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/famio-find-my-family-friends/6af3f785e94caae77274bb17bdd93000b30caf91.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/famio-find-my-family-friends/c96cab1efaf363e64abb2ebc8360bff397dc5f9e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/famio-find-my-family-friends/d16ef7f782e9da7c1f10e7ccda660dfba4caee47.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/famio-find-my-family-friends/7caa78c4c8d19732a0278ef12bc2785622a57d0c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/famio-find-my-family-friends/a3573cb9fe8f11e16eef79905f85e5444b8cdb9f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/famio-find-my-family-friends/cc9e7ca69d6f9f13072054fc5836b302b61308ec.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/famio-find-my-family-friends/ed67b54031919869a65621e4e54a9f44531d42fc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/famio-find-my-family-friends/7a303314c7e78697f22fc0ab061a787698d81b80.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/famio-find-my-family-friends/e4ff348db04704b0b59739a2d283a6757d0b43e4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/famio-find-my-family-friends/95da9011b00d13bc6bc60d53042fb9d851fd01db.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/famio-find-my-family-friends/3858e353737423ef492947e3e98f186f52a575f7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/famio-find-my-family-friends/8b43fa97896ab3004d1e6fb1fbd9ddd43fa66f0a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/famio-find-my-family-friends/3baaf0767447b3b606d39756c31770e106c71f65.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/famio-find-my-family-friends/61bb6c163f33b3d1374d7f75b498609c1c17c625.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/famio-find-my-family-friends/7d2dd3c912fa2690a743d3c06ad36c17826832aa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/famio-find-my-family-friends/6e0d2b11b1e4fca13fc83d238864b37b80431c68.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/famio-find-my-family-friends/aa4847a779ffa6bf70cd623ccb3c6d04cd307ee3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/famio-find-my-family-friends/76afaa17ea6a24d82212e7c1287b97b35ab9787c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/famio-find-my-family-friends/404fc63e2416c5f39b15eae4d1b3524603775d58.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 28",
+            "src": "apps/famio-find-my-family-friends/7203f6cd45f439225916a73550a13feae5b016e3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/famio-find-my-family-friends/a9bbbfe5dc565d35d3b0d7b9890d3d4f3e590604.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/famio-find-my-family-friends/6af4a510df33f80b7618b9b76107190f2c4df4be.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 31",
+            "src": "apps/famio-find-my-family-friends/cd8d401e1796e5285813736cebac1dc1e11cf991.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/famio-find-my-family-friends/acd7d93122eafecefe819cf81054b4863828469c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/famio-find-my-family-friends/6b78ead4c312b0015c10f3c6d36d7c63dcfcfe2a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/famio-find-my-family-friends/f01de1ea565a45bacd5d9d75daf13a4ee95e21b1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/famio-find-my-family-friends/10dc6db8cfddc8d30b92eab00922689a843f9e2d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/famio-find-my-family-friends/fb0d8766fd2cc21668c486aa3b8d027b78cb8add.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/famio-find-my-family-friends/88c110921aaa40a999951cf2c7d9cb82ea86f048.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/famio-find-my-family-friends/d7f0cdcd73b394431a640d194ec48a1e635d8fd3.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/famio-find-my-family-friends/4535c945c2e936d3832faf4a8476d5c36532a53d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/famio-find-my-family-friends/00b8075ec66af5fdb3cbf6f171a95fc760270582.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/famio-find-my-family-friends/847e608556d167a46fdf30dd5df7a446f001ab99.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/famio-find-my-family-friends/814828e29d4e6ff145dfaeb0231aa1455ed5fb79.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/famio-find-my-family-friends/7ffff02c003c5f198243a834067012a15add2f51.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/famio-find-my-family-friends/eb6c07f48ffa5428aacfdd014f3348644c726a36.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/famio-find-my-family-friends/1b6fd9f782455d860bf604b315da20ff7cee2684.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/famio-find-my-family-friends/c6f8812d979db5b74f4863f4342df19234a0a265.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "202611101538",
     "slug": "feenko-cancel-subscriptions",
     "name": "Feenko: Cancel Subscriptions",
@@ -8454,6 +8737,534 @@
           {
             "title": "Screen 63",
             "src": "apps/friday-ai-email-writer/6959941a261c841084c5d96f35b52d94c7715af0.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "340917615",
+    "slug": "garmin-pilot",
+    "name": "Garmin Pilot screens, onboarding and paywall",
+    "subtitle": "Plan. File. Fly. Log.",
+    "publisher": "",
+    "icon": "apps/garmin-pilot/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$18K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.7",
+    "ratings_count": "4.2K",
+    "rank": "#1",
+    "total_screens": 95,
+    "stills_count": 93,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/garmin-pilot/a066b40e7c97e2428123438268c24784e3f803a5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/garmin-pilot/41c43cc62c5d1c65604ccb3dcb2de415c8a40b53.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/garmin-pilot/35c78e9aa03a56235982c7d738cfc75072b11adf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/garmin-pilot/8601f7a0400ef9c8f27d5410f869b43a1951526c.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/garmin-pilot/52548851cc6ca897a9179ecb2e40bbf4f561ac00.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/garmin-pilot/f85e81947ec3ce33b283d9c8051d51ef7599903b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/garmin-pilot/0850c99d7187aa20b34d86f007a54ed7548b7938.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/garmin-pilot/91d5bb374d4fe0df97814586edb3d6b901a7ee61.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/garmin-pilot/73fd1bbd77b9cb1633817a40fe0e02e5fb1ce019.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/garmin-pilot/b0602e5cfdf8108eb6531a9cb7814fa0624f5623.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/garmin-pilot/f142eed91770b0da0148e7c6c820f5c40cf9271b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/garmin-pilot/c391a5847e87359d2647fd435d5e6bb14e7e019c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/garmin-pilot/39561a1f20a4b012761b50518dc3383255c3489e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/garmin-pilot/8d39e96f45fb70ab7fa0fb14691352b4045e15b1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/garmin-pilot/b6a3ab85039650f4944d860d950fc62e78c9fe29.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/garmin-pilot/17a32ecfe37ee7f7f9c11039fa9cb1f815fbf2d7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/garmin-pilot/0c713465d413c82e8c9c79c4b9c2f62ef152e817.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/garmin-pilot/abedffccb85142cd7c30cd15b03108a7f0c66816.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/garmin-pilot/c023154e470f30039980871d1837fc90014cae0a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/garmin-pilot/7686c8fac3251cf1222477c565567a754b9d7e2a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/garmin-pilot/f9ede6197fc2f683fc9d6d680720d5671b984ea1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/garmin-pilot/a8232d5ec14f098d6c3b214cc36ac90cfc169ffb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/garmin-pilot/855e4edf5ad409edb1c98fbdb41d4ae42f380b85.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/garmin-pilot/23796a68ed83fd0b5e57fc00df9e7249d23f15ac.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/garmin-pilot/169342f17dd37187a7ee8e98746b85f514fb0859.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/garmin-pilot/19ea50d521272da2c958cc8f3fd8d3726591c9a9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/garmin-pilot/9024bb7e18687b1124c283e416ca3b0d3a79d022.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/garmin-pilot/420cef033eb56ce8d16a8169e343dbf945e3177d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/garmin-pilot/c1f34218e20fd8fa77a25324a9ae05b1b37ed21f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/garmin-pilot/18bb85d46a558e92bf2349d39e12a6abadd2069d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/garmin-pilot/f49f015f94e899e635c580220b18374e1de860f0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/garmin-pilot/142100e20315ed768165bdd591047579fe106274.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/garmin-pilot/46ecb58a90aa3b12cfc4267b51b790dd75892cc6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/garmin-pilot/341b13cfdea2deb23d02626a3cc418041f0f7cf6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/garmin-pilot/3cba70a5a7e808fc2620f467578fc88c08baaa80.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/garmin-pilot/d2518facc18b3c3213520b236b9636bcb39aa641.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/garmin-pilot/010c18a7c739d1e8e7c479b226fff7af03f2f982.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/garmin-pilot/f7f658586d7962330d058ef7fa3f42612439ed7b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/garmin-pilot/534185c211c367b7cc757854201cdbd17321fa2f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/garmin-pilot/2172142e1778e261e0f242ad3bcfa26ad740e0bb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/garmin-pilot/44167ae9c682802d0e6ad888fa7a51638a3fe1b4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/garmin-pilot/3c877c6e55579767015fbcada702614accecf7f8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/garmin-pilot/aeffb430c1157020f2825de60e4bf7b50eeabbbf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/garmin-pilot/1ba192576a9faa173160454186b1bf860269e17c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/garmin-pilot/c69f8e7452aea3acbfca759c543233bb76a09868.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/garmin-pilot/0c67df2369735549d7c056e6d222ae523a223c79.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/garmin-pilot/518db0d858067f285f9dcf5bf54c244d6b2c173c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/garmin-pilot/625355cd68878c042a50cc07148511bcd4a2b936.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/garmin-pilot/17fae139f04dd9fb8db72d9085e74d3a6cf046aa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/garmin-pilot/9d658a0b7f4ba1d8e7c8c92be5b0f444211b2e20.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/garmin-pilot/043901013dc11b3aac46be919dced3b9662f57bc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/garmin-pilot/d46425fe1bac74db4bd949dd59730c8e4fc16609.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/garmin-pilot/e5296e94c8dd9caef48390827244cb1a39303c23.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/garmin-pilot/e10ac5bc6dde29c5747b6dfac8b60ba391a94981.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/garmin-pilot/f8bdcd68d0138c1c8aabfd67c9a130dd4bab27bf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/garmin-pilot/31748ed95cca651a82678add32bee960b3a9f0c8.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 57",
+            "src": "apps/garmin-pilot/66f176a51ebc7438a118f497918740c7576c6fa0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/garmin-pilot/8f55a3b141d19e7aadc56f64dba003ec21faa0fa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/garmin-pilot/517a1b3e5d2e593c6466337e3f3ad0c15a6a97e3.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 60",
+            "src": "apps/garmin-pilot/413a10612638eb09466bc50072bd6c383e508245.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/garmin-pilot/38f160c46a1594500a85f08b788f6fc86d613cdd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 62",
+            "src": "apps/garmin-pilot/c39c3b236d38ff9cdf044e401dcee307bca69331.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/garmin-pilot/57f2d8ae487a508eb85d61094c0d9b6da62cc483.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 64",
+            "src": "apps/garmin-pilot/d88ce1bc85f729bf7b840f3994b711b17359bfe4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 65",
+            "src": "apps/garmin-pilot/7228958979da6c4c1a49ed6e24e9ef11f02f57cc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 66",
+            "src": "apps/garmin-pilot/8d44be53d7bc5d9267e31918e30ed36391083ef8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 67",
+            "src": "apps/garmin-pilot/d49105dde0e27a84d2ab3eefd7d3f323b72f4a2d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 68",
+            "src": "apps/garmin-pilot/47d15419dba6626cf280cad262e92e0ef62be34d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 69",
+            "src": "apps/garmin-pilot/e860b1d541540c612e7f8a5eb6dc1f4a9b29c4a6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 70",
+            "src": "apps/garmin-pilot/13c41912e5c06fccdb4754a3664819c4ca38187f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 71",
+            "src": "apps/garmin-pilot/9c54adc09f8bf56e107bc3c6dff736fb5fc75c91.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 72",
+            "src": "apps/garmin-pilot/c2b9c8407413d846a8fddc41c86a729f716eae52.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 73",
+            "src": "apps/garmin-pilot/8e8177fc10851269cf9d3b6c2ea04bc461082c10.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 74",
+            "src": "apps/garmin-pilot/c633f1f725814b4358437ec5dd74cf78654c310d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 75",
+            "src": "apps/garmin-pilot/7ad26efe854eb68d803215acd668a1dd5e27d7a0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 76",
+            "src": "apps/garmin-pilot/741c048845ed71e80a5e13df3a3e64ee178a4063.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 77",
+            "src": "apps/garmin-pilot/984384bcdf6738e87d5879976d9aba06f5a45973.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 78",
+            "src": "apps/garmin-pilot/9de6de44df0da4f163351cfcfcabdd8e7e59a1ee.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 79",
+            "src": "apps/garmin-pilot/c2878ccac51238c1a8040c55d7713ff7186daa0d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 80",
+            "src": "apps/garmin-pilot/3380297a0afb9b661fdb1c9b969b8ef9b5e4346f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 81",
+            "src": "apps/garmin-pilot/bda64eaf87209b72a8f15afa3cb4dbba59876fa2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 82",
+            "src": "apps/garmin-pilot/0e867f64cbec51ac1157d87b246481a9a9b359ee.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 83",
+            "src": "apps/garmin-pilot/892fa1ca297fa7a7d09ad71b01e652fed935babc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 84",
+            "src": "apps/garmin-pilot/9d63fb88a4874b8cd4ac45a04716c9c950bf1ceb.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 85",
+            "src": "apps/garmin-pilot/4faacfda5ab4cf01d8cdef454572b5524ef0b29a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 86",
+            "src": "apps/garmin-pilot/ecd7ee74a2c65c39327f76ed9d11c37382d99ecd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 87",
+            "src": "apps/garmin-pilot/3fb4c65ebc0c891b22174407144c467e30f9dc28.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 88",
+            "src": "apps/garmin-pilot/f98eff8b7d9c6e8a2b16d7a0c977606c2e754516.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 89",
+            "src": "apps/garmin-pilot/6fe0859b92be32b6b7177280a516c744204eeedb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 90",
+            "src": "apps/garmin-pilot/172a9433bc479246d268d85dbb13230619ac89fa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 91",
+            "src": "apps/garmin-pilot/4a7c18035f784b3e9b9d9775ec5b80b8389fabee.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 92",
+            "src": "apps/garmin-pilot/9da01b679e813f3fb5063eaa8094f5c48c28102c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 93",
+            "src": "apps/garmin-pilot/8556beeba0ea6bd5153297105a27c668883f033f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 94",
+            "src": "apps/garmin-pilot/8fd1af3b9b644ad66d8cf3589bfd06c8d45dbe76.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 95",
+            "src": "apps/garmin-pilot/3cac8b1f70bb8181e10ea118f7cab9d0efc5b358.webp",
             "is_video": false
           }
         ]
