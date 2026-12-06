@@ -10535,6 +10535,304 @@
     ]
   },
   {
+    "id": "1491068090",
+    "slug": "hiit-down-dog",
+    "name": "HIIT | Down Dog",
+    "subtitle": "A new workout every time!",
+    "publisher": "",
+    "icon": "apps/hiit-down-dog/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$20K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.9",
+    "ratings_count": "48.4K",
+    "rank": "#1",
+    "total_screens": 49,
+    "stills_count": 47,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/hiit-down-dog/344744aa2252daf29cfd4f0562ca15e945cafbfe.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/hiit-down-dog/1ac96017bcbb6ed63d9530c1d2c90abe686a35d7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/hiit-down-dog/63907d9f3b4fdcffe95bf7f1792997549c2a3404.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/hiit-down-dog/fd233afd5b238e552f1c8f8af5d0f2bcbf77e6d6.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/hiit-down-dog/72e1d794b28f6467ca796554bc8e6e1f4029d152.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/hiit-down-dog/7806c5e4d7744136345436acd4dfa72b2f3e9d82.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/hiit-down-dog/d9b670ab519918e4d88cd52fe4e1a96f2caedebb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/hiit-down-dog/62eea8a1ec279535da01fb5c9e9c51e14cbee629.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/hiit-down-dog/d5d280adaff8fe614c217dbf1ebb9ca482ee5eb0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/hiit-down-dog/db32e8765ac87aa85a9c8ffd1b0e22a5bfcc2e32.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/hiit-down-dog/9306f07cb32332d9bdb180faed23591a23acfe17.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/hiit-down-dog/4c46d672049bec30ee9be24b62648d1bfb69eb71.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/hiit-down-dog/97e50a892b1d9af7abb934ac30d6018bfded6dfd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/hiit-down-dog/4acfa64f6eb5a6904b21b57e11a9c6746e2d2758.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/hiit-down-dog/9472cd9267617891a8d926ec77df870339ce0402.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/hiit-down-dog/ab34a5d9ec0c1b15fa9267b031476aecb9ac416b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/hiit-down-dog/e86939c7a885b1e8898dd956d8a003810672afdd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/hiit-down-dog/6c905435ad0bca089a912977a4cd3d975153fba3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/hiit-down-dog/ffa2415c853b49ff8dbbf2c75244aaac241d6bba.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/hiit-down-dog/a36545c34d74d020739881677ca3ac1ab1774ce9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/hiit-down-dog/35b3a96c2c347143308f1c2c98aefce954b8a1ab.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/hiit-down-dog/b10050aa61fceb1cd4e15a83754237426dbc8036.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/hiit-down-dog/310fdc7883ba0c9a7bed6240cae0eeb69821ce4f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/hiit-down-dog/de7926da74b62e7a1a3d346f63b09ad8656e9c0c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/hiit-down-dog/59d2090586215171b3c47e8ffddd2b9159b46282.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/hiit-down-dog/a3bd22b87116d51f3f8ff3249aa11ffc05948f9f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/hiit-down-dog/e61dee421530488215d863ad1eebd46109700d8b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/hiit-down-dog/d2e96a602147491448b2ac04815260ebdd1f2db6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/hiit-down-dog/305ab14fa7ce8e4b22975a504d2f5916c4f74d86.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 30",
+            "src": "apps/hiit-down-dog/b5219072b1ec37b2269c2196b3a97fc77294f817.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/hiit-down-dog/f563c52875e7528e9fc8fc3e427b506282712b89.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/hiit-down-dog/37282a52bb98756da5ddc0a186a2a0fab15b7a74.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 33",
+            "src": "apps/hiit-down-dog/148935d8a82a6c40bf1984673cbd740a09c38432.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/hiit-down-dog/e0825275e1d0b9294e511289b9517929c045b477.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/hiit-down-dog/accc1ee2f617742c1f44e9ecde6dce05f1e7c76b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/hiit-down-dog/6dd481a611c1cf340a0b73490f6eaf9898b3dddc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/hiit-down-dog/d54142d9d51c878806596fef97c08117cf4b5d1c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/hiit-down-dog/335415c625fe762c71bb4f2586432779e4b11067.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/hiit-down-dog/d66f47e68d4ba6690f9e31da19a72874da156ad9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/hiit-down-dog/467e0c8f7c405478ac641e157e2c176f053cc10d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/hiit-down-dog/f8e5d78db2e2bbb950c42ad93c0f4a8f8bd73925.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/hiit-down-dog/9f768e27e10a139204cdcf1b2ce3282e97d20e92.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/hiit-down-dog/33e86bd61bc61c403a2cd9f540b230a9d69b8c47.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/hiit-down-dog/908217e59d3b766f2a06f8e7d93b5bd053725ec9.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/hiit-down-dog/d45e6dfe5097d7c79796b1860e4b12ac049adaa4.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/hiit-down-dog/e25b797d7a4822c028b5bdb9e09c0abce1e21700.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/hiit-down-dog/49857fd2c7115fbf46f823e0a2792ad705e9b3c0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/hiit-down-dog/527bd47b4e3086342ea20e435aaed173949a39e8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/hiit-down-dog/ceeab568d7af42648aa054dab4161a41c678b493.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6471968553",
     "slug": "hunting-game-irl-manhunt",
     "name": "Hunting Game: IRL Manhunt",
@@ -11194,6 +11492,384 @@
           {
             "title": "Screen 81",
             "src": "apps/ideogram-ai-image-generator/33eb00470be4700cf1574fa53630c1ae583737b7.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1146543227",
+    "slug": "infinite-painter",
+    "name": "Infinite Painter screens, onboarding and paywall",
+    "subtitle": "Painting, drawing, & sketching",
+    "publisher": "",
+    "icon": "apps/infinite-painter/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$15K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.2",
+    "ratings_count": "10.2K",
+    "rank": "#1",
+    "total_screens": 65,
+    "stills_count": 64,
+    "videos_count": 1,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/infinite-painter/69963d03624fd3ac7f560def7dcac619fa466c72.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/infinite-painter/3a1dee5bafde8c81657f3cfb49016f9769f2c4a8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/infinite-painter/b0d2e7f03339494d53b54748fd8638b7b742926f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/infinite-painter/fababb280a5ac5eb5d1eb99672cd445d27c65766.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/infinite-painter/f1fe5e30a74558ca26913cff51338c6d5ced06cc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/infinite-painter/5b302754decaab8f24615983c26de6ae40e46392.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/infinite-painter/7b61afa67bb58bceeebf496af524a40164fa92a9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/infinite-painter/792b2cd4069bf0759e5e7b8717cb57e1c40447f4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/infinite-painter/7c792716113b9caa72f26576115e62fef507b6ce.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/infinite-painter/04513edffac410153e25908f29f2dd8c9c5af54f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/infinite-painter/ca7435ab96a19c3fb1d1d1530c49fd9739ba73f8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/infinite-painter/2b58051796b7aa800f61885c2dc96251874e1fc1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/infinite-painter/e62bafd49e20afb045a3d6efb97f2fc39dea7b1d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/infinite-painter/149bbb2423cd206fa38785828a6a830ed200d2b3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/infinite-painter/651f7f48b1bf69685ffceb6ee420b2accb882585.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/infinite-painter/872a6fed22d3ed78fa85a185875182d4552a5e1c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/infinite-painter/36969c7792dc24115c176c06a997706fd7b344f3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/infinite-painter/06c247ade1893a5b588b7ffbcd3a2b9c314940e1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/infinite-painter/2bcf46dbd06a688da4f697a3175d8d7c5b423e73.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/infinite-painter/2df4aa3a7beb709c309492b7bd6f511d792e8f11.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/infinite-painter/edc7b70d90f875c31ee8025ab88683ce7f4c3b0e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/infinite-painter/ec0efd392dfb05ed29ed534b75674d5d80b36615.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/infinite-painter/f13eba24721125afecfb868190714ca940b56cc8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/infinite-painter/39260e159246b4fce622c135b8c42018efd6d573.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/infinite-painter/79b12615024b9a090d1bd6fa5795588c7071f160.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/infinite-painter/379c7bfc2839e7f0ce2ca18a7c81a8509c290991.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/infinite-painter/edf72f234c388152d49aa8fd89c93e643a9554bb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/infinite-painter/0956c4617bf478cf5be23f2e2af8768cdabf730f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/infinite-painter/ec394dabf889e9e46d93f55bd0e75a5bb42b7a1b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/infinite-painter/542179ace1330fbbf66304673534771bf855cde6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/infinite-painter/1b3f1a2d088285bdc49001326898c1b0ccf076dc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/infinite-painter/7d29b07e88b0f32dba8f93cb896faca14c578cdc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/infinite-painter/376d5a7e9ec4e45c10fbe4fe372db8a8416c2c92.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/infinite-painter/43a2d307b70ce874bf5263ee4cec824392429655.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/infinite-painter/a7a1ecad37aee6b0ebaff99b9b32684dc5b3ffe1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/infinite-painter/e09f7ad2e6a67d94ba81ea28ccfb4a498dbd7eff.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/infinite-painter/c0a21200240de86bb5f7c14ae043dfd7b9b59c69.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/infinite-painter/f2caf24cb923f2bdb6f15d5da4d0386fd12651c3.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 39",
+            "src": "apps/infinite-painter/642adf44e70ac4df5b454551b5f9d3f91464987e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/infinite-painter/fd212762516e42fe9b29228e69ce1f0faa47ca8e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/infinite-painter/efa47a8de5ae79661af99adf8214d0ddad0cac46.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 42",
+            "src": "apps/infinite-painter/9a768e63d4d4e7511366a68a735e4bdb1d6cece0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/infinite-painter/17de3f4c5260f6c91ec3df8bd4870d685470220f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/infinite-painter/715c3f2cd462fbc5a5a8608baba01c92533bc4dc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/infinite-painter/896d1a3dea5facc873d835e811e87b404995e112.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/infinite-painter/3fb47c4e0821f400217eec42d69bfe58bf52150d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/infinite-painter/c0fa702d88c63eda2273ae867edcf40df3d95a9d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/infinite-painter/4e47246b6b5adbce65b7db7ac8f3212e9be4354d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/infinite-painter/4a935095c04d7aea2e9403cfad63c6259d503872.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/infinite-painter/43a6d458f6be6ec01d475717472e216b929e8fc0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/infinite-painter/d42e08c8ff681717e9bf67a2add439e72cdfcb63.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/infinite-painter/95f07ac6adce1ecef2c252e3a0af1587f362b406.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/infinite-painter/031920c5b0b5f3daf3e12d59dfcff18d7c44015b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/infinite-painter/927ed37f44a398166cbcb58fdb22541cf4b570df.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/infinite-painter/ce87c284b6d1e3b9a2bbbd2c8275ee8578b65be7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/infinite-painter/3442f07f72a32ce11481f59185b0094f08abd9f1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/infinite-painter/59e23a63c52eba06a2bd7cefdd92be46ffe07d70.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/infinite-painter/fca55b02b20c554cc5fedaf70b097731b5f5bb56.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/infinite-painter/97fc541aaebb01c4b852fe20b7e434163ee36faa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/infinite-painter/6a48897d4cb6962d6d8655ea77d6c8c2285c1907.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/infinite-painter/6f187fa2936e2a1854b7886659cb1ffadb2f267e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 62",
+            "src": "apps/infinite-painter/621aed9c9ce70d7f4c06086acb48408130b034a6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/infinite-painter/f3789f125642758416cfe1e00e0458bf05d92f12.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 64",
+            "src": "apps/infinite-painter/6124eebbb45f52865a85580a14e7af9489ad8c95.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 65",
+            "src": "apps/infinite-painter/e0255a8465fd2928756da0951e857ebd54d14e79.webp",
             "is_video": false
           }
         ]
