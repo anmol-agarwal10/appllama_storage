@@ -4744,6 +4744,304 @@ window.APP_DATA = [
     ]
   },
   {
+    "id": "6756681102",
+    "slug": "chappie-ai-email-writer-chat",
+    "name": "Chappie AI Email Writer & Chat",
+    "subtitle": "PDF Summary · Image Generation",
+    "publisher": "",
+    "icon": "apps/chappie-ai-email-writer-chat/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$20K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.3",
+    "ratings_count": "9",
+    "rank": "#1",
+    "total_screens": 49,
+    "stills_count": 47,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/chappie-ai-email-writer-chat/0daf8697f4c3cc2303f13ca0772f0e4f583cb2b3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/chappie-ai-email-writer-chat/5c2ca094819b1763f17cfbeb3acfd9a5911bc7e5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/chappie-ai-email-writer-chat/f8487a2282796b33978e447a3d90b730d489bf8c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/chappie-ai-email-writer-chat/e1a3527e38d89c26ff4c82f863a3792d0eb08d47.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/chappie-ai-email-writer-chat/bd34b7f3116500d4d269343692a49397677eb002.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/chappie-ai-email-writer-chat/159b722e45d7e5b4b008e1f2b3ef04f50e904e24.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/chappie-ai-email-writer-chat/5ef691119b73407e0a22636919efaf5052e72670.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/chappie-ai-email-writer-chat/516dd717f1ac512ecd89ab2cbbf2f13c9c89b20a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/chappie-ai-email-writer-chat/279f11dbd083f4a4f097172966ad2a40360df390.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/chappie-ai-email-writer-chat/a516a873f3868aa59fa6f3075cb57d9fe96686cc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/chappie-ai-email-writer-chat/e7e0837f8fd21c2c84d1f7eb1918226f538112c2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/chappie-ai-email-writer-chat/5974a8808bab342b577550f2cd9c8ae8a98c1d34.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/chappie-ai-email-writer-chat/0c38e3e5861a19ed8e308e687caab5ba4d9ca9a5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/chappie-ai-email-writer-chat/50a90f0da15cdf8de834353356fb9a93476b64c8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/chappie-ai-email-writer-chat/e3640a73e6b0d73f5b3888552ab94e4931321a8a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/chappie-ai-email-writer-chat/7743f517195005a3c27a81fdea2ed822cae00775.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/chappie-ai-email-writer-chat/450f9d99ae1eda13f5f801b33dfe95692a209d4c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/chappie-ai-email-writer-chat/29e1db43a63dbf9a96718f8c7344ef071f02ffc0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/chappie-ai-email-writer-chat/96770fcd93f766cf7286ccda88f8f7d66ebf967a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/chappie-ai-email-writer-chat/6c3048219d5ca6781c84eb857032f7b317df8069.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/chappie-ai-email-writer-chat/5a8ced55a4bb5955974281ac2a6d5a8d4c90b81f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/chappie-ai-email-writer-chat/e606fc93fbdefbf4bef92aa60b82da1be004157d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/chappie-ai-email-writer-chat/78590366c3b26b63890a13a7b99bbb742ad56e6b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/chappie-ai-email-writer-chat/fe120484bff56a55e0d742d7d2bd72296cc96373.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/chappie-ai-email-writer-chat/f508b1347b3060a7a80d234b21ea729082f25e39.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/chappie-ai-email-writer-chat/e3cdc2ca5ef4e961aa9bacc9d6ada94b9422de70.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/chappie-ai-email-writer-chat/ecbb4c4ce5e9afa9da6dc0d20e3c8beb0647ce87.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/chappie-ai-email-writer-chat/8adbad375fd100b37094989ff9fc80cf5f56b218.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/chappie-ai-email-writer-chat/e5a673cf8cbd844e32635c7822639f3289bf8d9f.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 30",
+            "src": "apps/chappie-ai-email-writer-chat/c52a36d07d7e46981b6e5bfc4d4d85d2ddc3df29.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/chappie-ai-email-writer-chat/69df1e81b5236770afb42940f37c8916a69a0240.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/chappie-ai-email-writer-chat/0735156cbc2f83956ae9f9c40349175e41933ce0.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 33",
+            "src": "apps/chappie-ai-email-writer-chat/dc8974d03a34f5297483adda2199641979c433f0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/chappie-ai-email-writer-chat/e80f8d4bb1b13d19a3262de38fb335aa9dacca6f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/chappie-ai-email-writer-chat/9d1a13da6cf6e699508b7b9e1e4a85b2369f0b39.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/chappie-ai-email-writer-chat/6700a7c6acc6dc2260d6db05ac630c0eff2083ad.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/chappie-ai-email-writer-chat/6ecb6189236877c5bd17274deb4cdad4bd964c0c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/chappie-ai-email-writer-chat/de124a605504edda6b1a3c1e7a4bc4bcbcb96ec1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/chappie-ai-email-writer-chat/35e3aa268d9f4f4789a1e614013fe41b2aeb3617.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/chappie-ai-email-writer-chat/277dae0ceb65d6462a0f914852e665bf4a3af74d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/chappie-ai-email-writer-chat/3dec55e6fe514efae3ae0003f8c61806261af159.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/chappie-ai-email-writer-chat/917dd39934031e29ad846e183507d3b986ce639e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/chappie-ai-email-writer-chat/65256250d12fa3a94a8456cc01f269bbf3c7f605.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/chappie-ai-email-writer-chat/ce08cf46decc595e8cfc542e25fa4d202ce21055.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/chappie-ai-email-writer-chat/db2268df5c39a36c04d2b3930042880acea5f7b6.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/chappie-ai-email-writer-chat/d36244970550f37d6dd1a2050fc672e6983b6e66.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/chappie-ai-email-writer-chat/99d7b89d36b3bcfb41533f7c0a13c28722e93a6f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/chappie-ai-email-writer-chat/d69b5c029808b2c2845ab068dbe603fdd6f02484.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/chappie-ai-email-writer-chat/749f111452db5ec8b552da9a14871a08fd5e1cc8.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "202611101538",
     "slug": "chatbot-app-ai-assistant",
     "name": "Chatbot App: AI Assistant",
@@ -12801,6 +13099,289 @@ window.APP_DATA = [
           {
             "title": "Screen 123",
             "src": "apps/juno-chronic-illness-support/e69687b012e6a410adde354a7afd6b86082341a5.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1435127111",
+    "slug": "keepassium-keepass-passwords",
+    "name": "KeePassium (KeePass passwords)",
+    "subtitle": "Respects your privacy",
+    "publisher": "",
+    "icon": "apps/keepassium-keepass-passwords/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$15K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.7",
+    "ratings_count": "1.4K",
+    "rank": "#1",
+    "total_screens": 46,
+    "stills_count": 45,
+    "videos_count": 1,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/keepassium-keepass-passwords/1e6f75f3cfbb0c653258e525cbecd775eabb12b9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/keepassium-keepass-passwords/3218a923a86d113c3bb559722ef7013c5e95429d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/keepassium-keepass-passwords/337bbbf9b728acb4ff395536991969af0918512b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/keepassium-keepass-passwords/ccb04c38a482eec202b67792f31c9bd83868ac6a.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/keepassium-keepass-passwords/54287756379f84a8a3a660ad40d7430d10a8de18.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/keepassium-keepass-passwords/16debe7175ce659f94854863b06ae40f1c314be1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/keepassium-keepass-passwords/d27052c35761e7eda6716059f4fc014ebfc1faae.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/keepassium-keepass-passwords/4cd46206bb9f561f55de411d33a3ecd23c97b546.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/keepassium-keepass-passwords/3ffc2ff371fa77a193ef62db64305770a8e7e4f7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/keepassium-keepass-passwords/674b1051ffe02104cb3272a048da932a571f2f5a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/keepassium-keepass-passwords/bd6ae3e88041b10bd17937b8a3adbc289ee23303.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/keepassium-keepass-passwords/3d26fda4451a49602e95582ab54be4fe77450b11.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/keepassium-keepass-passwords/e16031376b2127d3418c1bbef1d05583c9d5ba11.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/keepassium-keepass-passwords/570f39dc286c950733fec1bac4d4e0cdba584021.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/keepassium-keepass-passwords/b723bfe2ab081b287101588c8917173e3788ddd7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/keepassium-keepass-passwords/e5bedefd8d780aca24b19f1952f7b72a2f672989.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/keepassium-keepass-passwords/d89a30938dd392a6369c819c3289819b46834484.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/keepassium-keepass-passwords/5a30ee55160f960276c1b8a17aa50a74d725edac.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/keepassium-keepass-passwords/f2f1759bcde417b393d3d1321b064c0e0eb43e69.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/keepassium-keepass-passwords/d82af6bdf5a44123290c341a3b4cbdb71306c8b0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/keepassium-keepass-passwords/021ac22846941d3b4be2533217497deb7a936e57.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/keepassium-keepass-passwords/6dbfef996d950b572dde2047d97e88507d9cb5e1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/keepassium-keepass-passwords/948798771fc93398a2313c32a5f480acda4dd602.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/keepassium-keepass-passwords/db6b1cb60cf039aa2321d3ca7e75889cc46eabfc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/keepassium-keepass-passwords/a23af68cede848ae8d3c66dd258dd9dabcec07c2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/keepassium-keepass-passwords/3f404d1c889c99545638f42cb554e000b6fda0e8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/keepassium-keepass-passwords/708a6c387ed47f193f40cb0e9e14d662220a5435.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 28",
+            "src": "apps/keepassium-keepass-passwords/971c747bd509b0ae0a3aa8889ce294bab27465b3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/keepassium-keepass-passwords/88d742efb0129d7480c9a15aaefb73d2c10ab1b7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/keepassium-keepass-passwords/e64987124474bb3e3cff7ab02b7c0519f72e085a.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 31",
+            "src": "apps/keepassium-keepass-passwords/a7027d2ec48b2374818dbefa75ab77665307d20f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/keepassium-keepass-passwords/79c36887266a0d3cc6e63aefb95b608786b85676.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/keepassium-keepass-passwords/9f750fb7ae2e59c1dc9c778334e506aedc3fae45.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/keepassium-keepass-passwords/84075a374d3479889fbf438dcff5e1abacc07d50.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/keepassium-keepass-passwords/fc63ebc5df47a37f9150a5356a6ea6f93c92a55e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/keepassium-keepass-passwords/597affe14cf2d5a634818fd2a6fbedde03590d52.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/keepassium-keepass-passwords/76b3e515ba24a8cc982a4f2cb60974f58fc078db.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/keepassium-keepass-passwords/1137a51635e8c566bd49444eff8a8a127c98cd94.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/keepassium-keepass-passwords/5cedc52c8915df2ab2b375a9acf94f4d30bfcaca.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/keepassium-keepass-passwords/5c259c088a7022ddc626567ce1b88898d33a5e3b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/keepassium-keepass-passwords/ebf6968f775e4c99cc4a31ae1c13702b778ef4bc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/keepassium-keepass-passwords/b78e79d7d530ab61f6e5a56d1a58472c5c20b4de.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/keepassium-keepass-passwords/82747daa482dd38e90c561995c51e9a326411759.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/keepassium-keepass-passwords/79eb441fb8824dd20380229a28db3fb71af4e6e1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/keepassium-keepass-passwords/9332e9f52c2588445da467e2f95102c06ef7ca43.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/keepassium-keepass-passwords/9a2da8e0ae552366ba7e5b82d40533b6d668d2ab.webp",
             "is_video": false
           }
         ]
