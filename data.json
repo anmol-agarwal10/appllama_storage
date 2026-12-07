@@ -8674,6 +8674,309 @@
     ]
   },
   {
+    "id": "684672780",
+    "slug": "frequency-healing-sounds",
+    "name": "Frequency: Healing Sounds",
+    "subtitle": "Natural Pain Relief & Sleep",
+    "publisher": "",
+    "icon": "apps/frequency-healing-sounds/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$20K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.7",
+    "ratings_count": "2.4K",
+    "rank": "#1",
+    "total_screens": 50,
+    "stills_count": 47,
+    "videos_count": 3,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/frequency-healing-sounds/65dc85c86d03b18064544022fb72f8d3ce2b00d5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/frequency-healing-sounds/1e752593c3b2ef77d7de0792c92643c1c07c9727.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/frequency-healing-sounds/f84f4ef5bc1dec20681206358e43f3cc64e13d87.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/frequency-healing-sounds/03817981efa4d0deb537ba63cdbf7d466f328450.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/frequency-healing-sounds/a4e72f84092768b541f28af47909879663c97809.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/frequency-healing-sounds/8b6f06af1b4df6af9cd8744b5570557b2431d2fb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/frequency-healing-sounds/ca36c5e4fa7dbc471d58d0fdb952204b0f15910f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/frequency-healing-sounds/28c84297dd3e908b45423e4fa2ac509b919f75a4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/frequency-healing-sounds/07a3557ee6cac0b18b4ffa031f20cf714e1c96f5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/frequency-healing-sounds/d64d71d2b368dddb826a48555a2345c5880f5753.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/frequency-healing-sounds/2d30bc30f68c04b3ed2258dd949eaf0bcd265bd2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/frequency-healing-sounds/c55a8ae00d8c57f2c8f89cc85fdf30d73d1a4113.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/frequency-healing-sounds/265ffc830b0979f9729daff9eb85f61db4bc7269.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/frequency-healing-sounds/7c8ec7fb0fee059d8fe71f926cd4f62f82d5ec2a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/frequency-healing-sounds/3a94ee61c53279f639b15c75e5d17a9ec5631cc9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/frequency-healing-sounds/25d304c52fb80fc1fd9af3ab95fab66f8da54b47.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/frequency-healing-sounds/6412191d7a27c94898ed3967d1dfabdbb4b97c92.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/frequency-healing-sounds/de2c7186d8f462ebf4954a8a7e3f0485dab5f266.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/frequency-healing-sounds/795701f1447d282436c90714b44c62fea8d77cbb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/frequency-healing-sounds/d349f01a7342bd0436ed4ca81027d6298588f8b2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/frequency-healing-sounds/69e6b03fe884d727fa1e6c0b0a12fbac572b36e7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/frequency-healing-sounds/46f0f9f2fe9bec9afd184b167f9ba2f481af26f8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/frequency-healing-sounds/51b54dc87f23df461ab005786454bbd4f82e83ae.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/frequency-healing-sounds/70ae246e9c9f76138ebe97f9c987e4c456abf9cb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/frequency-healing-sounds/6cb5b275ca5f6dc568fd0b7c014f068056f5f106.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/frequency-healing-sounds/dac0a2be433a333e9d83d9375fd60d7f8d755baf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/frequency-healing-sounds/de91a6d4ea99b833aa2291dee9cda3dd7ee23f15.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/frequency-healing-sounds/77bf8fda16872fb93b8d04d5f23675704c5d85f2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/frequency-healing-sounds/83bbd52268d44a777b079b19f52ff50b2829407d.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 30",
+            "src": "apps/frequency-healing-sounds/635bed2d77b512a44e94c0c1a20ed3442d669294.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/frequency-healing-sounds/572db47b645d12ca7f084f9da33ffef1d16b8eca.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/frequency-healing-sounds/71ec2d6cbcbdd6fc126fcc3142a214e4b064b693.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 33",
+            "src": "apps/frequency-healing-sounds/3cb283dc15e333a9a2b05216ddff4552a97243b2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/frequency-healing-sounds/a95685ee40add1009c89a34eaf4c73986d29639a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/frequency-healing-sounds/f45c9b530142470f5797ba15bef89ccc08f7f70f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/frequency-healing-sounds/496cd76f47b3607a572eb64a6f63b95d117ea1a5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/frequency-healing-sounds/170e9ceb90308c58740b59914b38bfc7fcc36fe4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/frequency-healing-sounds/12b256aa5169f19fc6f87b22778870541bc405ad.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/frequency-healing-sounds/d2e95b4f0a92d134fa1b190d3bef3ee96e7ae291.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/frequency-healing-sounds/33af3257b8859c9e0a6f2fe90350536f1345f087.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/frequency-healing-sounds/5589849a99ab140c2ac9083038b3dc23e990985b.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/frequency-healing-sounds/b17f154b8261436f07d31a350736ca612663e70e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/frequency-healing-sounds/1dcefca6937f14fef2bd8be423ac335fa6372adc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/frequency-healing-sounds/50dd3f673130b636e2f4c4c78c461739c5244037.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/frequency-healing-sounds/fb72906cfc0525815dabd7db3d5834e545d0bcc0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/frequency-healing-sounds/33e3de1ba540f9628da91d9773815cded1f57cf3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/frequency-healing-sounds/5c8ccc8125693e4dc0d92217e33bcbdf561b5b94.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/frequency-healing-sounds/81abe971e0fa8149f617b951c8e70057023ca3ff.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/frequency-healing-sounds/782672bc44eacfb4648170bdbdb7a96e5e8f74c9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/frequency-healing-sounds/7547d240f62aecb29d7b0f7bee55d61e9888e7f4.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "1661969777",
     "slug": "friday-ai-email-writer",
     "name": "Friday AI Email Writer",
@@ -9563,6 +9866,189 @@
           {
             "title": "Screen 95",
             "src": "apps/garmin-pilot/3cac8b1f70bb8181e10ea118f7cab9d0efc5b358.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "981856216",
+    "slug": "geozilla-phone-location-finder",
+    "name": "GeoZilla Phone Location Finder",
+    "subtitle": "Family GPS tracker",
+    "publisher": "",
+    "icon": "apps/geozilla-phone-location-finder/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$250K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.5",
+    "ratings_count": "51.5K",
+    "rank": "#1",
+    "total_screens": 26,
+    "stills_count": 24,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/geozilla-phone-location-finder/8a182adecc169737459905d5201b53d95ce749e6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/geozilla-phone-location-finder/7a9f0e8813fd39c5825cda9bfb101f781a1cc948.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 03",
+            "src": "apps/geozilla-phone-location-finder/7855691f4f2a82b2397c1a838ed928c617733451.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/geozilla-phone-location-finder/0c38c7a9bfda7c44d47b93673ba878241a8b1197.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 05",
+            "src": "apps/geozilla-phone-location-finder/db084d1af44522a4ad4c1eaf7f4ccf9becbfd435.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/geozilla-phone-location-finder/31e35341b176afa85cd0bdf310f42b53e4555433.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/geozilla-phone-location-finder/ddead2ba0db7b188f07dbdc7d6314dca584f7161.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/geozilla-phone-location-finder/dcaeff3a288fb9ebb9a3d266056fd62af23c9cac.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/geozilla-phone-location-finder/e43428f269515e8a1e04de19659a0d51e060fd22.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/geozilla-phone-location-finder/d2a2a46b6bd9c69319879037882a092bf0bd3832.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/geozilla-phone-location-finder/4a83bc958d0d5461c1d76c46d2bdd0b02b5498ca.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/geozilla-phone-location-finder/20ba407b27d757b4227bb77b7b0796e156156ba2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/geozilla-phone-location-finder/5f2dcb69108c24e0ef89c73643d303098bbc0d55.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/geozilla-phone-location-finder/3219b9c38f36efebf10ba577eba6e7f6891dba80.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/geozilla-phone-location-finder/21da212747ee424582e41876d71cb26e45237886.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 16",
+            "src": "apps/geozilla-phone-location-finder/030e2ae1b67fbe286a51907a6b8fab29dd66f39c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/geozilla-phone-location-finder/ce7dcaa0368ad88bd6409da91ae871d4625e6661.mp4",
+            "is_video": true
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 18",
+            "src": "apps/geozilla-phone-location-finder/f8931feb0f756a000ff7bf30dd3dde01af9b4d17.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/geozilla-phone-location-finder/e840d45db04cda951b1a59ec0fa2f3a6343743ed.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/geozilla-phone-location-finder/4ecf23cc41b445c2eae5583f2c5e0bfdef5e846c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/geozilla-phone-location-finder/6fd77b04454ba1263140b2b053f6b25c95e6f08b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/geozilla-phone-location-finder/0507bd72d3e0c717a8ea6bf820af6e6ce112dc5b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/geozilla-phone-location-finder/9a05f2ced844afeefa9528514f7635d1296f4090.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/geozilla-phone-location-finder/e7658a14754f304ab3a41bfab807b14a94aeeac2.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/geozilla-phone-location-finder/ca2274840fa320eb20f99cbd8b0af89f80811004.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/geozilla-phone-location-finder/f984af3b1b18a1ea2da6c59e3e9648f31f153233.webp",
             "is_video": false
           }
         ]
