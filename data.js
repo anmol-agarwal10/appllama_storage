@@ -2599,6 +2599,189 @@ window.APP_DATA = [
     ]
   },
   {
+    "id": "6451007668",
+    "slug": "artisse-realistic-ai-photos",
+    "name": "Artisse - Realistic AI Photos",
+    "subtitle": "Put yourself in any photo",
+    "publisher": "",
+    "icon": "apps/artisse-realistic-ai-photos/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$6.99",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.5",
+    "ratings_count": "1213",
+    "rank": "#1",
+    "total_screens": 26,
+    "stills_count": 25,
+    "videos_count": 1,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/artisse-realistic-ai-photos/283b41ec62b6d569f7d7e05de0962a2ad05b60bc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/artisse-realistic-ai-photos/3414af1f0a4c1d323dc38a31c073822ff23e0f2d.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 03",
+            "src": "apps/artisse-realistic-ai-photos/343611ea6eee72145c2f15d2f3794e08f597374c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/artisse-realistic-ai-photos/5d052bdc422a840c6645252330e81dc22572f238.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 05",
+            "src": "apps/artisse-realistic-ai-photos/0cefd5be1bf1e83ac391fd149ec7668050b07bcc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/artisse-realistic-ai-photos/9a59925fc19eba493498e0da4c2dd5112283c814.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/artisse-realistic-ai-photos/c5651ac33de32dd9cfe9567c853fca11ae071648.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/artisse-realistic-ai-photos/2c058d15cb2f94873a013960d181929bda369331.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/artisse-realistic-ai-photos/993094746a9f6f609c1382175da30cba02119a31.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/artisse-realistic-ai-photos/a85eeb10c5d2a0d0a180d43c2079778bb0d59213.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/artisse-realistic-ai-photos/cbeeeac29a76168e6a69318845cf8e256bdf1e91.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/artisse-realistic-ai-photos/8d80998efe9f61b2370d0182afb372d2b0913d8f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/artisse-realistic-ai-photos/2548a7b6b23ec239e60fee8b834aa0ec9381f306.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/artisse-realistic-ai-photos/7d776bd441b5e11c1d7c506af40eed49739be151.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/artisse-realistic-ai-photos/c0d52e2a4c81d7c14ec87c323fa51578b9682a38.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 16",
+            "src": "apps/artisse-realistic-ai-photos/975f3f90e75ada0ac9320dd9b57bb0070f2d01fe.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/artisse-realistic-ai-photos/7fea17427461cc8478af1730831d130a259082a0.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 18",
+            "src": "apps/artisse-realistic-ai-photos/49e500231a6996f3d0c9db3243d02adcea4925fe.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/artisse-realistic-ai-photos/af19a564f28c7fe3a73f6cbf64878222db274c9e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/artisse-realistic-ai-photos/293111d1c60a331b872a5b193df1897b014c0619.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/artisse-realistic-ai-photos/69cb5a2e8b17112fee6e217004510734d7659777.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/artisse-realistic-ai-photos/7055a328ad9c560361614609eb8d14c6be1f2455.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/artisse-realistic-ai-photos/d0d7baaed33f1c51c43d944633cc08679e4af867.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/artisse-realistic-ai-photos/0a61808d61aa8dc94782d4cabbebeb55bd72daa1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/artisse-realistic-ai-photos/ed79706426bd175d9858266b972bc6712ce28d88.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/artisse-realistic-ai-photos/9df70306c146435ef1c8ce22f7c6cc1bc2041d9f.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "202611101538",
     "slug": "artist-ai-ai-art-generator",
     "name": "Artist.ai - AI Art Generator",
@@ -4192,6 +4375,339 @@ window.APP_DATA = [
             "title": "Screen 98",
             "src": "apps/beginning-sleep-meditation/f5ac113abce613ffc4cce7a032870c870e0242f4.webp",
             "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1363010081",
+    "slug": "betterme-mental-health",
+    "name": "BetterMe: Mental Health",
+    "subtitle": "Prioritize your self-care",
+    "publisher": "",
+    "icon": "apps/betterme-mental-health/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$18K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.7",
+    "ratings_count": "16.5K",
+    "rank": "#1",
+    "total_screens": 56,
+    "stills_count": 54,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/betterme-mental-health/61636f034a4a448fc92a3a1da417e00d2c59d29d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/betterme-mental-health/fd5ff035528a4d88758dd32c50e3dd36af574a95.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/betterme-mental-health/53b1c63ef4ebf0f8a261a7dadd74524e112a03ca.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/betterme-mental-health/b5f40565d3b3f2798df8f448f415b3a7e3135715.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/betterme-mental-health/f570b6ba50cce6807d3c6d95716aa99a61bddf75.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/betterme-mental-health/864c37f29654e2e6a4a5297aae4e00b574f6a1a1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/betterme-mental-health/b406b50d95a65626e28e95e5c6865474ffa4662c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/betterme-mental-health/1f334e2e89db8dc7be458d829e61debccb4a3889.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/betterme-mental-health/f03a0483cfae77498fa5a017f3de5cbe869f6bdd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/betterme-mental-health/45bef64708167758def5e6efd08e59ba9c0cc5b6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/betterme-mental-health/9e3ddb24df0329953ef627b67e8d421890ee80d8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/betterme-mental-health/9c62ef59ee97d96a1598ff96bcd7ab9da8a83666.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/betterme-mental-health/0cb2fa880cde4e2e3f986ca02caa524e0318c52c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/betterme-mental-health/5a4303f44d5939618a3694cbfb962b83b204fca9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/betterme-mental-health/77cde4a404e22b28cb981398b894593deb3c8573.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/betterme-mental-health/d34d1d6ac41b94837437569549f2c0fa900b27fe.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/betterme-mental-health/a1aaa2e90f2d3bbe22bb8b76a745e03c475635ea.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/betterme-mental-health/41807287deab397e7d727d8d95ff95e3612038a7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/betterme-mental-health/5b43702d1a38c86b0307babdbb60693e9382eb01.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/betterme-mental-health/0ccf3ee2407efec13ffcc8372a52c05ac1ebfad8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/betterme-mental-health/d8342563fce48e3bc96d032a009f74f204950b1a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/betterme-mental-health/fd6f3117f2116d4d626a9de20c605b466579e60c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/betterme-mental-health/ee3b138beeda54a399858e1ae973d3f5d9871bba.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/betterme-mental-health/33f8860c0c314b21b56073eca62aa878cd43d41e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/betterme-mental-health/5203b9bfd8cc096dd0c0182ef55a27de8f881b14.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/betterme-mental-health/9fee48b21b9e17b6650f66ada108237ea3b4af4d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/betterme-mental-health/e8472b4554502dcd6c43b0cf35733f8ff08e2309.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/betterme-mental-health/13e91b193dc163a379823f3057a413e3aa86197b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/betterme-mental-health/7414a27a8135321efc98c5b01d7f7670d830167c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/betterme-mental-health/d34143ec711dabda6850a61983b718458cc3d407.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/betterme-mental-health/96512fc79dc36f68a1d45b268b33ebebf9c261d5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/betterme-mental-health/f3a65abe1db3c4965b11ea1ca49e78dc8061207d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/betterme-mental-health/83ced9bdb8a12d360e77be60d831722a1ea54304.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 34",
+            "src": "apps/betterme-mental-health/44cbea4adb2fc26c2c13f490f7ea9c76a64dea16.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/betterme-mental-health/28feacc9c37e4f1bf7d05aaa4966b5caf7c6ae44.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/betterme-mental-health/f43ea6b08b6bf799d2ba999d20c310bedf3ec066.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 37",
+            "src": "apps/betterme-mental-health/f981c450755590c1b6d72b6e3726973fb219bbce.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/betterme-mental-health/a2dbc726a6b9d6afd05a1442e14174f5fd08dbf7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/betterme-mental-health/663d0b0b6b23437ca7f602036d3d3e340e9ed394.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/betterme-mental-health/f9cd57c952433a80aa120bb195af651e99e7a236.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/betterme-mental-health/5e8e5ec90a58a26f307b3e2130508db9cdb2748f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/betterme-mental-health/61d6ba3746b070d6f93d3463fa5d0ce631aa8075.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/betterme-mental-health/35a94375255527b16c042a6939d5c4e97f8bd846.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/betterme-mental-health/5c9e81d5111dff6d60767cdc5931711b0f8ddf0b.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/betterme-mental-health/72fa3d1114e5e3123fc7f86e7580d99d212b6604.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/betterme-mental-health/a079c1410cb8047f0f9865dc89192961b8c140ba.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/betterme-mental-health/bcce9caa63bbe36f0ecbdbe80b531655249111fa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/betterme-mental-health/418ab8c90541a86f85a2b0c5d67805e335a59a38.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/betterme-mental-health/65083c3de3c665801fbc6b5d7586311eaa24a513.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/betterme-mental-health/1ddeb2b4753fd5c2514332c412b8247c9638fade.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/betterme-mental-health/9fc4eb8d3366d91f31a72b2c3ee1afb01e52ccdf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/betterme-mental-health/1eca08cdbb22c9c96faa1bed8abf538766980af1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/betterme-mental-health/48762d96cf7ceb74175a458b437920ba14843e2f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/betterme-mental-health/269fc173bcbf48b132857f8cf54d955fd3eb7082.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/betterme-mental-health/92097bed8a222310f66d66a5c63dfe1859b1c0dc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/betterme-mental-health/c0610f7c7afedcb965370559837c64ad9374ec54.mp4",
+            "is_video": true
           }
         ]
       }
