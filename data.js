@@ -2464,6 +2464,414 @@ window.APP_DATA = [
     ]
   },
   {
+    "id": "1459289784",
+    "slug": "arlo-secure-home-security",
+    "name": "Arlo Secure: Home Security",
+    "subtitle": "Smart home security protection",
+    "publisher": "",
+    "icon": "apps/arlo-secure-home-security/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$2M",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.2",
+    "ratings_count": "444K",
+    "rank": "#1",
+    "total_screens": 71,
+    "stills_count": 69,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/arlo-secure-home-security/feae7729372867f3954679f83581731b3f8ea2c8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/arlo-secure-home-security/670ff87b23ab2ce9b732988a4032d307071904d3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/arlo-secure-home-security/83fc08d6b3cbc313a273bb57273735eaccd12bc2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/arlo-secure-home-security/29325438da5ca50e8bd6f325357e14dd1c225446.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/arlo-secure-home-security/e9aaf648d9a52a57f49d5eac996be51b4f37068c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/arlo-secure-home-security/168b1ef97c97c28d42f425f2ac7f30f84d38c245.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/arlo-secure-home-security/311c8ade535c21acfa6719173f18a3f71b03d8a8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/arlo-secure-home-security/38ea07202e16b07866ffbc0420691acefce3009f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/arlo-secure-home-security/5f1945cf8a86902d8510c2d808b84b359a5abc90.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/arlo-secure-home-security/9edcc80e9b03d2bd1c5995778692a7b33475c88d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/arlo-secure-home-security/80c5e12f5793c0c0a6a5acb1c1664467d40bb8b8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/arlo-secure-home-security/9485e7c1a84bae7c6658b43a4fab9c483ca6bca3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/arlo-secure-home-security/7f2e1ce6ee7de44036f386fca38eb073ba18f9ed.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/arlo-secure-home-security/9c5c272557177a39754d4f159d33ab11f26378a3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/arlo-secure-home-security/1e1d6f3280575c1e46c37a6b5b1680d5c5d88528.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/arlo-secure-home-security/f8e26547498a06447265c489cf5ad68cde07662f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/arlo-secure-home-security/92907761280fa1513df7d654a4919aa351ee1f7d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/arlo-secure-home-security/c9f35534b7799d58c197dc0228bd71343bff0d03.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/arlo-secure-home-security/b8fceca999917c0782d66c972cce8ed8a330af33.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/arlo-secure-home-security/03a3896b930a051ea4a4a1fdd9dddfacbbb5e15a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/arlo-secure-home-security/55cd3c862de9f9e6a1531af55d8dd272ccc8a56b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/arlo-secure-home-security/1294e53244b240e29d7be5427ceb3ced46cc03b3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/arlo-secure-home-security/1a4a3066f5dbedb819abe33002ad1d2909e1d2a6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/arlo-secure-home-security/a8cd05ffe4dbfe6d7348d1625e06c2d13fdc3acf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/arlo-secure-home-security/577b4461146854fd04714228ecf8cb7105fd7b0a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/arlo-secure-home-security/902d3b59268e22e469f6c36f01dd76786de1f551.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/arlo-secure-home-security/96f8316ef52d435a1ae6bb624645680e98ddda95.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/arlo-secure-home-security/9182aca475c453764ea84479cbb76d359722136d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/arlo-secure-home-security/2839f2df5a0d560122bf1d56e8c2fc8d703673e5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/arlo-secure-home-security/30631153f506a0905027f64432ef846d97d2fbee.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/arlo-secure-home-security/7a1ee6dffb3e9cb97e93c3f13e72d1d799054bb3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/arlo-secure-home-security/fd59c0a6c8546bdca7fcf23306f231fca38df0c9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/arlo-secure-home-security/666ae9d5da56f867640f8b3f38888385fb6ddf07.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/arlo-secure-home-security/8be665683cac13085fe35395a09ba4f88e65b569.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/arlo-secure-home-security/5582e78a915da2ce8e55984a682329043419518e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/arlo-secure-home-security/ce73de8603bd01c584ea2b3b7bedb813ce50c309.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/arlo-secure-home-security/bb855c2f295e08553bbd6c476f0c8e5b13c93379.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/arlo-secure-home-security/1f3766fb9630922b0e48ec9a0f8739a32aa214bd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/arlo-secure-home-security/e6c82aa3967f531ee6baaf0f89d12c440efdee68.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/arlo-secure-home-security/08ec70e9ab0a3071fb968985302ea648baf1c591.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/arlo-secure-home-security/ac3e348f782e044840f98a0362437dc89086f444.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/arlo-secure-home-security/cce7fa6113ec1033df1cd50270f657ad177e12cf.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 43",
+            "src": "apps/arlo-secure-home-security/9a14149da74dcfce626632d7f240a506ab212deb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/arlo-secure-home-security/bb3c765f86417d9f13685084574ba5971ed365c8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/arlo-secure-home-security/4335f0b0d932b6d3f31f4e44473331fbaac309ca.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 46",
+            "src": "apps/arlo-secure-home-security/2a2f7265285ffa7f6581e3bcda43ad9b903e3dc2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/arlo-secure-home-security/aef4d004501b50dbd256c644fccf8e82d8c88e4f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/arlo-secure-home-security/eb2d95bb1c6ea6064a1ad57d22a27481b74d2745.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/arlo-secure-home-security/0e18b11e6612e4c37be2992fbe809ec5f11da0e0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/arlo-secure-home-security/c74d7723188f4c08e52db231faeda6500b166387.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/arlo-secure-home-security/b395fd1aac9fc2cb3971ddfb1b9cf5aca276c30a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/arlo-secure-home-security/7c20fe9c142db503ed7b83e0ed79659a3bee1ba4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/arlo-secure-home-security/7b06e4b85e0222276b64a4f0f05ae4af6bb83fcb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/arlo-secure-home-security/d8024987804d082f2982d6425a4b030cb1c2d0f6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/arlo-secure-home-security/2c31c8ae6b71475e4f6b26b389f4b57cc929c3de.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/arlo-secure-home-security/53993d621ec7b5788009267de8579d988abb7afb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/arlo-secure-home-security/c82cda64e84a100c09807a6a476e2b1ecaefc450.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/arlo-secure-home-security/36c6f1245bb1018cf7d38a3cceb5aec3fdedc4b3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/arlo-secure-home-security/9d476009fbadb185279b0ffdb0da1141c50d05aa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/arlo-secure-home-security/9902ced4bd57cd7d808ff666ef4da765ce7ef317.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/arlo-secure-home-security/0ddfb2654591f2dad76aca3f8cfb0e2e80f0df98.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 62",
+            "src": "apps/arlo-secure-home-security/571419a418d410945d7a9e8ac3d6a9d6e70b5993.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/arlo-secure-home-security/d2a73260d06804589169082241a6d0852d510be0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 64",
+            "src": "apps/arlo-secure-home-security/5e521b00f6cdd08431e1e0f4097175c6e912fa0e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 65",
+            "src": "apps/arlo-secure-home-security/d31a1a5259f2b49c3fa4ac7c40f2201c9543fd98.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 66",
+            "src": "apps/arlo-secure-home-security/24dcc3aca2a6d57e507d782814ccb9bffd07c7d2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 67",
+            "src": "apps/arlo-secure-home-security/15d2a44e543d91440f40d0b5b01cdb7beaad944e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 68",
+            "src": "apps/arlo-secure-home-security/a813973bff00a22a8fa392e8cc006fc740f439e3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 69",
+            "src": "apps/arlo-secure-home-security/1bef1d9a23a0f0f280719fcea7352e27664fb6d8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 70",
+            "src": "apps/arlo-secure-home-security/13c0fba3faf3c6773bc37ebb14ab016a2024e8a1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 71",
+            "src": "apps/arlo-secure-home-security/2bd0227ebfcc6b08259da739c5f8fd57cbb6403b.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "202611101538",
     "slug": "art-pics-photo-editor-faceswap",
     "name": "Art Pics-Photo Editor&FaceSwap",
@@ -19063,6 +19471,219 @@ window.APP_DATA = [
           {
             "title": "Screen 63",
             "src": "apps/pdf-scanner-app-scanner-docs/04e5312789fb5657155d4e4eb644d8dde640f932.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1508186374",
+    "slug": "peacock-tv-stream-tv-movies",
+    "name": "Peacock TV: Stream TV & Movies",
+    "subtitle": "Hit TV shows, movies & sports",
+    "publisher": "",
+    "icon": "apps/peacock-tv-stream-tv-movies/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$90M",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.7",
+    "ratings_count": "3.8M",
+    "rank": "#1",
+    "total_screens": 32,
+    "stills_count": 30,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/peacock-tv-stream-tv-movies/ee63a3d8855fc40a025b28142ebb6ff6801abf34.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/peacock-tv-stream-tv-movies/15cda79252daefaa3fb71dd4ef99b7ce7f8bdbba.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/peacock-tv-stream-tv-movies/4a2e841c4fc0bf2fe6bbd98f97593a6a50a14d40.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 04",
+            "src": "apps/peacock-tv-stream-tv-movies/1cc7518cc7e19f5c4c9dad60c1400b8ed2da1228.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 05",
+            "src": "apps/peacock-tv-stream-tv-movies/0a7e0d1cd376de48525a341bf257f403b90571c3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/peacock-tv-stream-tv-movies/c829f71b355ebb38da9dfb74b25caa978bca7130.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/peacock-tv-stream-tv-movies/980aa63e7b3f88ea1c3f8fd06eb468e738708dda.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/peacock-tv-stream-tv-movies/99e6a055b70c5e80a2efddb3dec858d2eb4af2a5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/peacock-tv-stream-tv-movies/4efc79828d8fa57f36a5908c71660b98dacfeded.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/peacock-tv-stream-tv-movies/4b20bae3f2db1a0bd8c1b8441d48e1339968408f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/peacock-tv-stream-tv-movies/9231c89d1e0762f6f91076dd2b5dede3d777395c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/peacock-tv-stream-tv-movies/2fedbb484f67a54ca12caabda3bbcb31be12ded7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/peacock-tv-stream-tv-movies/46fe8f6fba4e08949235a394ce02ed62d1bbdb51.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/peacock-tv-stream-tv-movies/a7b9d7574ba27382323e0372bfed2926e7995f2c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/peacock-tv-stream-tv-movies/5b249bea5ddf8a6274adcab4456de17f884e5a5d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/peacock-tv-stream-tv-movies/265e03430b4b384ac0eec48f1beefb5ed5ea4d52.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/peacock-tv-stream-tv-movies/4cd37dd47b48daeae2c7e29e18cbe55f26bc39e1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/peacock-tv-stream-tv-movies/a9e5664d59128f906dc5590b443abbdb51656c28.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/peacock-tv-stream-tv-movies/50b7b837fb3120eff410126864ae5fc69333f14d.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 20",
+            "src": "apps/peacock-tv-stream-tv-movies/728964b6251450a8ec47a041efdf29896e19194c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/peacock-tv-stream-tv-movies/a59165c1d3c91cf1a4c69024e8d864c4969e86ee.mp4",
+            "is_video": true
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 22",
+            "src": "apps/peacock-tv-stream-tv-movies/dc7b094ba40c834afa5e9b140341e3c01230f703.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/peacock-tv-stream-tv-movies/0ab33e807f531d2d6175c3bbd0585371c54b5467.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/peacock-tv-stream-tv-movies/f0fb63a5b106b1368c1e15836e12821e811b8607.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/peacock-tv-stream-tv-movies/2e16aabd3f879eed2d3b10f28af2f0d0263ccb9f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/peacock-tv-stream-tv-movies/3791d99aa2c16eb0a2513c5689de3e913585bc98.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/peacock-tv-stream-tv-movies/5447f382164df606bbcc6c6a205338d4fb7c136f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/peacock-tv-stream-tv-movies/b19eca5947448510a83fd687e1276f835faa43e3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/peacock-tv-stream-tv-movies/3cb87f299f7afdd729705749b2aed8d1a2ec8a49.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/peacock-tv-stream-tv-movies/81e8213744fe8f72e09db3c5f780847d337d4af0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/peacock-tv-stream-tv-movies/2228af9e6def74ab72338cb06fdeb5e00a7f7750.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/peacock-tv-stream-tv-movies/ecca4175f2055fbd4d4e08d3391bc61242d7769c.webp",
             "is_video": false
           }
         ]
