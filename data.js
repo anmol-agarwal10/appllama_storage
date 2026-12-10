@@ -2251,6 +2251,319 @@ window.APP_DATA = [
     ]
   },
   {
+    "id": "6743614509",
+    "slug": "ai-photo-video-generator-aura",
+    "name": "AI Photo Video Generator: AURA",
+    "subtitle": "Dance Maker, Headshot Filter",
+    "publisher": "",
+    "icon": "apps/ai-photo-video-generator-aura/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$150K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.1",
+    "ratings_count": "4.8K",
+    "rank": "#1",
+    "total_screens": 52,
+    "stills_count": 51,
+    "videos_count": 1,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/ai-photo-video-generator-aura/f6bae6e37645dbce34cc18888b04b550ac319b1b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/ai-photo-video-generator-aura/503b0c1b638cc09d967186f129518b64baf3a903.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/ai-photo-video-generator-aura/5538dfec5b8bd06418fab60b16140864278b6e50.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/ai-photo-video-generator-aura/8c77efdcf7f0c1fc3266c4b5e0c0660ecd935c82.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/ai-photo-video-generator-aura/4c28df5e252b02a0922b22f8005dd35b16307c69.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/ai-photo-video-generator-aura/52103b86334ba1ddf89ba4b49a09baebd5b7232d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/ai-photo-video-generator-aura/3ff7645fd4ade5c810f487acf5c97bc5cfa1011f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/ai-photo-video-generator-aura/1c46875af1d728297bf0aaedcc14fbe6bab99a99.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/ai-photo-video-generator-aura/35695c07d9e4f7fd369ba7a5a4bcbd5006335c29.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/ai-photo-video-generator-aura/4cddab27a4158abdfeb4a647a54900b06d6d4f37.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/ai-photo-video-generator-aura/859891c1d03612cb68a973823e0aae6cea6a6e2c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/ai-photo-video-generator-aura/17c8af9bd5dac329dff47a9206321e7d73b44c32.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/ai-photo-video-generator-aura/cef80726fd5bad87b1a662fe003c093a3bbed2bc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/ai-photo-video-generator-aura/c8e4f7ade0ec4fdd8d888674db3d135d9c547eac.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/ai-photo-video-generator-aura/3a66e2c5d142e0bd6a6d954f0b2dfd3578e428c7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/ai-photo-video-generator-aura/26b80bce4be5c7caca51783fe974c834b24cc92a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/ai-photo-video-generator-aura/0b15daf158e02c8c26536c924dbaf3bdb81df224.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/ai-photo-video-generator-aura/541813ea12f39199afb28f20605e0a2ae2e5f350.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/ai-photo-video-generator-aura/835f58d2477cad76bf480f33b9cd106227d705dc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/ai-photo-video-generator-aura/d1fc1c31dee0de8ececba02d9202b51ba1f4042c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/ai-photo-video-generator-aura/49eb6a35a42357ceb0d30ce25d66a94a76eec036.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/ai-photo-video-generator-aura/c77fc67cda50cf20e1f04dcc09c57d4fe92e1c79.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/ai-photo-video-generator-aura/ad04645504249342384e3e61ba239e37f7136e55.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/ai-photo-video-generator-aura/b2c3136cefbfb2a94a7c9a6fad93dbe075200199.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/ai-photo-video-generator-aura/616982489730c6ab0acdc2c97a4eb1c1b0b1f495.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/ai-photo-video-generator-aura/4126fab83971cf46f88de1da8b9f144d55f491dd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/ai-photo-video-generator-aura/9001cb66282b0b8f9056b78c00e89ea91340a41f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/ai-photo-video-generator-aura/907bc7557fffa2e43a8734faedb6c13f7c15201f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/ai-photo-video-generator-aura/24ebf5f0aed25c4b22cab1d9548f2d7a49fd9135.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/ai-photo-video-generator-aura/5dc8fcb5dbef2aaf92888c2fb22f0b5d7499e302.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/ai-photo-video-generator-aura/19df2b098ae072b969d2bae2c4b7ec504544bdef.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 32",
+            "src": "apps/ai-photo-video-generator-aura/d6869b107519e4acb4fca8f8ff1fef34848027fa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/ai-photo-video-generator-aura/cd3843f05ffd07d74a3fbae3b1b30aae56b8bc80.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/ai-photo-video-generator-aura/1813953d10f06a9e4d20036f8c72af630f7e26f1.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 35",
+            "src": "apps/ai-photo-video-generator-aura/b0fb1b7e5b6a9968a5fdcf5bf5cdff0e384563ee.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/ai-photo-video-generator-aura/f30e1156ef4d8b9e962d32fb5d13d903fbc3d60f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/ai-photo-video-generator-aura/f1824836deddcca68ac43deaf47cfc4949e9b1bb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/ai-photo-video-generator-aura/437b5df85ffa8fcdf843b7a043568c3fb9c1f442.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/ai-photo-video-generator-aura/25dfe6a4f298b79bfc320dab51d3359f99bdf829.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/ai-photo-video-generator-aura/afe84934afb3e912913d482f3ace65cbe12ef623.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/ai-photo-video-generator-aura/d3c8b059a010b1b86e01bfe4aed209b757310f83.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/ai-photo-video-generator-aura/ef64b54ec1f3980e39043eaa3ea0cb911ace8419.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/ai-photo-video-generator-aura/9673a8f296ee512ffa447158d7cf8a058a62503e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/ai-photo-video-generator-aura/8403f4be06b37d4677b75d9af7a325c326fdc0d9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/ai-photo-video-generator-aura/de52600a3fd4766add11d83973e206dcdf165157.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/ai-photo-video-generator-aura/532451b0cd34c7b20dcb1daac9b59bd5910ed3aa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/ai-photo-video-generator-aura/459d34c2241d3bfdd8c061b17f58add51094aa24.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/ai-photo-video-generator-aura/9fb88a5fe4619aff959c82c39c92e67e0ef564dc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/ai-photo-video-generator-aura/6d45f3f1b4b20aec5c09feb11c6b65ac3ff645fd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/ai-photo-video-generator-aura/56c368045dd8feff2c5fe93d1e57dba927c4ab63.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/ai-photo-video-generator-aura/7d678f637416f37900e5f8f3c702d61afcc40d4f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/ai-photo-video-generator-aura/8abff535707e0d9e18ee3ab76fce3d730d2e6e8b.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6762319708",
     "slug": "anijam-ai-video-maker",
     "name": "Anijam: AI Video Maker",
@@ -17350,6 +17663,234 @@ window.APP_DATA = [
           {
             "title": "Screen 82",
             "src": "apps/neateat-meal-planner/888dee0353268e3906b1d69ef978fded38e235b4.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "671845403",
+    "slug": "new-scientist",
+    "name": "New Scientist screens, onboarding and paywall",
+    "subtitle": "Weekly Science News Magazine",
+    "publisher": "",
+    "icon": "apps/new-scientist/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$15K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.8",
+    "ratings_count": "5.7K",
+    "rank": "#1",
+    "total_screens": 35,
+    "stills_count": 34,
+    "videos_count": 1,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/new-scientist/389e6c78a13d6331f98a6d5320afbcd9a6d7a8de.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/new-scientist/1af127066795c8ee10b7e7eb5f9f6436e9a3f04e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/new-scientist/c4ea924b2a1d874886979ac9a17352e49c9bd920.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 04",
+            "src": "apps/new-scientist/848dcb1fa041eb4c26fbb656467ce0edeb4061e8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 05",
+            "src": "apps/new-scientist/621ec0856e75c09d70b9969e535708335e07c56d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/new-scientist/4d64549e76cb23b3e048ad3ac97c074419a505b0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/new-scientist/f3c76c3f47347f5eb4e1e6570ad1c4cdb53f73a9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/new-scientist/86a860936dd7467aab6d7355ac3cd08d1b5d9311.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/new-scientist/976ba92eee87afd2e9299ad768f9c028e87a46c7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/new-scientist/4ed28afe61c8378f7fd4e8dfcd1effb2e20b2c06.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/new-scientist/c98e302a112d3fe29182ec3a23573991e1a30eb7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/new-scientist/f325ee33bcc9da7decc39bcd92ecaead76f0c8e5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/new-scientist/6537c5dd3f124d50bd218b813f39ac5c27d704ae.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/new-scientist/a9d6d5b1cac5492f594afd052d971d843eb39256.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/new-scientist/89858bf0437e255d92edc1eff9bb043131869182.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/new-scientist/7ecb323abc66e00eaa1815955e1449b60c55aa9a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/new-scientist/e17c8ab4771fb2d6c951fc681aba4a909d96bccb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/new-scientist/b32882ff909a6b58b1ae221a9a67a3a1d3bb55c4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/new-scientist/245f08f9cae3bcd91d2eb1e61a1bfae28dcb2cbe.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/new-scientist/e74813f48dfecae53b0d08b71a32891b8535abdc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/new-scientist/585490c3fe1585b3e393a4b5834c7c1edcd3d43f.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 22",
+            "src": "apps/new-scientist/e619aa23b84a9cb0513446d2f7c2c298e99e8e23.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/new-scientist/9eaa8949e89372c6b477fefa79f8554bd6d1b1ad.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 24",
+            "src": "apps/new-scientist/e6f1f9305acc9e4728ce7cbd52d6151a4ddca6b1.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/new-scientist/767446ea4de24d4938a92a2999785f91ee597ade.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/new-scientist/55827ddc073999f72778b604a6016baa0f304933.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/new-scientist/78e0be5350e09014d380eaadabd0c13b5947acc5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/new-scientist/a77106e80e6342c7815636759f59c918a2a45e78.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/new-scientist/57ece61c0c262c2dcc80bcf5620caa27f7be5791.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/new-scientist/e4fe7acd759f7a857e2f050d44d76ba16c2dd100.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/new-scientist/d8f670d81dee3c20f3c071f3985839b8b45dedce.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/new-scientist/08f8d0a839d3293192d8d481a5ee1d0ae0af71d3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/new-scientist/8fd3da8a8532ea8a55fd0f02ed6295e74f3da155.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/new-scientist/c275bd22718ef72c482e25567eb0101b12d32724.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/new-scientist/457a49dff2c858839697a2fd5d93807b1ed19699.webp",
             "is_video": false
           }
         ]
