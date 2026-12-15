@@ -26146,6 +26146,529 @@ window.APP_DATA = [
     ]
   },
   {
+    "id": "438596432",
+    "slug": "video-star",
+    "name": "Video Star screens, onboarding and paywall",
+    "subtitle": "Music video maker",
+    "publisher": "",
+    "icon": "apps/video-star/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$200K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.1",
+    "ratings_count": "89.9K",
+    "rank": "#1",
+    "total_screens": 94,
+    "stills_count": 93,
+    "videos_count": 1,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/video-star/3ac182d507b6ffe4d631bb0c24b2b427bdc80d33.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/video-star/f69359fb3c4fed0b28daa925d2393a7b6c56d6de.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/video-star/c7192931638fb2a0531b843ed1b7bdfacb545c10.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/video-star/87a964e853e5c7db6873afceb809ed93e3cc76e1.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/video-star/52f8a489476379cb44ac1cc9ddedb8c186ef4081.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/video-star/ce4ddaa32ab0c4516a0222084cd70b4c08ef71c7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/video-star/f1dbc6267c85ffa0a2aa4456d8586273027ed475.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/video-star/277e2b90be066837056f9f0377ae83d6889e6486.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/video-star/4b556e55c8b893639111c2521ac4a6675db4dc92.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/video-star/9cd6e9d52bc2fd03524a8f908e23ebc9bcf5d169.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/video-star/1f54f59df18221084aaf33278b886c620364aeec.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/video-star/7907811aa23be82ced8acf52c88a352424405cda.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/video-star/63f006a6bb42719188e66810f5e4f40b3d21f1e5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/video-star/cb59405e99e052e560a95fc4d2562e8048fadbbb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/video-star/dc1ea268a3b90c91c9a83e0723791bbbb0703898.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/video-star/89848b08cb69f0818cb54453c0d0a0b213bedf39.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/video-star/2353303f33ad1f3306a6af39c8fabe12d7bba341.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/video-star/ea023db718a9deb091e3f76a6f299629bf8ce6e2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/video-star/567ba502d69dde844d2793353ef73782261d0e6e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/video-star/fe27ff0535fbe599adc5d251de13093940a13f3f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/video-star/bc328f36414d25e31056e41120d9e2a6935efa55.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/video-star/16761d9b1403a1df18606cc01a46143558c20b00.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/video-star/506d0047555422cff62c743bfd894a922160b1ec.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/video-star/430e6e1d285618660c43c58a3200d7367d3fe515.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/video-star/9d24cf7f2fb82cb28091202b7d9616f4b4abeba1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/video-star/a7197ae7ae6fe20c068b5b36fa5a359e895fb8ca.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/video-star/66cf3773a0a03e6b5b660b4ac31604ac32be084a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/video-star/eb2523d75d099cf5803ec6c4fc9a418ce86cf4ff.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/video-star/319a13c031eec0c995b1cb08a80934d6112aa4da.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/video-star/7df34b0e9e6c3dd6369b412c2a998b6ea98363cd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/video-star/cbccdba5a2e32256d80475e3b8316be65df941b5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/video-star/463a8a7fabcbc63ab70cf9c3149744c6041a8783.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/video-star/482546e218a3fa4bc2a7985d1f932ea70bc9bace.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/video-star/5a181b9e1214b635dfd2d0de339bf5a14ea2d56e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/video-star/4cfec92159fe2f1cbb763cff50c184422b3311c2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/video-star/e12c83d22dae5a6d349f2e3e23642edb720ff710.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/video-star/fe1e03256f81ed587a49e7d63ad63a583b803e2d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/video-star/009aa703123eb8218a92bb356b7c71b3f4621b2d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/video-star/c9dbde026328e37ec39a0f82374079068a4a67ad.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/video-star/a1d3da5c46b65fe7eded6828132d04ec7754553a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/video-star/1e6e513a60197bd9288f195d115c40923c322770.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/video-star/dec0d2cb334440933248d0e3abdc382c9711ece3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/video-star/8f3cf9777e8d1d7b97f4e3c15d21250d5bdaa6fa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/video-star/d1427cd655f2dd57f148f2340a3a73c920a57ecd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/video-star/4897c0d348c0f080c62a1eaf16c36266410431a0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/video-star/f01c83af68d006bac59cea7f30a32abdc8ee513d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/video-star/22ae15b76c6bd8c18cf24ca3db8ee5f712622ed6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/video-star/75543ce971241274ae9c0debff23f3d55562687d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/video-star/53195264b756433162f051717c5e8126abb91d51.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/video-star/4c4945d95d7cf3a54de2bcd058bd5c0c5f5f0bed.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/video-star/97a746aa0526ba43f6f1492b7f6db1ae6673b376.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/video-star/88a6dba9355ff552df782d54bc9c2c1b29f9be1d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/video-star/96ff99375d92f586b1ca9db2b4a4027a7695ef9f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/video-star/c91785e0d547fa9252e6634d61bbe94c64522f49.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/video-star/c8e555aecd257d17df9d7fbfc82a36f23b350b49.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/video-star/543cb0380716d787d708675820e0a305732e9684.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 57",
+            "src": "apps/video-star/41d89955ea1a6428d2dc320691bf6e0108d6e03d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/video-star/555c21bab3c475f8d46a0eeabcd0b044d5347461.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/video-star/4c0eed926b1081fa69beb2c37505ad7f515109f2.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 60",
+            "src": "apps/video-star/d5327cb9a7cfea7d5b033e7cf032a174841407fe.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/video-star/6a1cfb5aaec4ce4e9e5afaf7c111bce6cb0221dc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 62",
+            "src": "apps/video-star/eefe63cd8faeb65cad97256c510da248c664c7ec.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/video-star/ebfc014b9d1aaff0a410d4d4a7daead224b5ee95.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 64",
+            "src": "apps/video-star/f27551c1eaf56c5e0d410b38e67bd1b0ed6fc7cf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 65",
+            "src": "apps/video-star/2b9b0f7d5ffd938d019de30ae862e40ca4ab3d68.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 66",
+            "src": "apps/video-star/e56c2f16af66ef0a31666dc5a428e73738a740f8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 67",
+            "src": "apps/video-star/84041be2d87e20260ead496086ca8c8fb97f1395.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 68",
+            "src": "apps/video-star/8d8b6da98fccdaa0172b49a4ffb3832f8473795b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 69",
+            "src": "apps/video-star/7cc68b92cc812cb103417da707b4ece4b08b9294.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 70",
+            "src": "apps/video-star/561ed3dc21e56b56b365586f3ad24566edba4041.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 71",
+            "src": "apps/video-star/7358e9e88f21dcf3bb2c03a11c90013ce366b7cb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 72",
+            "src": "apps/video-star/25dda24e23f3703c959a0d6fabc89a40f0027f24.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 73",
+            "src": "apps/video-star/3eddd7d6cbed8ce80c510ed8537fd2b8d5b50bf3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 74",
+            "src": "apps/video-star/ef636de0502ffe89106758ac5a2cf322c1c8174a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 75",
+            "src": "apps/video-star/e2b62f7c5e129f20e33c8e427055cc6b55c0b9fd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 76",
+            "src": "apps/video-star/f2a08c87c974a5646d4e2a2538361147059d8f80.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 77",
+            "src": "apps/video-star/660f12fa40c77e041e70ce42d2ccae776ae763ac.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 78",
+            "src": "apps/video-star/a6a2af6135b74f6dac5a948e7f6513d2c2c83c27.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 79",
+            "src": "apps/video-star/9ddb5d7e551ce674e7c7de91523a18407810bb3b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 80",
+            "src": "apps/video-star/7d03eae7ab13bf3f35333f2740b1013248c6275d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 81",
+            "src": "apps/video-star/a68ccf8a2068b1288bd25f9bcc739ce9b4ed111f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 82",
+            "src": "apps/video-star/1af1a477c692762f40fb90e36563778440b457fc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 83",
+            "src": "apps/video-star/360d5652d20f33086bee8978e6880de35b73a2f7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 84",
+            "src": "apps/video-star/ead379aa6cf727b1ff414056695878665218bc4c.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 85",
+            "src": "apps/video-star/ad10f285f8fc4dda20a3cf8e1aa3d5d9da7a0534.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 86",
+            "src": "apps/video-star/64d8ae4a6ee623b1230d0638f02bfd4f652b73b5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 87",
+            "src": "apps/video-star/bb0030c2d6d35c83f7b9a238026593ccda75c9a2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 88",
+            "src": "apps/video-star/3af5b001bc8c9d746363fcc2c0def2ce35cb88fb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 89",
+            "src": "apps/video-star/c8ed98f7d68cec34fdc866eb3ea6e6949c8c08df.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 90",
+            "src": "apps/video-star/1d6dc5aad75f599deb276e2b0798d56a502e16f2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 91",
+            "src": "apps/video-star/e69c04740df33eda034088d5c649a1b497b2fdac.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 92",
+            "src": "apps/video-star/a3632fa2e4dc941fe274741614114a2caf2c3845.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 93",
+            "src": "apps/video-star/d11f5ed30e897447fd2b0d8b9b1234ea125f9f30.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 94",
+            "src": "apps/video-star/757d57eabb8d23a8c0ad67339d21a789fa00ccdd.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "1639508158",
     "slug": "vivisticker-carousel-story",
     "name": "Vivisticker: Carousel & Story",
