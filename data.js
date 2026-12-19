@@ -14814,6 +14814,194 @@ window.APP_DATA = [
     ]
   },
   {
+    "id": "6752803014",
+    "slug": "joguman-daily-calendar",
+    "name": "Joguman Daily Calendar screens, onboarding and paywall",
+    "subtitle": "Joguman Daily Calendar screens, onboarding and paywall flows and screens",
+    "publisher": "",
+    "icon": "apps/joguman-daily-calendar/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$13",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "5",
+    "ratings_count": "3",
+    "rank": "#1",
+    "total_screens": 27,
+    "stills_count": 25,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/joguman-daily-calendar/46545a6cecd723d9a4eea8536cf1117ec434e5e2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/joguman-daily-calendar/6d1c2e0938771dcfa10ef8a6f42e87815a7872de.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 03",
+            "src": "apps/joguman-daily-calendar/e100b5df4b44d27a24a42859eb0985145ea1d49c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/joguman-daily-calendar/ae072ed9967af2c378191f19fa01cec95346dbe2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 05",
+            "src": "apps/joguman-daily-calendar/b64a25a4b080023075be30e0a382445a34652f71.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/joguman-daily-calendar/4a1a642d52042192daa4fc19c7a0709fa77ab09b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/joguman-daily-calendar/40e94b26e282eb7a15178e360f37f23c331f64e9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/joguman-daily-calendar/48fd3555f35146f61cfe8794aef2a6bf494bb501.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/joguman-daily-calendar/ee73b28afd2db4cfe26508b4eafc70e8e7373091.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/joguman-daily-calendar/8f89c3f079a93bb2896095335c5b45cfaedb0e04.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/joguman-daily-calendar/8840b57c55b1acf258369ddcc547acda1e1594ca.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/joguman-daily-calendar/5e35c1a6895495d8fd49caf2f1dfbab26ef1d6e1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/joguman-daily-calendar/b5c7f04311ee37145e5145ed2ae531fec4f1b3b5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/joguman-daily-calendar/8108e14fc4158c6f6435fba598a423e568731c2b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/joguman-daily-calendar/72876184655544fd021c60f0ab7e245ae77af85a.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 16",
+            "src": "apps/joguman-daily-calendar/72ff90a4f90b6bc2038f7b5e584a38f1f0d7cff8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/joguman-daily-calendar/9035f880a5f42431ee8bf021468a769e62e3954f.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 18",
+            "src": "apps/joguman-daily-calendar/9e46371e9d64b13f616d859a31664be864682e14.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/joguman-daily-calendar/6758526df10624cea06e450a4e053f9fe47397aa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/joguman-daily-calendar/c2849e13fbf25ddae3c1916e03fb19937d893612.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/joguman-daily-calendar/61b5a84d4293f7ff5fdb4e124a7030080787bb2a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/joguman-daily-calendar/1eaa1379723df7a0a77bcedf4530858f0183d93c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/joguman-daily-calendar/93a6a30eabc777125e045e2358392d17eb13ecf8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/joguman-daily-calendar/f54e584e56eb84ba4ddd72ebf2ab3a0250133f4b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/joguman-daily-calendar/6027f2933cc93869ac918c29effae04982c2079f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/joguman-daily-calendar/4b272dd9ee053f3c86e77a39b9e50786db3bcf17.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/joguman-daily-calendar/97d51f7cd455ad9e7546022a4482236ffcb9e455.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6749455368",
     "slug": "juno-chronic-illness-support",
     "name": "Juno: Chronic Illness Support",
