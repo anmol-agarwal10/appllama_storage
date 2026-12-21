@@ -2564,6 +2564,429 @@
     ]
   },
   {
+    "id": "297606951",
+    "slug": "amazon-shopping",
+    "name": "Amazon Shopping screens, onboarding and paywall",
+    "subtitle": "More benefits, fewer steps",
+    "publisher": "",
+    "icon": "apps/amazon-shopping/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$45K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.8",
+    "ratings_count": "8.5M",
+    "rank": "#1",
+    "total_screens": 74,
+    "stills_count": 72,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/amazon-shopping/2f9b1c77b14fc3d5cf547f75d285825747fe8e3f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/amazon-shopping/5d2abe7490408a96aa0b5ebb16d394bd75c204c3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/amazon-shopping/22fe4be97b67c5b2ff9771dff154dd5376e4a18d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/amazon-shopping/b16ae4acf1c1c659050c5284b3c19cb67b7b9c99.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/amazon-shopping/164198d33aa5cde7ec6dfd5d4c858b5f70117b93.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/amazon-shopping/cc20d26654284183d18c3ee10cd4ffd1ae7acbb8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/amazon-shopping/2cf78f9d4a44e1a82254e17fc8cdf5d4aa3f27ee.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/amazon-shopping/db003450d6bc7549d27474d56cf7b7e91f6004f5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/amazon-shopping/1bfd269fb44e1867333090529bb59cf14cf2a197.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/amazon-shopping/d5df946581afd9fdaeecc407bd30749adfa84dc6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/amazon-shopping/b3f6a09210ceb0410bb93e9c770fa9d2cc538d29.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/amazon-shopping/8d8cc68ecbc4a0c1a20d12ec5fdf9d9adb95c89b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/amazon-shopping/c922d2b47807dc84b4a620972d9b64f33eb8c2a4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/amazon-shopping/611e459d5c8868cd4962cd7f381141c9156f8af0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/amazon-shopping/de0b05442f752cb4dfa2a69005b6e8b87992a757.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/amazon-shopping/0fad99254bcff5d4eb48c36db540528a652a3e87.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/amazon-shopping/4c839784e688a4e078c38795dc887379ff7cf5c4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/amazon-shopping/dc10b2d165d1664a9af2443bfbc5b0e8d7c43291.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/amazon-shopping/596861cb06a9475b751b9838157a13dd54d1ae27.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/amazon-shopping/ecbbb69dc64fa2e6befcae60975801b661a54167.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/amazon-shopping/35b216d0126b3e3136bf0a27e7cfa7022c55a58d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/amazon-shopping/03803276ef66878c1592059f72dd22faf61f0d81.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/amazon-shopping/f60897d7759539d2173fa3e075faf53805acd2dc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/amazon-shopping/b78234e468aadba9195a1c6f34328e1a5d4e8c0b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/amazon-shopping/594b44e6155c13dc8a2da06c63f41eb53767fb7b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/amazon-shopping/3fb7e4e18fe908c0663a6df1b965ecd14700c008.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/amazon-shopping/4b72358991908ce68f82b3bad6c25e3356a97fa7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/amazon-shopping/fb0a2dea66f834c8796805707541f14e779f38ba.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/amazon-shopping/a2224a5794737d1765dc949fccea949383629d9e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/amazon-shopping/ebf05f854ebd9982ca6af0b1cd02642aac472929.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/amazon-shopping/7e30bea41c33f2811e5f05450ffe018ff52d23ef.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/amazon-shopping/d61f0d7ff9bba88e33a11240990a043701e8aea5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/amazon-shopping/cba0fdc4f9711666bf384a9d766bf886d2c952a5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/amazon-shopping/90e0ab6ac5e22f2353501e9a635cb25410d995a1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/amazon-shopping/dfa9dbdd1497fa1461aea00fb0c1394ef757b516.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/amazon-shopping/0aab7351e1bc82bfb020f1d3a5c378b500e629b5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/amazon-shopping/a13b5624c601a19b3883951f97a2151509747a90.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/amazon-shopping/885eeb6ae0293d2ff487d73c5b369204f3f08ff5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/amazon-shopping/f0c84ad5665b4bef0d7958051d6094c1a18b8c87.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/amazon-shopping/14adb983524ac3ae65e2efefebaf30c148b396a6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/amazon-shopping/9aa9b16e151542cbdb8551083234dfd993246a0f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/amazon-shopping/c78a56e2c52f0ff4122eb46b77fb743646f311e8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/amazon-shopping/48e3f8d6e1e90ad181bf50e3796919d18f535dc2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/amazon-shopping/aba442d8c1c527acd944267b70f0821291cde979.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 45",
+            "src": "apps/amazon-shopping/0bbf236887e94afd3f876fafbce2510d28a619d2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/amazon-shopping/fc722e1da261f92b913432a5b5346a54a37db69e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/amazon-shopping/b33fb6a7359d2cf5826561b1bca4602caf8fd63f.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 48",
+            "src": "apps/amazon-shopping/247e6f69a8e0fc6f03ac551cf50e1c4cdcdf58d6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/amazon-shopping/0fa474c35d91e28d0ca2103f64f48dd69a4c2b19.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/amazon-shopping/d36e65b0b881d533d27ef2b970958a14018dea00.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/amazon-shopping/c9c8b6e544ef4ee81ed09fce97dfa49632e495e8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/amazon-shopping/31b9f65f23a390beaaedfc7f85b680f23bb0aaac.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/amazon-shopping/64f2edc453346cd5e8840ddbcee6cd317ab3cc94.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/amazon-shopping/dba71858e2ce5c7073d8c7f33cd12aefef77681c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/amazon-shopping/649e9c94ff7f9773e31804970e49a9c4cc5eb567.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/amazon-shopping/d23d96be29352126499811bcd089283e17b7d16d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/amazon-shopping/7aa77fe0912a25c209a828cfcbc1ecfadbe7661d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/amazon-shopping/d769f6a66f451f571efb871dc63844823675dd75.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/amazon-shopping/090e13e6db657a31900ba272112bb514f4ff5f20.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/amazon-shopping/0bc0e7ec931437a80873e93728c4b632a654b134.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/amazon-shopping/7f7358439046d0ecb0b1d4daba0b4b173edaa34b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 62",
+            "src": "apps/amazon-shopping/bfcc7fb8998c89c89635a7267cddd0fd5522ca16.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/amazon-shopping/bf02b79ede6a37cf4824b0cfe3a13a793d2f5be0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 64",
+            "src": "apps/amazon-shopping/6c478b536c79b39202d51444fb1f7a6816b77069.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 65",
+            "src": "apps/amazon-shopping/97a3b2b5769c9d8ee91a51e48984100e0d3bbbd2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 66",
+            "src": "apps/amazon-shopping/87ace93a330f530946adc91a420e8c1930991b95.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 67",
+            "src": "apps/amazon-shopping/e49580a4db7b66924e8148dc2756e1a404658c94.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 68",
+            "src": "apps/amazon-shopping/9095f2efea7c80f5b37bff3c2e72998133ed44e3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 69",
+            "src": "apps/amazon-shopping/278f912416a0759da33f18035d30918422cfa6e6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 70",
+            "src": "apps/amazon-shopping/bdb8156d64c60228dca5c19dc1e59d4eb33aaf5c.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 71",
+            "src": "apps/amazon-shopping/087eae686bcaed47ad8487c8bbb5bf785a0aa075.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 72",
+            "src": "apps/amazon-shopping/bbaee20bdbea836183c168e7b8849ff185db03c5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 73",
+            "src": "apps/amazon-shopping/233fffdf0f43855bfff4abc8ba49af99967899dc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 74",
+            "src": "apps/amazon-shopping/01a3097d44706f959811776fd5ccd7af2ff23fff.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6762319708",
     "slug": "anijam-ai-video-maker",
     "name": "Anijam: AI Video Maker",
