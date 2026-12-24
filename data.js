@@ -24822,6 +24822,574 @@ window.APP_DATA = [
     ]
   },
   {
+    "id": "6749344165",
+    "slug": "ridepal-mtb-trails-gps",
+    "name": "RidePal - MTB Trails & GPS",
+    "subtitle": "Bike Tracker & Offline Maps",
+    "publisher": "",
+    "icon": "apps/ridepal-mtb-trails-gps/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$6.99",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.8",
+    "ratings_count": "3.2K",
+    "rank": "#1",
+    "total_screens": 103,
+    "stills_count": 101,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/ridepal-mtb-trails-gps/449ea45fb3d11473565d72c91e548562fa3130d7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/ridepal-mtb-trails-gps/0d5027503a847b3ea3c319d73329e5fb9a89f6a9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/ridepal-mtb-trails-gps/dfaaa8b3d72227fa9c7e9cdc4d007497309327e9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/ridepal-mtb-trails-gps/2b6365d4a7726feec81010cb7c6bca976f7e08ca.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/ridepal-mtb-trails-gps/d8c6b2a9ee693bc0ecf0fdfc9e0f9311354f9fd0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/ridepal-mtb-trails-gps/e2dbaefcaa0bb20645a8bc2ab772b84d61d486e8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/ridepal-mtb-trails-gps/a5daec9fe01c516185d54c3fbf77e9debb56be09.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/ridepal-mtb-trails-gps/94e6c6b4b508a5a99c69b7cdde39027984d8e9fa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/ridepal-mtb-trails-gps/983ee6abf3563eaaedead7a4309798d9fdc31fc1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/ridepal-mtb-trails-gps/694cb03b3f626f3b1f19a18b54b990a2b254cecf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/ridepal-mtb-trails-gps/801d98ad36eccc3dd54fcb2ec8a6a54765ea11a7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/ridepal-mtb-trails-gps/232d3e6f0acb9cb9d5f550e0d51874a9e7a0b28f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/ridepal-mtb-trails-gps/4dd1cbc3cd5c7bfa629a4b6df1984775fb90f61f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/ridepal-mtb-trails-gps/fae3daf16b9992860119385deb073e6941f14174.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/ridepal-mtb-trails-gps/8d6bcb661c648d0e041e7f00b89bf25f8dbe7160.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/ridepal-mtb-trails-gps/aae911a0b1046eccf8b2e294dd676f2ecb65ad34.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/ridepal-mtb-trails-gps/ffb5f4b0669f8997f819c39f3c8f2cfc74be18fe.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/ridepal-mtb-trails-gps/2e7b3b84edd92c0273dcf7e139db3bbcfbd6351f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/ridepal-mtb-trails-gps/1a80587867656420ef7f061ada64b6eff03692f7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/ridepal-mtb-trails-gps/48391506009477b29a16e79f242d4ddf561f9170.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/ridepal-mtb-trails-gps/62289ca2e971e02a55ec137fb8390c5116e8f7fa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/ridepal-mtb-trails-gps/acd32b5b44b9458e3beeecb765ca364b9e782207.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/ridepal-mtb-trails-gps/00b549128812a31faf430e67c890eb6b9a7549de.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/ridepal-mtb-trails-gps/6f865e9752b9ad6cffbd07dd2b6169dad09e9ae4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/ridepal-mtb-trails-gps/acd826881b4c86a1f89d17454f5400a4fa4b9174.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/ridepal-mtb-trails-gps/1edd19f5b8a57401e2c66d07a418443866ba9cef.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/ridepal-mtb-trails-gps/5ec137f6c6349aba1b7f75992ad3010700f2cca0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/ridepal-mtb-trails-gps/84bd02635e257d917b54a80a78d1f2b9ccf8dfa1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/ridepal-mtb-trails-gps/f133fe53599922bbd78c45b9ad1c804de252eb06.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/ridepal-mtb-trails-gps/d3ef409d3f70fc153956be74d26dfa4fbdef54cb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/ridepal-mtb-trails-gps/eeaef38b65a3f425a60f1e848d8c89f51f7342e6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/ridepal-mtb-trails-gps/10d7b1957c3d0d8882a3c9ae39ac7e52e8a0e79c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/ridepal-mtb-trails-gps/918386c9a99eaa75aae10d897854d5c805342171.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/ridepal-mtb-trails-gps/2388b34a26638bd3c1464deb8c508edba3fbb462.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/ridepal-mtb-trails-gps/fdad3e9d3d88150f75c0d01e5dc810c441460133.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/ridepal-mtb-trails-gps/ea3c44161978759c66e446fd354f27b84255ea66.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/ridepal-mtb-trails-gps/f95f07b3c1fb4f7fee8f8ebaf6dc598a7a43e5c8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/ridepal-mtb-trails-gps/bd15c16dbca8ce172e406536ce08108cb1f34a5f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/ridepal-mtb-trails-gps/e28c23bd0484d0c25c9568f7e2b0800d93715c9c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/ridepal-mtb-trails-gps/43d54d618d68a5350a7bf6d0bb1a0c4b37fa4436.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/ridepal-mtb-trails-gps/8d97978c241961e29950b446f6a7dccd4d7d9a8c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/ridepal-mtb-trails-gps/51116a5f0840c0fcdb808a48ce11fd1d8d6a388e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/ridepal-mtb-trails-gps/cd63a8d1c5f1c770f0a53619bc3c0afc54b29bec.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/ridepal-mtb-trails-gps/9bfa4eb35ef952cd8dcf5cb35ce6c311d01b0fae.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/ridepal-mtb-trails-gps/e1f24864cb82495991f853f2ce71cefa1d73701b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/ridepal-mtb-trails-gps/a11f7083912ffea39c80f90037f7c42ccf1865f1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/ridepal-mtb-trails-gps/159059c2fe30fe460860c3ca7a12320a0c5383fe.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/ridepal-mtb-trails-gps/6c8597b21318429da9082b3da76e23dab8f07eb8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/ridepal-mtb-trails-gps/8a50ba1f3187efbe6e746b261a5a1182489fa30e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/ridepal-mtb-trails-gps/8b4e725e1832825132009a698d00684a192ac607.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/ridepal-mtb-trails-gps/e2414228dba39af57b6c9a5548f0e9f2eee338bc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/ridepal-mtb-trails-gps/624794a239987bbf3235738ea8643f635b0e73f6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/ridepal-mtb-trails-gps/75204d5bff15a22e9a665c6b8b45934765fb0b00.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/ridepal-mtb-trails-gps/bb4ef740602ded103254b66d2232b8eac8f81367.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/ridepal-mtb-trails-gps/604e3a3dbefe45c6f32f75ae787a77d02f4e76b7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/ridepal-mtb-trails-gps/59b236f5446148f6d108c0bd11c15a222b415ff6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/ridepal-mtb-trails-gps/b86b3e4ee66802e5355bdc01a521484b87aa36f9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/ridepal-mtb-trails-gps/5feb138cc07c617fa452bb31929510cdc9728044.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/ridepal-mtb-trails-gps/4da90171e2110a8d3391f38530fef689dea84eab.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/ridepal-mtb-trails-gps/e5560fc2899bc587cb2007f0c1ba1ffbb54dea0f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/ridepal-mtb-trails-gps/b9ea351ec0079ec95760f548b6129d2bccfa586a.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 62",
+            "src": "apps/ridepal-mtb-trails-gps/6f6228f9a39b458e0ad2f19a24f4d1af7c3e3c45.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/ridepal-mtb-trails-gps/d76e7d3f2f8cb406c1e3a35ee0411acfa06e1b25.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 64",
+            "src": "apps/ridepal-mtb-trails-gps/4d39ce3050e279e86fed575fb4aa67cfec9bd74a.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 65",
+            "src": "apps/ridepal-mtb-trails-gps/2122c8cce33624a6b99466700010ec5e3ee610d8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 66",
+            "src": "apps/ridepal-mtb-trails-gps/a399078b6ff3521d6eb55260e9e2714856577fdb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 67",
+            "src": "apps/ridepal-mtb-trails-gps/0efc229688082c8c7a7086ede379583ebacedee3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 68",
+            "src": "apps/ridepal-mtb-trails-gps/673ec36e0e486d758488cb19fbf3579b37b407da.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 69",
+            "src": "apps/ridepal-mtb-trails-gps/4db1e2d2ec7ea1b29a8905891f850c00518dfe36.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 70",
+            "src": "apps/ridepal-mtb-trails-gps/b6b69a30956c1192de68b171db876fad7232a9a5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 71",
+            "src": "apps/ridepal-mtb-trails-gps/32da9e116734aa76a15aeae02dc4f907eafff48c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 72",
+            "src": "apps/ridepal-mtb-trails-gps/f75b4971611f0e1d26f23f89ad1e712b9e25d505.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 73",
+            "src": "apps/ridepal-mtb-trails-gps/bc258e0126a1f207780da9a20b57d0593391f2e0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 74",
+            "src": "apps/ridepal-mtb-trails-gps/0faae66d8e896623cf12822f7aac11e376ad7419.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 75",
+            "src": "apps/ridepal-mtb-trails-gps/bde9acf880365555061feec22d8fc4911789c792.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 76",
+            "src": "apps/ridepal-mtb-trails-gps/6688a1f28f3e5166c3a030d2a3d45c17079c7706.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 77",
+            "src": "apps/ridepal-mtb-trails-gps/cc0b3f5e52f9b04232db991f1e60d2fc08a8b169.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 78",
+            "src": "apps/ridepal-mtb-trails-gps/26bfb1b6b8da57d38b1900f7964e36810a107c53.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 79",
+            "src": "apps/ridepal-mtb-trails-gps/cf158268bcf071d01f5545b84082d32ef595e875.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 80",
+            "src": "apps/ridepal-mtb-trails-gps/413caf0f1f7f1c4f821c14a9b2e8329bd687a5e1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 81",
+            "src": "apps/ridepal-mtb-trails-gps/d11d4f70895f90ed15d786d06aa916d07a18c8a6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 82",
+            "src": "apps/ridepal-mtb-trails-gps/b70da09a352506d61db964c807a893ba0d3ba799.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 83",
+            "src": "apps/ridepal-mtb-trails-gps/adead76073d2f5368c8f50d48d0f4e2529c04058.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 84",
+            "src": "apps/ridepal-mtb-trails-gps/4ebe9e8fd3a7cd218986e2bc9e568ff64511588b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 85",
+            "src": "apps/ridepal-mtb-trails-gps/76e34c4e266eea08427886caae38673475cb1d9d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 86",
+            "src": "apps/ridepal-mtb-trails-gps/f5eecb24c6adffd3dc70d91ff8846736ffd3e21f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 87",
+            "src": "apps/ridepal-mtb-trails-gps/06a52ceb7ebacd152734cea10307318b8a0cf0cb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 88",
+            "src": "apps/ridepal-mtb-trails-gps/f6127b1424bf1afea5d6e316c2296257211a3d16.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 89",
+            "src": "apps/ridepal-mtb-trails-gps/d71645b9a97f5d4f02ead30510f6506b9a289943.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 90",
+            "src": "apps/ridepal-mtb-trails-gps/86dbb0172ab9a36d7cb9a5f242e4e5e3480b4d17.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 91",
+            "src": "apps/ridepal-mtb-trails-gps/540186cf9397383984f990fdd5822e758b1fac56.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 92",
+            "src": "apps/ridepal-mtb-trails-gps/868289d5fb22c21eb968263897bfefb4c2c809b4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 93",
+            "src": "apps/ridepal-mtb-trails-gps/f091517f4b658975012613559a504b8cb37e9494.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 94",
+            "src": "apps/ridepal-mtb-trails-gps/e530db64ff47201630918fc956484b008efd4c41.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 95",
+            "src": "apps/ridepal-mtb-trails-gps/fbc630268d931f2f35550b047645036ccdf0fa08.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 96",
+            "src": "apps/ridepal-mtb-trails-gps/7d9e6b377eaadafcca4b59d864ce36251de130e2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 97",
+            "src": "apps/ridepal-mtb-trails-gps/32596996bd491d8b948cad61b4ed77a60ac8f1ba.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 98",
+            "src": "apps/ridepal-mtb-trails-gps/acdba26984f0402eac0ec9311e7e197ba945eb5a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 99",
+            "src": "apps/ridepal-mtb-trails-gps/12b4e582b75a84ac9083b79dde4db84cea9e7570.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 100",
+            "src": "apps/ridepal-mtb-trails-gps/5fee9d7b66c1c98b0b7a25fdf10646ae7d468d2c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 101",
+            "src": "apps/ridepal-mtb-trails-gps/b591782c63e4278ff410fee6cf588190bc6c1779.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 102",
+            "src": "apps/ridepal-mtb-trails-gps/795742bf521082b1405738645c836bd4dc3c1efa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 103",
+            "src": "apps/ridepal-mtb-trails-gps/5643b8b76abec48d8c5d54de7063b7d7625942ea.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "1665024375",
     "slug": "runway-ai-image-video",
     "name": "Runway: AI Image & Video",
@@ -26083,6 +26651,549 @@ window.APP_DATA = [
             "title": "Screen 61",
             "src": "apps/smallpdf-scanner-pdf-editor/aeff31d2a0e14ccb970c91cd931e0b311b61c2f8.webp",
             "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6754048419",
+    "slug": "sobo-sober-best-friend",
+    "name": "Sobo: Sober Best Friend",
+    "subtitle": "Sobo: Sober Best Friend flows and screens",
+    "publisher": "",
+    "icon": "apps/sobo-sober-best-friend/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$4.99",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.8",
+    "ratings_count": "2.7K",
+    "rank": "#1",
+    "total_screens": 98,
+    "stills_count": 96,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/sobo-sober-best-friend/a2b97a2ed129a685a420e471796335be5b1de1cd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/sobo-sober-best-friend/5b2bb146c8da52cf4113217b2f86f8d40f3e0e30.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/sobo-sober-best-friend/a8cf60a4fb2d5043b8542ac398db626ab8eeb88f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/sobo-sober-best-friend/bf9fff3c3ed2b98e6f822c82ae7afc715dcc9ed8.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/sobo-sober-best-friend/66c01a070ea9f78d707c23b974862b3dc0e4982b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/sobo-sober-best-friend/3df958bd505c0d37f1486a574d9c84242b299dc4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/sobo-sober-best-friend/b87ce47805051c425eba83a919b4715f3fb629a4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/sobo-sober-best-friend/d534dcad8deaeb800f221cb0e1918a1e8721335f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/sobo-sober-best-friend/7f3bdcfa39c8f65a54dcca0ef23dcd844afe1f14.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/sobo-sober-best-friend/1992bda262de4db4e186be73653f72ff8c4e6b17.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/sobo-sober-best-friend/fc5c295c519be997e8709fdb1984c54255ddbddb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/sobo-sober-best-friend/376dc270d7871cef8aeedc02ec3b7a30925cccfc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/sobo-sober-best-friend/6c562ded2e59643477acb440e07129585a9efaa9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/sobo-sober-best-friend/e81e1bf4f04c4729a1c8b7117ff95a864ff27e4b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/sobo-sober-best-friend/05a96e437b88858f8d7ad8124a18fa8be4147b46.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/sobo-sober-best-friend/6a5c2079e1b4ec5b0fb8298d4a34ac66b1c0c1ab.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/sobo-sober-best-friend/edff43b59f3e5069b4a75d9d84abd27ac0ae8125.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/sobo-sober-best-friend/ce433caaed321c34378ff710759de50bf8f87490.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/sobo-sober-best-friend/70287f862827975dc9ea2a7b3682d4f91b8ad968.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/sobo-sober-best-friend/29acc265c9a21bc4e04d69638b841058d1dc621c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/sobo-sober-best-friend/b6ee0b150d974b3db4702d15e248cc9c85faaccf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/sobo-sober-best-friend/abfc91120b3c5b926325c1be47751651199d1f01.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/sobo-sober-best-friend/80a063d0abf1c94826cc1f82f50a9652379162e6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/sobo-sober-best-friend/3da71d752669d1c774a1e5029ac47c9c84477156.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/sobo-sober-best-friend/e9fda9745a938c2c73dcde8ae0853cd4f06fb997.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/sobo-sober-best-friend/41f67c4a50d0312368442bae6a3a7fff106ee515.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/sobo-sober-best-friend/e64aa8153ee911c6810e56d699b4d1f442f9f20d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/sobo-sober-best-friend/b7fc05ca99f6fd671b85bfe058e5da8b98822a56.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/sobo-sober-best-friend/254851b0420ed9e49574afe044a2e57effe7331e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/sobo-sober-best-friend/c5509f8e8145c2b1de9c3dd13f0d6d362e0c331e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/sobo-sober-best-friend/b4b466c9e26c43f5f0a0d3b16d051aa5ca3701ef.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/sobo-sober-best-friend/f7e9a98957e46f4555a18ddeb47bdfa309b41722.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/sobo-sober-best-friend/9dc1aedf4affdb75a15147a6e81e19cfc0d133cf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/sobo-sober-best-friend/cd1a51fa5089abc73c01e0dd76c386070a517089.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/sobo-sober-best-friend/16bf8c3cf091d1c6706f1909966e0d35a4233b43.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/sobo-sober-best-friend/4d17c06f32e51db4417fd7298094d061eaaa1e75.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/sobo-sober-best-friend/49dbc6fa8a438fcd77c116fcf222d074a529add2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/sobo-sober-best-friend/bdff29bb1176097dd85f5b03258464114d980aa7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/sobo-sober-best-friend/53a090191e94ac78a67dd0cb01b6ba2393c5214c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/sobo-sober-best-friend/e1260db99ddf3ac16fe0a560e4dd87f11a386eb3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/sobo-sober-best-friend/6778f10d27699611cb221e337562bf59c3a632a9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/sobo-sober-best-friend/91b8aa8de8c7e86b3dcb43d303451a2dbf500651.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/sobo-sober-best-friend/63a74991683e54cc313321e5aa3584a960f5b531.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/sobo-sober-best-friend/d0deb8ff3165199f089e3ff6b63f59b6c3f4018f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/sobo-sober-best-friend/99b2ddc0caee43389a3fd302e471881cfd8ce8c5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/sobo-sober-best-friend/689bbc2b05c45fb080e5715b793eb1285658a7d7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/sobo-sober-best-friend/96e9458e699b1bab5dffec154c20f9129a380483.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/sobo-sober-best-friend/0bcfd267f998dccd185218138c715e65bf74e15b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/sobo-sober-best-friend/bad5c99924ccc93ca85cfe69b618ae6adcd07737.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/sobo-sober-best-friend/5ef3cae8697fe7bc17ad9a260b3bc20852d3c54e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/sobo-sober-best-friend/d257eb2e2ebdd6140851853584a4a2e66ed878bb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/sobo-sober-best-friend/d9132b2cede934a5432e97a3457f25c7ca116164.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/sobo-sober-best-friend/94b1a6d9005847c63af1b80cb563da053e42abee.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/sobo-sober-best-friend/b90f5ff0ca91134ba9466e9e00cae47d12908a22.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/sobo-sober-best-friend/49b5803b88550dc693d2f2cef4e49707648bd5c5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/sobo-sober-best-friend/8ad5038ca6ad3df390c544ac46dbabe0f96f8702.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/sobo-sober-best-friend/86fdea7c9241703eb8c48cde0d2c6a8b25106e85.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/sobo-sober-best-friend/36bcf648a59beb59805840f8e1d6e6f2f4a3a682.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 59",
+            "src": "apps/sobo-sober-best-friend/ca79d4cea0735654d40356412937d32e1f98cc3f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/sobo-sober-best-friend/fec82703bae717f3417be0657b2cd5cbf8cc988a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/sobo-sober-best-friend/67b52bca5d7e00b731a2c4d4073b6cdfae5a675e.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 62",
+            "src": "apps/sobo-sober-best-friend/a32b3a20c812982f0cc1f415f446a022a720aab8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/sobo-sober-best-friend/8a743d6e0303d2333926351892570a6db5d780e7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 64",
+            "src": "apps/sobo-sober-best-friend/96dadcb89a6c45dfdc7c4ecf7f6b80dcb06c88ee.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 65",
+            "src": "apps/sobo-sober-best-friend/2580f6806427e2612b966a3437d00df31e505c7e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 66",
+            "src": "apps/sobo-sober-best-friend/a40e3fd03b70e1a72f15c1258044b1721b176510.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 67",
+            "src": "apps/sobo-sober-best-friend/e58f62fcc95ada1226d7930662376f7beefdc074.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 68",
+            "src": "apps/sobo-sober-best-friend/e81b557429847e195389cb3dfcd3588180f2ec85.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 69",
+            "src": "apps/sobo-sober-best-friend/323ded4ac1151a188454f5572254a095c8d373b9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 70",
+            "src": "apps/sobo-sober-best-friend/61128c0b3a327a9b34d8162fc4899cdc70269ece.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 71",
+            "src": "apps/sobo-sober-best-friend/8181d22257773fd69658d0d025ee88633f470d2c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 72",
+            "src": "apps/sobo-sober-best-friend/f7cd8e3cd0d88c7ce4aabe1fdfe4df619e1c1fee.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 73",
+            "src": "apps/sobo-sober-best-friend/1b4d1c8d8dcc8417b7930292e76b159f7b23774d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 74",
+            "src": "apps/sobo-sober-best-friend/82912eb487a8462efc4bbff5bc214cf1a1dbd60f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 75",
+            "src": "apps/sobo-sober-best-friend/d9dd0991126c13fa2558480f3f3fae585f4f200d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 76",
+            "src": "apps/sobo-sober-best-friend/757302bd3d9844b8da38e389e45ded2b82f62df5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 77",
+            "src": "apps/sobo-sober-best-friend/811299d7c102f5702ad37e9dc9426f37e6631313.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 78",
+            "src": "apps/sobo-sober-best-friend/1f0bfc62c4dad2dfed174a02da3e395e99491759.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 79",
+            "src": "apps/sobo-sober-best-friend/777f3e5b70d31b1d6148f09696baa1268b86e0f4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 80",
+            "src": "apps/sobo-sober-best-friend/b7e2101ce7683a56fd87e33d6ec57227735974d1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 81",
+            "src": "apps/sobo-sober-best-friend/689953bde46bb22533a517ab3baea05d39878cbe.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 82",
+            "src": "apps/sobo-sober-best-friend/261e8b51fdb3c4e00d998f79f65f1f7fb96eeadd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 83",
+            "src": "apps/sobo-sober-best-friend/7047b59f7049f40a09066cb5ff5b976efd2c41d5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 84",
+            "src": "apps/sobo-sober-best-friend/c49c68fe55b42e98ab385097fd47ee1cfc30cded.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 85",
+            "src": "apps/sobo-sober-best-friend/a599abdcb89e9a27888dfb6fcc9d722d5bf6a2f1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 86",
+            "src": "apps/sobo-sober-best-friend/3187b7cc901a0ff1618a4f17b70d898fafc64a0a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 87",
+            "src": "apps/sobo-sober-best-friend/3ab71b344aa4013946747e9d324a9ad70f1ce04d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 88",
+            "src": "apps/sobo-sober-best-friend/4eae3601184e7ab49774c31416358f9aeb1796c4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 89",
+            "src": "apps/sobo-sober-best-friend/8062835d7b4e58bdb5e8b8ac8ffd11bf3c6f6ef9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 90",
+            "src": "apps/sobo-sober-best-friend/0f61ef94f2d36c4ca77f0d95febdf90227ea63e8.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 91",
+            "src": "apps/sobo-sober-best-friend/35f5c5109858d2a489ba3d175bfcccdc78ff3756.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 92",
+            "src": "apps/sobo-sober-best-friend/30e77ff66b345e63ac1304f4398218a6d97003f2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 93",
+            "src": "apps/sobo-sober-best-friend/7702d22a9ea73c1c92566a3c691bf11146e92732.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 94",
+            "src": "apps/sobo-sober-best-friend/eedcfb92017da047b09a6fc510cf30d086fdee4b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 95",
+            "src": "apps/sobo-sober-best-friend/2d66a2bdd81281dfa48b8a779e90d6da3f74530f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 96",
+            "src": "apps/sobo-sober-best-friend/4db49d6d8da4c1fc0e4f70426b1c9c26ca046315.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 97",
+            "src": "apps/sobo-sober-best-friend/e879fdc3d88d83338fb53541e3a6d2762781cabc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 98",
+            "src": "apps/sobo-sober-best-friend/75d84fdd96aa7ba1ce265d3b1590799f93269738.mp4",
+            "is_video": true
           }
         ]
       }
