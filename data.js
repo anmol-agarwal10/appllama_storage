@@ -19443,6 +19443,434 @@ window.APP_DATA = [
     ]
   },
   {
+    "id": "875280793",
+    "slug": "namaz-learn-salat-salah",
+    "name": "Namaz: Learn Salat & Salah",
+    "subtitle": "Muslim Prayer Step by Step",
+    "publisher": "",
+    "icon": "apps/namaz-learn-salat-salah/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$9.99",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.7",
+    "ratings_count": "1.6K",
+    "rank": "#1",
+    "total_screens": 75,
+    "stills_count": 73,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/namaz-learn-salat-salah/9b35fedc490a58bfcc0dc11127b461f1e0769f99.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/namaz-learn-salat-salah/69acc0ab50b90a6ca85f623710c4a8f67e118559.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/namaz-learn-salat-salah/bf4cc9d21f2fd0e390eca8da736c2a170359d653.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/namaz-learn-salat-salah/558f563792f217a72a2ee0a813e5070f17cae8aa.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/namaz-learn-salat-salah/111c5c62fe6d059ee640fd537e449ba81fd6fc69.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/namaz-learn-salat-salah/1ec1c8dfb30a7afab64999077040f4a2c5f23dce.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/namaz-learn-salat-salah/92bcde53aee489de9f1add4984c473af1d8fa0fa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/namaz-learn-salat-salah/ae0140989b1106a5a5f24ca0279687d9e9730d02.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/namaz-learn-salat-salah/8e359edcb3024719e9350315b35fc5f78e4fd8a2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/namaz-learn-salat-salah/6781f1f4918457d2607fc15189c3fd2356ff9951.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/namaz-learn-salat-salah/88d826d00185e40b9fbba868f334d53312bb5c50.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/namaz-learn-salat-salah/bf57ac83b203a56d0cf3bca0ad34704f4bcb5360.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/namaz-learn-salat-salah/80532a6b78a1891cf32663434e9e1a9a50ca7880.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/namaz-learn-salat-salah/bb5ae918060c60d96673cecbf0876af777bedda8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/namaz-learn-salat-salah/ae68fc9e424fb49e7d1d2a83f124677889fea149.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/namaz-learn-salat-salah/4f58134294a1b41967d929ed4879daa572259df4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/namaz-learn-salat-salah/69a341ad590365def69f98c16ea05938fcf0df19.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/namaz-learn-salat-salah/d16d0660e589c197a29aa0bbc315c3a9731f33f4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/namaz-learn-salat-salah/af52ad18a283ea865fb469cc661b539a815dc174.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/namaz-learn-salat-salah/1b8fcdabef706f330fb82c03e325d3aae2f911eb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/namaz-learn-salat-salah/be96a2d47c873f39c2bc0614c91bdc6083d13ff6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/namaz-learn-salat-salah/a7e572c91ef2da4154d40fd4894561d57fddf3ac.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/namaz-learn-salat-salah/eb0a58b8cee70187ea4e2669ad6a46e4405db3a7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/namaz-learn-salat-salah/a7619fc94cd26dcaf9488326dec2b4ae3cd9eb9d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/namaz-learn-salat-salah/269112fa3125a322967ff805da75c4d59c0785a3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/namaz-learn-salat-salah/94d993450a411a24615f902d2cfec64bfea5bbef.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/namaz-learn-salat-salah/6a0b86f71e66545a378a58a70d5009376e6d2e3e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/namaz-learn-salat-salah/fbe085d15b8140d1778cb364fd0be9d2c3172140.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/namaz-learn-salat-salah/f3706349a4276076e1764483a59aaee88b68a48a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/namaz-learn-salat-salah/cd57b8dc128adb19bc7d9936fdd32bcaaaf1444a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/namaz-learn-salat-salah/d6665a99002387f43a8eb60195acf0c352f3b16a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/namaz-learn-salat-salah/fdec788e1cce19d9b9ae0aae173286004cdad156.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/namaz-learn-salat-salah/a9e12cd955fc5bcd7efe05be2f632f45f75cd97d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/namaz-learn-salat-salah/91cc925a72f824627ae99cd2fd5fedd274089914.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/namaz-learn-salat-salah/ecaf2b5a4d10253b091614b1f2c4b959c1468a49.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/namaz-learn-salat-salah/151f19797b6411a402c613dfc2bcc01ac80eb00a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/namaz-learn-salat-salah/a7453c43791067c461889aec7f9d7585d5b168d3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/namaz-learn-salat-salah/0dbad35c0fd9bab3429d901776467f8b5c1db053.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/namaz-learn-salat-salah/f4110bdd2ca7d18d645d103b5934ea7c51289154.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/namaz-learn-salat-salah/4e0a67ae81bef0e10f8ab27d6a1befc233ac6bc3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/namaz-learn-salat-salah/8800b0e9c63df79a3a82e69127be1a850ba18923.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/namaz-learn-salat-salah/23eab554adb50287bdf6919d17797aa54303704e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/namaz-learn-salat-salah/626e309bc9007f9c1fae99f036d1d78b66dd492b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/namaz-learn-salat-salah/b310adf2b76b1973572c10c284508b629e12f01b.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 45",
+            "src": "apps/namaz-learn-salat-salah/676eaa0ac410202c7b924db8dfda72199303b5be.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/namaz-learn-salat-salah/9015d337d1cdc7ebca949ae0456eaad5b26b6ce3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/namaz-learn-salat-salah/35f0d569caed51ec5858834037d2dde991c62488.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 48",
+            "src": "apps/namaz-learn-salat-salah/3c5bf25d37d62329e08dbe51666972a5a5117531.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/namaz-learn-salat-salah/c7dcc7a14a9b6d951837c48f690c997862725778.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/namaz-learn-salat-salah/5275a091942466a9445e66a14a68217ab786c48f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/namaz-learn-salat-salah/e7c9527d60964a746e767544eb6d61ec5da2e979.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/namaz-learn-salat-salah/a2fee2f8eed36cab013b53202dd3503ee8e79b5c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/namaz-learn-salat-salah/9016dffe580b604c3e998656aa47496f08383153.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/namaz-learn-salat-salah/be26be107e3ea39198f716c7dd4392e4d2e9216d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/namaz-learn-salat-salah/545a0875d4ed7e69a466d81d8a3cab3cf67dd870.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/namaz-learn-salat-salah/29c04eeaa5664a9718a1e2d357a597fb5f0aca97.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/namaz-learn-salat-salah/66ff350e8dd19c7f7d6f4ee23c645008212f51df.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/namaz-learn-salat-salah/35e5a020962996816ec3da6a66c27a43f639f5f4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/namaz-learn-salat-salah/95dd5667cebc35282e85c19d1583d41c7141adcf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/namaz-learn-salat-salah/88fdff0cb4663c239a3d4e572ed21ad3667e15c8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/namaz-learn-salat-salah/5990fffe26dc6b7a9d893d52eae6ff4544dc4245.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 62",
+            "src": "apps/namaz-learn-salat-salah/d3dc1bbb9316075d7a38ba117c068472dc429564.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/namaz-learn-salat-salah/a7bdbcd0520ac73759a3c815fda0ad977d143e0f.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 64",
+            "src": "apps/namaz-learn-salat-salah/6375d2986efbcb777f14ff41887f148431588fd1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 65",
+            "src": "apps/namaz-learn-salat-salah/c4814c5278fa2184aec4d444180f36152358152b.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 66",
+            "src": "apps/namaz-learn-salat-salah/44ca4eee6798a63c54c0e58a13901af3f449cef3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 67",
+            "src": "apps/namaz-learn-salat-salah/0817ade536383641184c360ed0b7d23d0aaf7bf2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 68",
+            "src": "apps/namaz-learn-salat-salah/014e8692e1614ef8d3ede2d74df13602c8b32b34.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 69",
+            "src": "apps/namaz-learn-salat-salah/6fe2382b397c758394488680f3506700fc002580.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 70",
+            "src": "apps/namaz-learn-salat-salah/35eb19c836a66ce013a0ba71d48c9d4c530d2d9c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 71",
+            "src": "apps/namaz-learn-salat-salah/37f9d7f74e74d097b50437e7969899bd15368416.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 72",
+            "src": "apps/namaz-learn-salat-salah/108fff4d6b26d43a2acc608ca87c9f20dda14fd2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 73",
+            "src": "apps/namaz-learn-salat-salah/2a1c93e397235a44c6a47515ebddb893b5f1998b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 74",
+            "src": "apps/namaz-learn-salat-salah/c672c79c034a8259a4566646256e291e0b028490.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 75",
+            "src": "apps/namaz-learn-salat-salah/fd0d6840c03d9b4285311619c7699856024580d9.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6783742855",
     "slug": "neateat-meal-planner",
     "name": "NeatEat - Meal Planner",
@@ -24537,6 +24965,449 @@ window.APP_DATA = [
           {
             "title": "Screen 46",
             "src": "apps/qr-reader-for-iphone/2f5c5032129b9ad17cb887c8fc967243f450bfe0.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1381145375",
+    "slug": "quranic-quran-arabic-learning",
+    "name": "Quranic: Quran Arabic Learning",
+    "subtitle": "Learn Words & Quran Readings",
+    "publisher": "",
+    "icon": "apps/quranic-quran-arabic-learning/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$4.99",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.9",
+    "ratings_count": "4.3K",
+    "rank": "#1",
+    "total_screens": 78,
+    "stills_count": 76,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/quranic-quran-arabic-learning/345b951d4adca13a0ee22a2e2e7b31f9bc59c4df.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/quranic-quran-arabic-learning/78b74ff502bfccc5cbba001afbf2a4ac4017f2d2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/quranic-quran-arabic-learning/ddd037be6df7e71ff54617eb43420d6333840b12.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/quranic-quran-arabic-learning/4b6a37cc6de7ae07848e9aa8bd2ada94e4dafa2e.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/quranic-quran-arabic-learning/f598d785475edbf09a69a13eaf55ae83dcb8de1b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/quranic-quran-arabic-learning/12e87750927512747df1612d6784ff2399111580.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/quranic-quran-arabic-learning/21e45deaaf5e8142562d556088b6623e7f33e858.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/quranic-quran-arabic-learning/9c886c572603a2599fe01e37c5de13f49232a5b8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/quranic-quran-arabic-learning/7d96a0da4d24b182cac9ec4ad9f28123527dd0af.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/quranic-quran-arabic-learning/a049e3940355e6504a0546be8794ae5e69a2f11a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/quranic-quran-arabic-learning/67908c7da080d25107f52c819ab6539b4dcc3330.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/quranic-quran-arabic-learning/92959733b917d2222d94b78b1b1e172f9c01fde7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/quranic-quran-arabic-learning/386d438923d617065619c25423ee5608c1021290.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/quranic-quran-arabic-learning/e770d4505fc0f7b46e31079eac63d3904a5e4a10.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/quranic-quran-arabic-learning/7801b9cd66f6b95a8fa64e6e13b8697d5d9c3ab6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/quranic-quran-arabic-learning/fcd3c2f9e1da9e4c4253884cc60b6876419ec86f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/quranic-quran-arabic-learning/b84668211e1a01b2cbf596c38104f838a0e69844.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/quranic-quran-arabic-learning/c4383a668d2ba44e62e6f6737912820daeb9e224.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/quranic-quran-arabic-learning/f3ba6ff4bec404d5fbb625557ceaad4e1420471b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/quranic-quran-arabic-learning/684cee3f92aad092ed69b2c042ace10a7ee66eed.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/quranic-quran-arabic-learning/4a104a6db2b2829fb23a55a2e704473d0c3a24c1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/quranic-quran-arabic-learning/342321a3fb28c90d41bcc69dfccb0a251ad8e7a7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/quranic-quran-arabic-learning/d1ce680313383488a95b9a3b58e1622d32f3de1c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/quranic-quran-arabic-learning/f586a741a9f971d930b4c7c691060dceb2461337.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/quranic-quran-arabic-learning/48cc4d4385e5ea251cfffe277e40bccb3174898f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/quranic-quran-arabic-learning/07b534a73173805d2e61b86f9c70bbdba5df3735.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/quranic-quran-arabic-learning/0de5be2de3e063e2c8b902d44311fc2fd29e1f1a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/quranic-quran-arabic-learning/0e3d50513e7a2c2ea93effd155fff221a417e4df.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/quranic-quran-arabic-learning/650126c8efb1b9cdf409687344ad44b64e923eb2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/quranic-quran-arabic-learning/ad360748e03e004d884719ce493448a95c1c18ed.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/quranic-quran-arabic-learning/b7d13785901ef34182e2d344ba94c3ce11cd4666.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/quranic-quran-arabic-learning/c165eda9871c20c89c1369f9f5676e893fec8b5e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/quranic-quran-arabic-learning/31535c7ea6726de8d44aaad7389676839d993a1f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/quranic-quran-arabic-learning/e41229ed95a50578396632b85051cd568c730b94.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/quranic-quran-arabic-learning/38fd359aeaa6cb7f1c879b77aa235ceb1d5ba4ab.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/quranic-quran-arabic-learning/3551a6b25693bfee2e99e725e11b865142f71ed7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/quranic-quran-arabic-learning/0d7e7192623f32811db7df29f01ef897edf4c457.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/quranic-quran-arabic-learning/288ef61c254d1bc478f98446f8ddfeec8244c2c5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/quranic-quran-arabic-learning/dcb7461aacf453e9ff82e29e9627ff5aaa3ad6b2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/quranic-quran-arabic-learning/0bfc0cd403bbd6ea9b4bcfc1ac5a29eea130fac4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/quranic-quran-arabic-learning/7e6c73b406945e325a0d1a9ffd321bb42d6b5da8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/quranic-quran-arabic-learning/90883600b2d13c047ea5c3441e8b045c52bdd60b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/quranic-quran-arabic-learning/417f81fcc259e0e8b470e9531a87044316544c2c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/quranic-quran-arabic-learning/4a7069fb66c8a2474b62bc396a05314a910817c8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/quranic-quran-arabic-learning/6dc484c8aae3fb07f813a78ce77729d4661f47c6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/quranic-quran-arabic-learning/8029ddb08835eb17e7d8b56d7762338a56f347cd.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 47",
+            "src": "apps/quranic-quran-arabic-learning/18d37631e96c0c81e0d437bb3f4df843102558a7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/quranic-quran-arabic-learning/643f77c87b5f9637e3dfd65b69383e926b6aa53d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/quranic-quran-arabic-learning/f4f70a568222fa58b8b8c7c20ea9b2d72f74fdfc.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 50",
+            "src": "apps/quranic-quran-arabic-learning/554adc265c31426978bee04950386517e0ecc530.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/quranic-quran-arabic-learning/9b5edd1890ab2094ec5e635bb2d3a951c872b927.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/quranic-quran-arabic-learning/41b9af2b1e16be56122314203b31953bf751c0ff.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/quranic-quran-arabic-learning/7a596051c5a5e6b30f0d4fd72727d09c4f0560d7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/quranic-quran-arabic-learning/7886f1742bb0c630ab52bec40ee1d5250fc2cbcb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/quranic-quran-arabic-learning/c7bf87cfc1fa1799510cb4bfaa183e24999f7d50.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/quranic-quran-arabic-learning/14ff297f65fc6f045da787033b7740875c4be6ff.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/quranic-quran-arabic-learning/3d3c72b341e4719710cafcb439b66a9a28ec73a9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/quranic-quran-arabic-learning/6d26195d101498517965afd2939c1ac445d8b9a9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/quranic-quran-arabic-learning/1d131e3fcd98b7ea31953ffefc1228c86561c208.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/quranic-quran-arabic-learning/4f7b36fcbcf3f8cc67aa8e9bdfa779e8079d9934.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/quranic-quran-arabic-learning/b35520d30fd672b684ee071dba5e3f016a3d36ab.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 62",
+            "src": "apps/quranic-quran-arabic-learning/b9c26cfaee9184c3bd84ecc5f60f45d020d0f35c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/quranic-quran-arabic-learning/9a59fd95720ad555cd2483d1951fc8d1f74098cf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 64",
+            "src": "apps/quranic-quran-arabic-learning/30319d6fcf5f78bf3ddc978ddec41d557464bf72.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 65",
+            "src": "apps/quranic-quran-arabic-learning/b6988c4880c5671d19d50b37fa5619b713e54329.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 66",
+            "src": "apps/quranic-quran-arabic-learning/6eb7a532226b4a4427845399bc0d754adb241168.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 67",
+            "src": "apps/quranic-quran-arabic-learning/ac9ff836ef6357572bc120ba597ada5cd5c1ade0.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 68",
+            "src": "apps/quranic-quran-arabic-learning/41b0a732eb94161bc8e766cccc67e3476dfb0a7c.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 69",
+            "src": "apps/quranic-quran-arabic-learning/4a3783b5a7bc8d8cdc6c1853c419d6167ae44fc5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 70",
+            "src": "apps/quranic-quran-arabic-learning/68b910474cb9feef82643e254ba8d94bbe880f46.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 71",
+            "src": "apps/quranic-quran-arabic-learning/4ddb9806a9825a722f5936c25f587077860bc6d2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 72",
+            "src": "apps/quranic-quran-arabic-learning/61bda922229e37ff9b8a2045a422469ce57402a3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 73",
+            "src": "apps/quranic-quran-arabic-learning/e258900727be56270e7de00cd359c19e45540f87.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 74",
+            "src": "apps/quranic-quran-arabic-learning/0ea0561d647db9aba5662ed8222014d3834f2131.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 75",
+            "src": "apps/quranic-quran-arabic-learning/c813c416763ddda02439b74f3f279fc667f9f2d3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 76",
+            "src": "apps/quranic-quran-arabic-learning/d37156692e922aa487c1d53028bfd36a93cc5308.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 77",
+            "src": "apps/quranic-quran-arabic-learning/593e3bbc1252f8f72439591350337d8111afd61b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 78",
+            "src": "apps/quranic-quran-arabic-learning/0cb1c02a50bb4f2363addaa5b4deabe7028605de.webp",
             "is_video": false
           }
         ]
