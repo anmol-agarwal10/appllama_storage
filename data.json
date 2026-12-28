@@ -6783,6 +6783,589 @@
     ]
   },
   {
+    "id": "1279720052",
+    "slug": "bunpo-language-learning",
+    "name": "Bunpo: Language Learning",
+    "subtitle": "Learn Japanese,Korean,Spanish",
+    "publisher": "",
+    "icon": "apps/bunpo-language-learning/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$75K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.9",
+    "ratings_count": "18.3K",
+    "rank": "#1",
+    "total_screens": 106,
+    "stills_count": 102,
+    "videos_count": 4,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/bunpo-language-learning/0459a083b3b1a01bf9d9088a3aa9ee0463d24000.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/bunpo-language-learning/df55cdd3bac0dc2f48987ab78a711c66ffb48706.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/bunpo-language-learning/66823f698de1fc1428b4f9f9b48b44fd410c0213.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/bunpo-language-learning/ca34914f17dcae4c346c05172cbc14bbf3685316.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/bunpo-language-learning/27a47136996bbe70dbb2fa53fad2571027645889.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/bunpo-language-learning/6edb2bade97c1d6187a038afdc245cf71ac3a768.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/bunpo-language-learning/33c2a0380207b6f5ab664709d584873dff2a1833.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/bunpo-language-learning/41d8c6aecf94027657123cd11b16baa56003d492.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/bunpo-language-learning/64b8a4d4aaef32ceb6e33195d4c62f7a1531bac2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/bunpo-language-learning/9d2cc19edc59dd0b2c1fa094d1b3fba50fe4d235.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/bunpo-language-learning/0d18dc09d978cafba279580a4a2a25159a38fff1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/bunpo-language-learning/3de9688b8589092b194a550cd52bdfa43ae63772.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/bunpo-language-learning/af06fe1a3d2492aeb10422a7d5e4fac8c69475d2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/bunpo-language-learning/eb70f0b345680d2423d9e28901e69a1602e648fc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/bunpo-language-learning/c7457623af9db0360723b72abd40ee4477e5ea4a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/bunpo-language-learning/fc3bd262f645e2bf39736cfba94d6f4f5d32ceaf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/bunpo-language-learning/4c5df51a626e13a1c61f4bdc0ed7d62639981eae.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/bunpo-language-learning/5651a649c6c1650c5d41aac1fb18ae8be8fcd061.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/bunpo-language-learning/3d312bfa609c62a05866e3a8cd90576a4bb61e16.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/bunpo-language-learning/a5bb770d001eff333dca8cacecee113504b48fa0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/bunpo-language-learning/1e2e3bdf3afc65819385bfa1820563c0df4cdc3f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/bunpo-language-learning/f925cf89d896dac62aba03665e6e0e978022d781.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/bunpo-language-learning/862adf333bceff2c612b72bb2b8c2ce81ee7a3b9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/bunpo-language-learning/7a63cbb11b4618b2c766a8a62dbbacb55aa80ffe.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/bunpo-language-learning/00b861d9a2476411d91a40a6920eeb6c81f75d4e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/bunpo-language-learning/b7f6a751525568d508f6cdbff65583c3183e87a3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/bunpo-language-learning/0da6882cad9256341a44b6a01fa1b4b63619ca6f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/bunpo-language-learning/521750d160b2e0bc623e71f40d5a5051c72e9f16.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/bunpo-language-learning/9dd7ace8f7f290dcdd4e654cd80927a01f3de495.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/bunpo-language-learning/338e20c90c58a06cedd4b79fe3ef745ba8b0ad9d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/bunpo-language-learning/1b3d864dada9d40a63d5c1db04dc7d8aca5fa8ef.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/bunpo-language-learning/2ced279f957e52e939bf47ed5103d3943042ec91.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/bunpo-language-learning/664690ef2d167a530d4032cd06f56e3147fd46b3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/bunpo-language-learning/43a359357c5be327fda900598f2755867eac0421.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/bunpo-language-learning/5348e94190051e37fefa8f42565cd66e57e83f10.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/bunpo-language-learning/db098697be69819897b768e61b8f7a8d58f23fe3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/bunpo-language-learning/80562c58f4de52a53773549e06180aaab06df32e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/bunpo-language-learning/198492fe0fcc890eb12acfb0d371cbca65771255.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/bunpo-language-learning/ab40524f64f80cb536860031059155c902b22bc6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/bunpo-language-learning/e77d2f7569f3297e95ee95a839bfbeb768817a6b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/bunpo-language-learning/c51fac7d3f08a449fd1c2028be7b7b2dba229cd5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/bunpo-language-learning/32090cce7133ebc6d9ab3d37fa7afd8efba396cd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/bunpo-language-learning/aa974521ca9ef96aa852f1a862fb6a27b4cad186.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/bunpo-language-learning/552cc2e2a8fafaa538b139d082bf150bf5678164.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/bunpo-language-learning/0ecffaa07152c21b0af473e1c23f5571ced554ac.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/bunpo-language-learning/8f7c7132a81c6cce4f25cffefc1ff1a3a051bf7d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/bunpo-language-learning/89b36b3acd434549512ed6a718e1eb2d0f1d9f08.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/bunpo-language-learning/5d0c2dc58c91e84c96da0bb9c5806e6c87688a8e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/bunpo-language-learning/367ea6954f4c66236e2135d022c161ec9e0c42ad.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/bunpo-language-learning/a8b8364c5d14165a5a645dbd8a50ea50146f9445.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/bunpo-language-learning/78752e9b5e1e7d0ff429a3426186a17731baf024.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/bunpo-language-learning/3c91387ce38a408fcfefb41b9f7e7a40f2264a34.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/bunpo-language-learning/481471640a121820286ec1f078be3da0055ee7b8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/bunpo-language-learning/3564b71d40f60acf92363fb8670e78358b326af7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/bunpo-language-learning/7749749588106436ef2a1a2b6764a5e1cb3db167.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/bunpo-language-learning/e7da067b86b592f2250bcbff66d2c06183abd81c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/bunpo-language-learning/beb5fd1c68debd6fef14a61c8a5971e58d2561e0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/bunpo-language-learning/537d22fc4d9b53f26543fc4b3d44488e8191f73b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/bunpo-language-learning/55b1726668371f626a936ec6b44ad4fd63f3e9b0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/bunpo-language-learning/6e29bcba38df341b4311e03fedac52d720ac6554.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/bunpo-language-learning/87233987686c9d8b19000aea913c737b98233710.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 62",
+            "src": "apps/bunpo-language-learning/bf4aafc9ee06c5b1b9f2411118e8af00900f36da.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/bunpo-language-learning/eabe94a0712b2aed0c89ee9f57f4d6c35faec912.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 64",
+            "src": "apps/bunpo-language-learning/fd30e063e22dabbd120505fca00729eb352f6739.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 65",
+            "src": "apps/bunpo-language-learning/7ea4bc36f0c1bd5287d5073bd9431b8f95e64d0e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 66",
+            "src": "apps/bunpo-language-learning/4c6fc5783ba1391e57636454d88fc3e9bb966755.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 67",
+            "src": "apps/bunpo-language-learning/9d4e796622677f52e7b814082b0f67c100233d7e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 68",
+            "src": "apps/bunpo-language-learning/5e65173b08ef88501436af055b572378233bae3f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 69",
+            "src": "apps/bunpo-language-learning/7b02177d84ca760b92606c6c1ae7404622e45df9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 70",
+            "src": "apps/bunpo-language-learning/ce27d9d6e0da9b9fe232329ff2ca26071f723314.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 71",
+            "src": "apps/bunpo-language-learning/ed822796b8c5c82e3847db21d098fd41b6bdc512.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 72",
+            "src": "apps/bunpo-language-learning/e805b2f17e33a023cd212f634a958765c2a2625e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 73",
+            "src": "apps/bunpo-language-learning/0fcfc84975f4c2c2b61e1925950d1df5631583c5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 74",
+            "src": "apps/bunpo-language-learning/317d56c1a274e252a2c8ca5d8468924382cfa523.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 75",
+            "src": "apps/bunpo-language-learning/cd02c3b90bff8d001a986279eeaa4ff9ecf9629c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 76",
+            "src": "apps/bunpo-language-learning/667d1873e7f9dde7ac8458ff4c853cd46bda5cd8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 77",
+            "src": "apps/bunpo-language-learning/d91848e2b53b254cab428cb54058adeac24d39c5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 78",
+            "src": "apps/bunpo-language-learning/a6ca439856a287d8440917d54fcd9d3bf9a61f4e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 79",
+            "src": "apps/bunpo-language-learning/c9eb4e96e6a7effa82452ca97693a75f5de74925.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 80",
+            "src": "apps/bunpo-language-learning/63d21841b889fb64b74a36effc6b907e2091ba26.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 81",
+            "src": "apps/bunpo-language-learning/b0073b1353cb6e162727d286049bab0d0bcbf373.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 82",
+            "src": "apps/bunpo-language-learning/528dcd626c34d167ec6b07fb250e696fd7807852.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 83",
+            "src": "apps/bunpo-language-learning/73e06e20c62f8256ab2f79a026e1c595b4d9077e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 84",
+            "src": "apps/bunpo-language-learning/2360f51232dda71315751ea1a0a90765482fc7a4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 85",
+            "src": "apps/bunpo-language-learning/3b0da040ba993b3a810489c20069deaf62912675.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 86",
+            "src": "apps/bunpo-language-learning/89161cb6893f2d6c590251025b752d802120f565.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 87",
+            "src": "apps/bunpo-language-learning/b815cca8da13f52ad8691920f8deaf7344bf4028.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 88",
+            "src": "apps/bunpo-language-learning/7ec03416eff0428b55189476d23b28a3d2fa304d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 89",
+            "src": "apps/bunpo-language-learning/a734ea38e14273dce7a3dc80cc3e83a8a8f343ea.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 90",
+            "src": "apps/bunpo-language-learning/7e9a0dc1868be430d20ec6a1ed4a2408991b1187.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 91",
+            "src": "apps/bunpo-language-learning/7ed9b6ed3d1a748e3fd8749733392f2cc16ee046.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 92",
+            "src": "apps/bunpo-language-learning/1f571e739d1d1a0937afed7624c66f9ae8f714de.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 93",
+            "src": "apps/bunpo-language-learning/e9393e8c5b58af0eafaffd11747678b723bd73d6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 94",
+            "src": "apps/bunpo-language-learning/683be4ffea3b1946fac1e7a15852be322b69cd63.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 95",
+            "src": "apps/bunpo-language-learning/922b9e53f56c9d6578e0590cbf24c4b5e56b7660.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 96",
+            "src": "apps/bunpo-language-learning/cb9b98a9bf16dbbc303ae6c3d5bc1b612b824bb9.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 97",
+            "src": "apps/bunpo-language-learning/3aa83b0f6d36578402994d68845b4a2ad014c6b7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 98",
+            "src": "apps/bunpo-language-learning/00f03867fda1ad9c4729c1751a9a07e2aa39cca2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 99",
+            "src": "apps/bunpo-language-learning/928328def28dab69058b7f39de261d91db3ee19e.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 100",
+            "src": "apps/bunpo-language-learning/7a0ff368406afd29151a3d1c13e765837906968c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 101",
+            "src": "apps/bunpo-language-learning/0b4e9284d483dd4606cd3012b4e51a047ab71d3f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 102",
+            "src": "apps/bunpo-language-learning/5e644c41789aa12d9b63b0b8eacd3861676c1ee0.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 103",
+            "src": "apps/bunpo-language-learning/2a60e14aacec5f9f0efa312a13167ad1b49ffba1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 104",
+            "src": "apps/bunpo-language-learning/4c794132460d22b167a8d660317462479b2a0321.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 105",
+            "src": "apps/bunpo-language-learning/718e6c7923f79888064e7c6a815d32f731cc6e1b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 106",
+            "src": "apps/bunpo-language-learning/8d9aec7e9bca0418639bc9da94cbc25a62c8a144.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "202611101538",
     "slug": "caldiet-food-analysis-pal",
     "name": "CalDiet - Food Analysis Pal",
@@ -8582,6 +9165,434 @@
           {
             "title": "Screen 34",
             "src": "apps/doodraw-animated-drawing/ee06950c49a17112d2d50aacbe04399c22f2f2bf.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "570060128",
+    "slug": "duolingo-learn-languages",
+    "name": "Duolingo: Learn Languages",
+    "subtitle": "Spanish, French, Chess & Math",
+    "publisher": "",
+    "icon": "apps/duolingo-learn-languages/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$50M",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.7",
+    "ratings_count": "5.7M",
+    "rank": "#1",
+    "total_screens": 75,
+    "stills_count": 73,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/duolingo-learn-languages/82491e091917b0e07f8c563f649c2caf283fd443.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/duolingo-learn-languages/ae1bc2a67d0caf32df5cb6bff7e56a61b02c4e60.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/duolingo-learn-languages/4e2071180aa6e2d7526a4cd5bd64a40b6e178e66.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/duolingo-learn-languages/fe06c4e4f096474b32fcac64ee1e82baf2eb981a.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/duolingo-learn-languages/02d813e8a9f6b932bfd6cf35ab5dc60bee56db07.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/duolingo-learn-languages/cb7bb02176dfc9a91bbf80b3943412e25270a4cb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/duolingo-learn-languages/18f003bb395ae75bbcbc46845d4bc7753b045132.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/duolingo-learn-languages/bd0c03de30b4122760fb1a302c912c990721d8bd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/duolingo-learn-languages/89c6effbff8df0ceaaf32a68232eb58650e3ac5d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/duolingo-learn-languages/959d90604d33a6e93f43eb310cfcf6073c4298d1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/duolingo-learn-languages/12eae374b71ac373fc417c3773f0f47427089815.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/duolingo-learn-languages/1b7f18ea018d930b1073df9ed521be32122d72ce.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/duolingo-learn-languages/5e797dd3539871e4d87a819ff9fe8e135b01db93.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/duolingo-learn-languages/c025be9d27acef958f9de8d2bea1b89149a51e81.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/duolingo-learn-languages/6a4c3f6c5799604cdb9543832393aed96756d89c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/duolingo-learn-languages/e43fc6603ab6ac51274e9752d25b6b42de249c54.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/duolingo-learn-languages/af6824620efdcd154b98ff8254118f818faf3b1d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/duolingo-learn-languages/6d72aed81b7cf5a5bb7e6f887178c7b7ec8639e2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/duolingo-learn-languages/6e33224443a5e3a9038448c93a877d38f4d67f44.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/duolingo-learn-languages/f964722a023826a65e45cee4fc321d38099ca1bd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/duolingo-learn-languages/40439784b66d899bcbeec5ef7e720126aea10d23.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/duolingo-learn-languages/188156b3755613058da050ad869ab0c92ea4a57e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/duolingo-learn-languages/37a2fa15eec03da834570e7b9669ce75a5746bb2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/duolingo-learn-languages/17d3cbb108a40cb8bc53f9b5b8967f6201757ab3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/duolingo-learn-languages/4f4046cf9e1f04895edff0dc48ed72755f4922fb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/duolingo-learn-languages/e89bd6553af1def77d16caacf65efc0bb6ccf446.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/duolingo-learn-languages/f5862a914101fd21e8b0c3b5ceff1ca4462ab7ad.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/duolingo-learn-languages/fc01733ec4690a604a2bc0d06800fefca6b8a235.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/duolingo-learn-languages/dede458fd9d4bcb400736dca2a2ae247fd4066b7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/duolingo-learn-languages/4c1fc561980027f852377a6211ccee7a75ef1b4a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/duolingo-learn-languages/f3d30458aa20d96d3070cc27431d7709758940dd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/duolingo-learn-languages/64fa20271254c731e0bf02bb1655437248d41d23.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/duolingo-learn-languages/306c71b328bf90919473b996f3406424d8c627a9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/duolingo-learn-languages/ecca81841a6d6a14f3ceb142cea7243910eb2591.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/duolingo-learn-languages/391d0de36363c28b1ca0401c334e29f54ba0fb9f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/duolingo-learn-languages/b1e2ce7d15197eaf53e8957a8c2353e02eed8aaf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/duolingo-learn-languages/cf590e2c9f8c3934c2a6fa62246623f7c9bbfa76.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/duolingo-learn-languages/c18634bbf7cb87229576a89ad136f881f3a5543a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/duolingo-learn-languages/ea1e0543f6c64e361303103be81af98514e44b93.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/duolingo-learn-languages/5f73bf7621a9a2afada29a802032c3cc66a06377.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/duolingo-learn-languages/3b9b6e4cb48877b02811b212fe87329ce7805ba6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/duolingo-learn-languages/1b53e82b4446a26ef5b88e86236b2ed4d3e2a1b9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/duolingo-learn-languages/fb4ec3fff74012748db8abb2e53855f9215e5b00.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/duolingo-learn-languages/013c3b2cbfac830fceac0f38510eef4970937c87.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 45",
+            "src": "apps/duolingo-learn-languages/1923a043c87f5e24b6462965a5226e264fbe1186.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/duolingo-learn-languages/8177d5303ca3b3bea7bf8b852828e3ff6bd2c08c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/duolingo-learn-languages/2977dc8dfebaaa255cb34c814668560d99ed0dc9.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 48",
+            "src": "apps/duolingo-learn-languages/9c6425484b8524aa4ca2b9269d4a6f88aa5d169a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/duolingo-learn-languages/afa58fec1b24ebeba277b2451f0318a7882657b6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/duolingo-learn-languages/f394f5a5f750442094ee67133b1a658bada74d24.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/duolingo-learn-languages/a2e32e3bd92fe605a6999ba29c1c13a61e42b931.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/duolingo-learn-languages/aef8f7b70a418acf9d94e7fdeb110013760cce7d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/duolingo-learn-languages/a0df9f89378f3368189109fa0b71035349f19fde.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/duolingo-learn-languages/79d0fc76249d221bc900bbe23fa2c4cdd1e2a2c8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/duolingo-learn-languages/15794427533c53c81e5daac97731f21a98de9aa5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/duolingo-learn-languages/f684ad31d9969e0ca35abca2b96d411ae03c3b63.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/duolingo-learn-languages/4aebf60d9d2eebcceaa0c62cbcc078f8d2fbaf38.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/duolingo-learn-languages/7931885686111b7fc0b616f2f776100ab9cb1ec9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/duolingo-learn-languages/14709839fa8cfd5c8e6d44647cf171967ae5b624.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/duolingo-learn-languages/27d6c7b899993eba4c4bbf2d59dd3b7936e64f11.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/duolingo-learn-languages/963dfff110c56b8ecf7914f2e52cce3b422bb569.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 62",
+            "src": "apps/duolingo-learn-languages/da9742d9a6bb32f7db87a6bd137d8dfd750ba22c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/duolingo-learn-languages/8f84fa0ef9bc58fe55628f18e5aa98a003fa4aae.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 64",
+            "src": "apps/duolingo-learn-languages/44296b1b3d72e7adb295f320283e4885dba8a05c.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 65",
+            "src": "apps/duolingo-learn-languages/b43a9903c09d7b68a9cb9d36a663af7a3dbc0529.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 66",
+            "src": "apps/duolingo-learn-languages/0e1e9d165fb0e25dcbf249bd9fa244be7c076f7b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 67",
+            "src": "apps/duolingo-learn-languages/971744d95f2862680b0861c041428dde716a2119.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 68",
+            "src": "apps/duolingo-learn-languages/3b668cb47224a0edd2857b8354ec7bec277fa518.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 69",
+            "src": "apps/duolingo-learn-languages/a49fd66e569039167ad907991c471a6b7213aa62.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 70",
+            "src": "apps/duolingo-learn-languages/e9a79439110f1d4973ef96c33890ce3af33779f3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 71",
+            "src": "apps/duolingo-learn-languages/77b346ae954ba944116ed3528f09fee3d7031259.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 72",
+            "src": "apps/duolingo-learn-languages/5c34618fc3e8a71494606e28c8e2a40d7b0fe2cf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 73",
+            "src": "apps/duolingo-learn-languages/d4db82b2fe318084bc269b844576942d8cd6cd29.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 74",
+            "src": "apps/duolingo-learn-languages/27b4ce43b7cb41c57a03b23da50cdc28c7fff58e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 75",
+            "src": "apps/duolingo-learn-languages/7a555d99be9f2b6e961d7964da2a562ab7a9634c.webp",
             "is_video": false
           }
         ]
