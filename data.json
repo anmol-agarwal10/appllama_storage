@@ -16698,6 +16698,374 @@
     ]
   },
   {
+    "id": "493145008",
+    "slug": "headspace-sleep-meditation",
+    "name": "Headspace: Sleep & Meditation",
+    "subtitle": "Mental Health, Stress, Anxiety",
+    "publisher": "",
+    "icon": "apps/headspace-sleep-meditation/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$1.8M",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.8",
+    "ratings_count": "974K",
+    "rank": "#1",
+    "total_screens": 63,
+    "stills_count": 61,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/headspace-sleep-meditation/f20a0199490e7a63fbb5a1e152f0a729713493ca.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/headspace-sleep-meditation/7e51a11c84fa535c729c17611bec9d2f19eff722.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/headspace-sleep-meditation/bcdd38036a680ad06e7251fef8923ca24a0ca6a2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/headspace-sleep-meditation/0eceff187766ab07cb734d953304e2391e5a9ef2.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/headspace-sleep-meditation/20b5c3e2b779981a86b0ba7be087cc33ed63a51f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/headspace-sleep-meditation/8a64993cba617b3b90c42e0552ee1aaeab283313.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/headspace-sleep-meditation/de51a727172a9f29d9a7995e7f6252f905a21eac.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/headspace-sleep-meditation/2d814b02381762507b6c2b692d28c1d12c679a41.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/headspace-sleep-meditation/06e5a23f6a93e27cf717e648e03e4b197479965f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/headspace-sleep-meditation/4f572641bfe3a8cfbad621555a65bafd06009a6b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/headspace-sleep-meditation/8db1f01d5d6cfe80dc73719260c2f9e3c3aeff06.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/headspace-sleep-meditation/f860940f60fe99d5ff60a8e7fcdc7b8af116ed2e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/headspace-sleep-meditation/d5c3161df751600176c9e6f3a91dbafb5b487eec.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/headspace-sleep-meditation/59c2dc46b2c256b07cefeb0d6b8dac7ee637eb60.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/headspace-sleep-meditation/acae7f82809aa016786d2bb0cd87df927ebc3282.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/headspace-sleep-meditation/67a27b8443f29d606712fb11ed2755eaff36547b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/headspace-sleep-meditation/2a44e3cc7b94c13c7fa61e3654a38ff624c1c8f0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/headspace-sleep-meditation/bab4de6d3e60d464162c53e1a83570fba77a3d4b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/headspace-sleep-meditation/9ddb254f9b25443c94b386569f5c341189472fb2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/headspace-sleep-meditation/c75321eb078f50db6ccd866bcb10004960881763.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/headspace-sleep-meditation/63f31bd72a4a480ab3e04e24a0789e8228620503.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/headspace-sleep-meditation/81501805af527a4d56963096fc8ea0a16cb2edb7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/headspace-sleep-meditation/a652321caadb8fd920bf17b566d533e31ea5503a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/headspace-sleep-meditation/4507e8a87fd1327ca6cf55b159f7f27528619bd1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/headspace-sleep-meditation/9798df3243e892e144f9b222d5905c601283e68e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/headspace-sleep-meditation/1b079c5bcfbbc6f4a1f1893195e44a9446de31f8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/headspace-sleep-meditation/f2511ca061ce93a23e014e33bf8c30e3bbe67dce.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/headspace-sleep-meditation/ae83976a7ea5519e808f4cae23c2ee1be63a2717.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/headspace-sleep-meditation/b7e94c9f1e4ab8aeb3df869f957af1af0220884a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/headspace-sleep-meditation/dedf370a29b396d7ebd60a898de4157a6f0cf531.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/headspace-sleep-meditation/f4c6b2f00c83a13b6da7b392b0510a89e3f4971c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/headspace-sleep-meditation/f713fb40047ed5127af267feb3c472c6b5fcfc2c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/headspace-sleep-meditation/2714be0ebef5fe87a81531d19ced7f4bb3b05a53.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/headspace-sleep-meditation/50476e450f43335b875f843c23324608c0899ba0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/headspace-sleep-meditation/5ca135ed94d179a2be76b7bb1da02b585ee8fd20.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/headspace-sleep-meditation/7b9a6dfaf12406619384213f2307f0de0805054d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/headspace-sleep-meditation/fe4f87b37bacf43ce4dbaf72fcd834b681fcf027.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 38",
+            "src": "apps/headspace-sleep-meditation/cd7b3954f2d306c16b260ce04b3aec87e69cb880.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/headspace-sleep-meditation/fac71d780a3876a296efc5e7049183f64535fffb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/headspace-sleep-meditation/7cfcacf3fae3cb4b7a33a6510d67f22fad3d0fc5.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 41",
+            "src": "apps/headspace-sleep-meditation/3984f462c0b453e59eaccae6f859643977e26549.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/headspace-sleep-meditation/154ea8de8b335cf9de5c9d96001045598f9ae8bf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/headspace-sleep-meditation/c10491fdb0a141aee89b9f7a31053777edbe1e7a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/headspace-sleep-meditation/bbed38b848633be29d32c20244d1de1ccc926213.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/headspace-sleep-meditation/4f426f88f24fbc82ba71fe4cf295ce744ddfd71c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/headspace-sleep-meditation/d7d32e890c5d9850142c6cb8326102838895d740.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/headspace-sleep-meditation/b0c0234aa61f0390b5eca5cee4640b3b7cfd8409.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/headspace-sleep-meditation/fb29ab87cea52253ee512884e9b5e99a3d5a17e3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/headspace-sleep-meditation/fc517494c9516febe64b39119cfc33e473d186d6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/headspace-sleep-meditation/2856779dbcac2317444c34b947b47ad66a2a7e9f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/headspace-sleep-meditation/74a324749bf46bc9e1efc6c186f2c40ba2f3a5be.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/headspace-sleep-meditation/a1969fea33a801205eab2185100a6e82aab97fa8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/headspace-sleep-meditation/336fa9054ec0d935edac329ff93ff30af17ed992.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/headspace-sleep-meditation/ba221ba5e47a2d7fd92e62c52724583cb5b588c8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/headspace-sleep-meditation/5cd45e89c55495a16714c45d1fadb2705f1b2753.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/headspace-sleep-meditation/35c983021ef585994f09af83f3e1327da8d3a69b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/headspace-sleep-meditation/eb43ddf3157de175a4402310f777f1707f20b5a8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/headspace-sleep-meditation/034d1c3611c4b9e18c575a0b6127637c3ac721b8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/headspace-sleep-meditation/60f39e4e2e381726f790d69dfbc83027921af947.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/headspace-sleep-meditation/a8896c6dd7297566117f0fdfe6ab3f472d83d41a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/headspace-sleep-meditation/f59f55ab160413ebe29cfeeb98a6337b3b318f45.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 62",
+            "src": "apps/headspace-sleep-meditation/4ac25acaf2706e892ae9e330647e1ecc55fce691.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/headspace-sleep-meditation/aae940349ff2543ba966ccdfb3ac3c9cb84b50bc.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "1491068090",
     "slug": "hiit-down-dog",
     "name": "HIIT | Down Dog",
@@ -31508,6 +31876,574 @@
           {
             "title": "Screen 54",
             "src": "apps/starla-call-the-universe/a7e5134a25653d94189a03ffe0c1008b89a34c8b.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1312926037",
+    "slug": "stoic-journal-mental-health",
+    "name": "stoic. journal & mental health",
+    "subtitle": "AI journaling, Gratitude diary",
+    "publisher": "",
+    "icon": "apps/stoic-journal-mental-health/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$18K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.8",
+    "ratings_count": "36.4K",
+    "rank": "#1",
+    "total_screens": 103,
+    "stills_count": 101,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/stoic-journal-mental-health/1a2724936b2e14a3ded9a5b1bf5067097c351f75.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/stoic-journal-mental-health/1a213ed5f682d89c9b925f3dfe6fb08f1994a0a3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/stoic-journal-mental-health/71613293036596ee2c5196bd30f35424766f7056.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/stoic-journal-mental-health/b06d6741d6b6ec53c20a8d814fa3e4b56bebda15.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/stoic-journal-mental-health/61f62d9e79b20da304258bb371c2c1d090a50faa.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/stoic-journal-mental-health/ac834fa4892029200926979fba02476b9937fd22.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/stoic-journal-mental-health/2a515ba1e3e2e40e2e775eea930fb15d1e3511d7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/stoic-journal-mental-health/259f5df200548fa92e287c79ad4daaaad744d04b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/stoic-journal-mental-health/02b78f43d13fad114d4db1a79d304a8270ad619b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/stoic-journal-mental-health/6aee7353dfa8c5710f35342194d40f999e756909.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/stoic-journal-mental-health/898164c4af6966de1b08cf3919f2d1ed157a753b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/stoic-journal-mental-health/e0a82e9716bba4414ffebcc6ac79f2963a9b99a2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/stoic-journal-mental-health/29df5769749685b200f0dd689b505c95cf36f21f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/stoic-journal-mental-health/73982174887907ab5e3d0bb49b43978dbb54232e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/stoic-journal-mental-health/d1ddc3b181d2b433590e75cd1f19709745f39486.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/stoic-journal-mental-health/6e430ee5a223738a9036c235a24d198749050d6b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/stoic-journal-mental-health/914ba3a0ed237e8d021133970e774b8e560f22a9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/stoic-journal-mental-health/1dc2ab2915a7ae7f5251a5de1f27d28f8588395c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/stoic-journal-mental-health/7f4be6252e31163d010eed954599afef3845e144.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/stoic-journal-mental-health/5c5da3f7982131c0c2345d489536a3565d08b441.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/stoic-journal-mental-health/7ac9d56f98314ae59e2ebe64a9578e99494c8c29.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/stoic-journal-mental-health/e5d0cec8a138296bf19bb9ebecd521b24f499b28.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/stoic-journal-mental-health/f42d69192574c1182e39a4510bf8a0d0a856dc26.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/stoic-journal-mental-health/c0c599237748c9f131da834d13c8de0bbbfe5908.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/stoic-journal-mental-health/fc1f886264c2602f2b81e55ff45145c1a5e30d67.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/stoic-journal-mental-health/e595824b427697d0e48909c5e2ec93cd1e18ea86.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/stoic-journal-mental-health/c0cfdf8e426e85ede80fd42abc9e1dee2c13fe88.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/stoic-journal-mental-health/7570bba9b9dd0f3c233185890d5b6ed8e9a8eb4b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/stoic-journal-mental-health/d4caad63b356d03cac3ad9bdbb982785b4ba8981.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/stoic-journal-mental-health/724e76f6da1ff99af459d31defd57048a5e4e37d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/stoic-journal-mental-health/cf305febe0b2de387ebafaf4c2d4079162a6d22a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/stoic-journal-mental-health/4a015a5e0b51d50def1bfbf0bb439efdb78a2dcc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/stoic-journal-mental-health/0173fce1a3823e67a03f89e604c9bd32e9198965.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/stoic-journal-mental-health/b21f759ce6dd9bf1942c453b40cf1fa570bf9b0b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/stoic-journal-mental-health/c1b2107e1859c87cb9dffd38d56f5eedadd761b1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/stoic-journal-mental-health/2aa128d154d2dafe3ba859634eec3a31ccea3663.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/stoic-journal-mental-health/432dd36627b1f8be440d634b050b47f0667fce7d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/stoic-journal-mental-health/1ac897b8b2e6afa214f59fced97e5eab02a9002a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/stoic-journal-mental-health/f7986c924bd63810c112e9a89bac1b84656eb7c5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/stoic-journal-mental-health/f74559e485d74bc6ffdc3763d1301ed5bacf6a1c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/stoic-journal-mental-health/0f6580e6af326112f66bc625bcc0ad962850a40c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/stoic-journal-mental-health/c8105bbf48f256d3c580aa1ae23519af231a90ed.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/stoic-journal-mental-health/2f558841ac5fbdbdd90c070a02632f3bc39045b3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/stoic-journal-mental-health/6a7e851b4ec4d7fbd0f93a7c7d47f302cee0627d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/stoic-journal-mental-health/9b81c837d4fd09138178e36631a2ea4f5d061195.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/stoic-journal-mental-health/d4f7aa0df867711394da86ca8e5589370d25f27b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/stoic-journal-mental-health/5dd5d396607791f953b098212b933f5373f6ee35.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/stoic-journal-mental-health/7fba5a26e240b58d3ef2d59f14e0650a18b96111.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/stoic-journal-mental-health/cdff299dca3b7dde047cf7af27336c9480b1ed1e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/stoic-journal-mental-health/67fce06a3f19dc4af5fe15b8200417db5522178e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/stoic-journal-mental-health/59758cb1c0a6764bc7a5d5536c2a51539faea584.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/stoic-journal-mental-health/24294c67ce643348c88ca6d63bd9ceadc5c9d811.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/stoic-journal-mental-health/a472f319611b79723a01e646d55ead7f62ea3451.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/stoic-journal-mental-health/087e56fe1f80ffa15b7b6607d92781996cae075c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/stoic-journal-mental-health/c0ea2a2f825e9f4cfe59cf24d8010ff939fa32f5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/stoic-journal-mental-health/047b181a7b3dfa2abdf50d25b67dfd4b5e40586b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/stoic-journal-mental-health/6389d2b1e941fd14f26a1de6ca73b8ca1e2aa1af.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/stoic-journal-mental-health/b3bb688f8529ba292383d3aa4d319ad857f5d5a1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/stoic-journal-mental-health/a979fa11d2d653ca2dec8433619b3acb58a3fe2f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/stoic-journal-mental-health/486710655133f4d471769a5d5091562c94fdefaf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/stoic-journal-mental-health/64ad2ca1698ec60e5d49a9554cd4803d805014e9.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 62",
+            "src": "apps/stoic-journal-mental-health/3a729c20048b7b45087e2622446d87bfed1978ae.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/stoic-journal-mental-health/b2308446cf98d24b23768708ba1121fe7b26b78f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 64",
+            "src": "apps/stoic-journal-mental-health/cceeda539889cf2fe2e29abf2898de9f019e78b2.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 65",
+            "src": "apps/stoic-journal-mental-health/6b7a2ed0c762f562f29661139458b694ad64bbd7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 66",
+            "src": "apps/stoic-journal-mental-health/23021a4cc492207d6d343b7a17a1ee00a875e4b6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 67",
+            "src": "apps/stoic-journal-mental-health/3f76e3c3f287d01418853beea35b587bdd7ae3b8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 68",
+            "src": "apps/stoic-journal-mental-health/d8422d5a88f79cb1eb207bf19fbb8c6239fd014a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 69",
+            "src": "apps/stoic-journal-mental-health/21b2d7af46d86b5db975e7f0cad6119c8f80c7d7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 70",
+            "src": "apps/stoic-journal-mental-health/688fac4131d77711ee9e21bd091e5154af90464f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 71",
+            "src": "apps/stoic-journal-mental-health/547805556a6ed6a6986d679242ce68768b7542c2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 72",
+            "src": "apps/stoic-journal-mental-health/d9c6244e1c0d45d28e1d58029d51ec2b10c38dbf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 73",
+            "src": "apps/stoic-journal-mental-health/21a8a80e7563bd2b2c1494907d21d2a6dd821ffe.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 74",
+            "src": "apps/stoic-journal-mental-health/2bdfeeb4c3e68084993bc68127977ff794dd7647.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 75",
+            "src": "apps/stoic-journal-mental-health/6d16e5a801fee79571680de0106b0971f7d2fa13.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 76",
+            "src": "apps/stoic-journal-mental-health/43b3e74b252518abdc54a5663e20eeb2fdb0ef22.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 77",
+            "src": "apps/stoic-journal-mental-health/c5346b656d56ccb990dc1985a11e9cd3d03c39d3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 78",
+            "src": "apps/stoic-journal-mental-health/f18e501193e2438f34fad1f6c5ec7750806d43c1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 79",
+            "src": "apps/stoic-journal-mental-health/bbffbd39f7e8fa0283900a52c58698eef58939cb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 80",
+            "src": "apps/stoic-journal-mental-health/3d850588c937679dee52f6670f6244abff882800.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 81",
+            "src": "apps/stoic-journal-mental-health/235a591c3ce3f46d6dc44e8b72fdbeec69c8d88e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 82",
+            "src": "apps/stoic-journal-mental-health/a815bedbbfa395febae9530e72c0454790f24fcf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 83",
+            "src": "apps/stoic-journal-mental-health/51c4001fed2e989dd003cc12a0b2fb8d726d5302.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 84",
+            "src": "apps/stoic-journal-mental-health/53f26a433a004dcc8148f614950a624de201be03.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 85",
+            "src": "apps/stoic-journal-mental-health/4cb5b67683036dcaa22b0c3e3f9dcd6cf0230c2c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 86",
+            "src": "apps/stoic-journal-mental-health/65e6afbc92b8033108abe62529cb55e74242e361.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 87",
+            "src": "apps/stoic-journal-mental-health/2bae4b01c4f1f9efc05acf850458a5c026574521.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 88",
+            "src": "apps/stoic-journal-mental-health/e98e002425afd9ed8cb33832b6ec7e0931c2effc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 89",
+            "src": "apps/stoic-journal-mental-health/59adfd815c142f5458c5a7b120f5f4fb4f44b2a8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 90",
+            "src": "apps/stoic-journal-mental-health/f86006db6516e841e2e1e940dfa759733d4bf215.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 91",
+            "src": "apps/stoic-journal-mental-health/ca6fea334cfb60059735bb277f2fdcf45fa523b2.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 92",
+            "src": "apps/stoic-journal-mental-health/f2ed6277ec79cd7c04fefd1ce454d625721d66eb.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 93",
+            "src": "apps/stoic-journal-mental-health/5714e01142391ff4e708e2512ac27e1d8456c53a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 94",
+            "src": "apps/stoic-journal-mental-health/1ad8d65fde1d6d6d174e68fed948f11dc7e8cddc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 95",
+            "src": "apps/stoic-journal-mental-health/e0db346a1fc311c590349529fb3b70e43da3e70b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 96",
+            "src": "apps/stoic-journal-mental-health/ec1f6822c1a2cc5f5462a5069ff0c9634c49e28e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 97",
+            "src": "apps/stoic-journal-mental-health/0d5a567632c7dc92ba4bfd600f976a5e9ee9a811.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 98",
+            "src": "apps/stoic-journal-mental-health/f24290454d3677579534cd9cc4012fde74d403f7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 99",
+            "src": "apps/stoic-journal-mental-health/ea5f9704b4061b444fe9883d53b0222082699156.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 100",
+            "src": "apps/stoic-journal-mental-health/541df179a23de2eb30e9932ebb4823748f99cc20.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 101",
+            "src": "apps/stoic-journal-mental-health/bf4c5048061752cf290526d0e13ddc96636e9ed6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 102",
+            "src": "apps/stoic-journal-mental-health/fddd73fa949444e07367e6a6c9254abcb94b94e2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 103",
+            "src": "apps/stoic-journal-mental-health/007c2d68df2f62491fd0304ce33cf0de02601ba2.webp",
             "is_video": false
           }
         ]
