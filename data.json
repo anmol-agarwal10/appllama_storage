@@ -29277,6 +29277,264 @@
     ]
   },
   {
+    "id": "284993459",
+    "slug": "shazam-find-music-concerts",
+    "name": "Shazam: Find Music & Concerts",
+    "subtitle": "Identify Songs, Live Shows",
+    "publisher": "",
+    "icon": "apps/shazam-find-music-concerts/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$17",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.9",
+    "ratings_count": "8.9M",
+    "rank": "#1",
+    "total_screens": 41,
+    "stills_count": 40,
+    "videos_count": 1,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/shazam-find-music-concerts/37247747dcca4c5d4a7b41c616066adfe8d98dee.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/shazam-find-music-concerts/6fc8f29e3705b6315677593205e1c48cf3ecbe8f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/shazam-find-music-concerts/d4668574cc32894ca6f6dc2193413acbc06e183a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/shazam-find-music-concerts/78615037526ded814146e7b648c1dee57ab5811c.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/shazam-find-music-concerts/11a1523e7e40b78ba8ccf80e17ccaed952f72d1d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/shazam-find-music-concerts/7a36020fc8dabb3e79ae4390eb805efc974471ce.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/shazam-find-music-concerts/885944a68d86090b7c3134ffb151b138b0369ae6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/shazam-find-music-concerts/c84dc0edcdb3f45e7ee11ddc20e245c197f9c294.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/shazam-find-music-concerts/055e58df80f16d2e588a063bce706f7de8eb421e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/shazam-find-music-concerts/c9cc7f2112c2e81a576fc5d153f3408979fd1778.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/shazam-find-music-concerts/1e098bfee3de4e1e9d82b6378d93150ab4afe780.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/shazam-find-music-concerts/985c93877f39e4b46dc504c83d6da1e23db12572.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/shazam-find-music-concerts/34315e4aa67c7905eab2eafa7f831822f735c507.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/shazam-find-music-concerts/5fb7454603ac0bb33b3535bebd709a89e8823a7d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/shazam-find-music-concerts/765075f332096b699af7863b5b9d11719ab3bc40.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/shazam-find-music-concerts/842763183b4d7397c8722fe2095bee94655932c6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/shazam-find-music-concerts/9197e165f7088ba8a78e5390e40a31aa1f03bc8d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/shazam-find-music-concerts/e2d7c9b16dbea8bce10842b6a45a0c0a9d4dda97.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/shazam-find-music-concerts/7055ea4d609a6d39057173acdbc8a1fc8e4e0f72.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/shazam-find-music-concerts/b75268758612ae88e17e0a0702b7ece21b60fcee.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/shazam-find-music-concerts/da33f4f994be2769e5385108cffe0068505f0a12.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/shazam-find-music-concerts/5d2acad95ec7e0e10c59fa29aea3320e1286b9ae.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/shazam-find-music-concerts/d2174b1671772644f9f6ef277bed05c9ee6ca24c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/shazam-find-music-concerts/06abb5e532e1fcf1c02e0d834fb587e83412bc2b.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 25",
+            "src": "apps/shazam-find-music-concerts/e9fa9b4256df0638d7b0b44f2f9264f1a722b9cc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/shazam-find-music-concerts/90dfd0d1b91bc35e601978cb4f4e170c571ee8b0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/shazam-find-music-concerts/e73bfc7e7f5b4959c0bb29de0a34510e053b519a.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 28",
+            "src": "apps/shazam-find-music-concerts/dfe31879d86a63514c3297a34f455c927887fe24.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/shazam-find-music-concerts/a2842ecb2fccf96d2e074d4e6142354305d4091d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/shazam-find-music-concerts/73869311408c695bcce9b7ecf7f4126f6707ffd8.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/shazam-find-music-concerts/e234de1e2682078dd493233ce2618b5b4ebc96f2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/shazam-find-music-concerts/9a2c2ebc2182a910e4712957080011959de29018.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/shazam-find-music-concerts/befec88914f3c9f4e4c3b01c4afdb807dff873c3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/shazam-find-music-concerts/a8901d0f14285c77d437e542807cefc0305d398f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/shazam-find-music-concerts/72b0de718a1f3f78acdd362a95e64504ec1ee031.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/shazam-find-music-concerts/04f7e4a2db8a83b81041dc46a79532e56dcd857b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/shazam-find-music-concerts/7706074a63c39b8c84a9b4d8872a655db076c28e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/shazam-find-music-concerts/a1b173421cb57b1122a364fca6ac88ee32e027b6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/shazam-find-music-concerts/594b524eac65cf3072a0f72caec36de006a3e0b6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/shazam-find-music-concerts/2bafdb5ad2562979992b668f5d5236b480bbf00f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/shazam-find-music-concerts/c986bf3c1ffe04ef3e827eb58c824a7a92e5c4e5.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6745820631",
     "slug": "shots-photo-video-generator",
     "name": "Shots: Photo & Video Generator",
@@ -32444,6 +32702,369 @@
           {
             "title": "Screen 103",
             "src": "apps/stoic-journal-mental-health/007c2d68df2f62491fd0304ce33cf0de02601ba2.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6480136315",
+    "slug": "suno-ai-songs-music-lyrics",
+    "name": "Suno - AI Songs, Music, Lyrics",
+    "subtitle": "AI music & song generator",
+    "publisher": "",
+    "icon": "apps/suno-ai-songs-music-lyrics/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$7M",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.9",
+    "ratings_count": "410K",
+    "rank": "#1",
+    "total_screens": 62,
+    "stills_count": 60,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/suno-ai-songs-music-lyrics/0cea1047fa3b7618f3cd37f4cdb9bc831c2243b2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/suno-ai-songs-music-lyrics/ca7ee9cebae0148a7a898af320cc06810c8386c4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/suno-ai-songs-music-lyrics/0970f03c0069e66eb2d72c3c192d2e16eb0ddc3e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/suno-ai-songs-music-lyrics/9bd61e619da29cbf5458588af075124d07acc77b.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/suno-ai-songs-music-lyrics/4884f3c5a61322203698a1e266d38c6012e06e14.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/suno-ai-songs-music-lyrics/781a821832b732842d923004712f02ed78062ba3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/suno-ai-songs-music-lyrics/308937a1fee5df4a8041ce1926180c80362f21b4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/suno-ai-songs-music-lyrics/03d372723ed1d07de597c873639df8c6a6931f37.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/suno-ai-songs-music-lyrics/3bdda3d37c41804cd49d3ec63349080f761f13d4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/suno-ai-songs-music-lyrics/8c2e09c9a5d8bc047adb901732506962739bca79.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/suno-ai-songs-music-lyrics/47289c8a8e84287d3befa3c8cef9f779a8c8caf1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/suno-ai-songs-music-lyrics/aeac3795c92c269c15351d27d8eb154974df6037.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/suno-ai-songs-music-lyrics/851d0e08b95858b31ec3b691148f18dd2f93815f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/suno-ai-songs-music-lyrics/2ae13d53fd3779129a2681e72be618159e9fe2b8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/suno-ai-songs-music-lyrics/b20390b7811e210a7540d404021255c0c27e7f30.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/suno-ai-songs-music-lyrics/5f66aad8a35f65127f7b4d1fc2fadc1cf8adc1c7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/suno-ai-songs-music-lyrics/0e509de4f91f360faa22fd6433d669a750cbb05f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/suno-ai-songs-music-lyrics/106446e7e8a8276dd88c97af670a9f530c5b0972.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/suno-ai-songs-music-lyrics/6ab49746b686aebfe9a8baeef5eb1cc112ccd24a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/suno-ai-songs-music-lyrics/ee45e03eb386fd7a473f0201ae716e6ff0f1c685.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/suno-ai-songs-music-lyrics/da36585c3b87706c6239204c72983c29e0183ac2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/suno-ai-songs-music-lyrics/d28fa004d020c9570b1b312755b0b1d5cab2fa97.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/suno-ai-songs-music-lyrics/1cd87547be23a8a095dc69944707ffccf6bdfa2b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/suno-ai-songs-music-lyrics/388a3bdc69b74993801b622207fed647c51bc367.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/suno-ai-songs-music-lyrics/c5467b5a63ed78050e35ce52f4c4b86b8b056a49.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/suno-ai-songs-music-lyrics/9be5eb9d47f29db69ad9aa502d8d73d431fffe29.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/suno-ai-songs-music-lyrics/b989a7984585f70c2e580930b489112397987d3e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/suno-ai-songs-music-lyrics/6b3c7ce94b8d2d08c72b657f858415b7c5b12a8e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/suno-ai-songs-music-lyrics/b07d9a559ce43df3c5512602c7f8b5b479e2241a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/suno-ai-songs-music-lyrics/12f9b4285c20740067f765bc31f318c27f3ca35a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/suno-ai-songs-music-lyrics/61b12dbe7e2fa880fb41008c5e81e46683dde983.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/suno-ai-songs-music-lyrics/08a314eb70bc0fedba1ed7142971d1b768e4d5c0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/suno-ai-songs-music-lyrics/403eb1e85606f5dcbd3317d6f5e7ddb736f64692.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/suno-ai-songs-music-lyrics/d438d6ef120cdb426d9551a19ba0d00f226459c4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/suno-ai-songs-music-lyrics/6d2794d08eb8f69f40f0d572c861512828c38234.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/suno-ai-songs-music-lyrics/3445e106611c89da1001c6a561453eca468a4625.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/suno-ai-songs-music-lyrics/d1ff59c940b3dbfbc8966b8ecb9589cdb6ae711e.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 38",
+            "src": "apps/suno-ai-songs-music-lyrics/8f9c27b621d3646ccf0e6383cdf301c6a395bee8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/suno-ai-songs-music-lyrics/e1671507a094d71f855c8673a83cc04d2c92990d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/suno-ai-songs-music-lyrics/e9488e6587382b3f750dfc9cbfd7380746f71be0.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 41",
+            "src": "apps/suno-ai-songs-music-lyrics/85047bf529944c65aa66f27d9a75d018c4130699.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/suno-ai-songs-music-lyrics/0eeab3e8984f043b849311945ef33ac8f23feeb8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/suno-ai-songs-music-lyrics/5c80781193104018a09a91a877bc38e3a9dc1cc9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/suno-ai-songs-music-lyrics/99fc20ee8d955631ba69816dde222358ec839173.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/suno-ai-songs-music-lyrics/bf267b5f3202333ab8d6bd5ef1083df1422f517b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/suno-ai-songs-music-lyrics/57bb456f87b09f1aa6edb11c5ae136ee3f0ab9ac.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/suno-ai-songs-music-lyrics/a1c46b0f2663078a7d7cd2ec711a77c84647a0bd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/suno-ai-songs-music-lyrics/ae949589f612ed0c64cc03257867a95838fcb7a6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/suno-ai-songs-music-lyrics/39accf6be0b18f531b894b6518e2764836745a38.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/suno-ai-songs-music-lyrics/bc6d2eeb2c4f1fcba98ec55d1279e26e425981fd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/suno-ai-songs-music-lyrics/0d1398672b0b04d48df1cc2f687ac5cf62763f7b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/suno-ai-songs-music-lyrics/46d0c2f8e2875d9259ae7b863ab88eb10df71f6c.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/suno-ai-songs-music-lyrics/86e9fc992b0268ea4a2cd5f2ca183098b23cb940.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/suno-ai-songs-music-lyrics/8d13ade96565145fca27af667191112cee44bb62.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/suno-ai-songs-music-lyrics/27839301fe5c5edcf4608050186f717bc9581ed0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/suno-ai-songs-music-lyrics/a4bab59bff43b1149d3bdf7441555507029480d1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/suno-ai-songs-music-lyrics/b8c7b89d2db65c2f3da0e4473a9de4698a49504b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/suno-ai-songs-music-lyrics/a8dfb2e87a21278fc2b96090fbb870872ee2936d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/suno-ai-songs-music-lyrics/f8ef58df4f82230d5f654eb1785327a0bb9299b0.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/suno-ai-songs-music-lyrics/5968961fed166b92b871ee79e01823ceb2be6fb7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/suno-ai-songs-music-lyrics/6acc75967816e71220f839a01613c7612966f567.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 62",
+            "src": "apps/suno-ai-songs-music-lyrics/5afcf342426de8f1df59f275c2d4ac68d360cf18.webp",
             "is_video": false
           }
         ]
