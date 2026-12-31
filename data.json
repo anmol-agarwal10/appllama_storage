@@ -18408,6 +18408,894 @@
     ]
   },
   {
+    "id": "389801252",
+    "slug": "instagram",
+    "name": "Instagram screens, onboarding and paywall",
+    "subtitle": "Videos, creators & friends",
+    "publisher": "",
+    "icon": "apps/instagram/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$60M",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.7",
+    "ratings_count": "29.8M",
+    "rank": "#1",
+    "total_screens": 167,
+    "stills_count": 162,
+    "videos_count": 5,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/instagram/93d472726096735efb449f34d64139231f8e42b8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/instagram/07ee0c98e73be70d674607f9313f06738ade74a3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/instagram/13b6027d0ea76218874e770f98fb11996ba5ac54.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/instagram/6cbafefef201d81b9b30a8778a684a6f7c5ac720.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/instagram/dfd2a4b0957f8dcdb930d35025737b8581761dd4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/instagram/43731ae90895bc7dee0e7b217b96470a8f42d9d9.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/instagram/1e5ec2342667b8adb03ecc31a0ed1f93beaf354f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/instagram/ae652d29cae4a043c680a3c7b1ca235e4dc9724a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/instagram/18452af41dc1af074d07cc46e0794c8c7765830a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/instagram/1b6fe040b5e729574edd8945d28c5d3cadbbcfcc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/instagram/dde228a5bf457d0be87ee983259a9fbb1760b1da.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/instagram/06570769c6a67eeab8d0bcac82b9d8b00719437e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/instagram/a47767306a3807842bbd32e81b174d118755d585.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/instagram/ae167b21add7fae444f64663c6764eb76d2ccecd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/instagram/b9d19549e91e7852dfa7cd03c9a93d84f7cc095c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/instagram/781bebb4b8e08ef6a3bc08bf2260dc50f4efb853.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/instagram/2d87bd5f184dd4225ae1d710fe61a23ad75c78e5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/instagram/e05317f744060bf08f8e25d76f0316f653a40f36.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/instagram/2e1b48fb890fff564528a361007805bd5ffa8546.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/instagram/e364112db253476f328fee1ec58b34d678e16aee.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/instagram/f3f5320d6d6629cb1bee884b9a2ac64d96ca633d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/instagram/5a2071e46c1a2ce6cd6c5762ba2caefd836cfe97.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/instagram/8482870a15f886d77f99df172d3b1a24f9e0ccaf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/instagram/1470ebd5da8bd918030dd821db0b0064a31a0773.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/instagram/7f6cf2494270c9e0c9738c8e3d3749bbdf49d4ec.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/instagram/983b927c553fa739ba550c45f567b89a5bedfcf0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/instagram/7329a14d033bca782aede5358eded32a79c6647a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/instagram/775e781f0e972461543a7a57d1f094d2f997335f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/instagram/5ccf21b8843888efef8964b5ded69178e67e4bbd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/instagram/da089c5146b295cbde3638322af63de91a8ffbdb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/instagram/006adc3f9baa0626a308763f6dbfb59719b4e6e4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/instagram/2d871c0b4cee19eb0edc03f26e5ad77bceaa4932.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/instagram/cc377ebc4f181827b8fb0b4ecb2f02cac616d970.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/instagram/60b4d7f0665a4d40ef82a2971477fba360be3a36.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/instagram/c0f700a022ac920f63d9e589c8f616a930fa1c22.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/instagram/0292070212ebd08ce90a8b6cd8d4ba73e65b8872.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/instagram/30225998dd2b65eb7e514bcc41036aac3e185512.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/instagram/20e56af4255e4cdfa79305f09b5c6c5f09227ec1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/instagram/5292a05ea4aa556b841c2f39e35ded95eed613d4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/instagram/3ceef42eb58806c2ec4ae76caca6762cfd40e9ae.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/instagram/8601ff6da1ba48adc41a8e5920847531f617a214.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/instagram/29579c70c707f770876c0cebb3849576dd633e08.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/instagram/f938665c0230e1f3e23ea91846def9e5cf376e53.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/instagram/780b66e1aeaad7c4dd21e8d8f46368419ad06891.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/instagram/6681aa778260f29a1c3443af2bd6ba9f521ca49b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/instagram/8223dfa22b611f4a1b0a8c8252c0e03504fad46e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/instagram/4df2cdf936fc1f553f14f3336c3467287f9fad12.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/instagram/4f3aa2f342ef90f165c7c4b9cd3c93879e3d77d4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/instagram/17ac6f970a4cf5c735a20bc1b414fad72934e106.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/instagram/c2780b25e28b5f7e03f64c9b9155fc40e1afc6c4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/instagram/44115abc77c1d5074a66464dc4a312536645f4c3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/instagram/6891a1cb47801550ea65b6b43e03443bc9144d2e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/instagram/6b23785d54fd83aba350e9e955667f957ec5b756.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/instagram/9647db55be6e6341d623c4890f321ab3681bf09c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/instagram/eb883c64563d3db532194db5c4f053a4cb476027.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/instagram/8d851fc4eeb9434a199825db75d40c3f1fcc9806.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/instagram/72230e74da3c1f2b4f682bdf8fc492bbae160cbc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/instagram/d46781f33e23555b97fccfc66554df005a6d1654.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/instagram/b8f0552c7b380fa74a34c7381fefe87654c11fee.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/instagram/09b87f987ff79c20003665282c66bfacb2087be3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/instagram/a9947e50e7d6bd6e97cad05d77952b27a14ded9a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 62",
+            "src": "apps/instagram/249de0aa57d456c167db294d4958235278bb7530.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/instagram/c00bd4a7fab8a27a6bdf97d3c7a7fa352696aed1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 64",
+            "src": "apps/instagram/11aaa3eecd1cd29f93896ee17043d11753afbd87.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 65",
+            "src": "apps/instagram/0578afba5037eb82c2c7351b524116a2ad824683.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 66",
+            "src": "apps/instagram/87856adc1828567769bd113183f127f88506f6c6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 67",
+            "src": "apps/instagram/725ff888309a045d9a4264704c90506a7d0fc645.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 68",
+            "src": "apps/instagram/73afec0fbf78f6e88b7166a112b81a21356fcdc2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 69",
+            "src": "apps/instagram/474a81facd06b7ce7b1530d7532d5b81f839d637.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 70",
+            "src": "apps/instagram/b2bf2d2e3c71090d35a6c35b493cc3d9e16779ea.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 71",
+            "src": "apps/instagram/869a6768c8b706ce2842bc802845c9559c1fe84d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 72",
+            "src": "apps/instagram/632ce87fa8df712aa57132555eca94dfcfcdcdfe.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 73",
+            "src": "apps/instagram/64d5d36072297bffab6a52e1e37e7ef6237c16a6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 74",
+            "src": "apps/instagram/9f0b0ceeaccd782122c3b74ad4a269b4437055f6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 75",
+            "src": "apps/instagram/4012c9db5603f71b855096a1cb3c4b2cf82dd443.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 76",
+            "src": "apps/instagram/69971164df82e80260b2a838bc93bb366f94f3cc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 77",
+            "src": "apps/instagram/b7f5f7269d175326cab4f3bd0568fb380966903e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 78",
+            "src": "apps/instagram/5463c2bb91c6e1e19cd1ae636183816d3fdfd777.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 79",
+            "src": "apps/instagram/dc86bd565c64868cce61fd244d3e792e3bc94d7e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 80",
+            "src": "apps/instagram/56fb8c8f58f1f070baf82938f0323c0623e9aca7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 81",
+            "src": "apps/instagram/9f37a0e4496c68a39ed7e696a4e291f8964ef4ba.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 82",
+            "src": "apps/instagram/e82c56a075f862b2e32390cf4db962e20b6d9517.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 83",
+            "src": "apps/instagram/3f58ac02c6c6cb99a291f8232950dffb11b922f8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 84",
+            "src": "apps/instagram/0b3e8461b26776b03453e49136b1b2e73b2c0c59.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 85",
+            "src": "apps/instagram/68984e5d48be96f428a5a04b65ed7f972b8eedbd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 86",
+            "src": "apps/instagram/bb665b38cb4d72c6cfde98e0970561e69dcdd036.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 87",
+            "src": "apps/instagram/4a42e98a5ae3a556e657ad3dc5262c6185a683ad.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 88",
+            "src": "apps/instagram/5263bcb6dd03454bf0bc54ee4a7783631d531eb7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 89",
+            "src": "apps/instagram/88754888dad5b91a402cc647bb45ce3815acfa22.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 90",
+            "src": "apps/instagram/ca72e52296a2206b37374f68a9cc035e31dc125e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 91",
+            "src": "apps/instagram/24bb6a36d7dd3266a4c981b9cf6d26cfb768cd25.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 92",
+            "src": "apps/instagram/a9d0a15898d4662038128aec7c5cfd0f5668e51b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 93",
+            "src": "apps/instagram/3d445a3c0491a48d3a3bccf548eeec8c4e3d2a43.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 94",
+            "src": "apps/instagram/26aeabf1755f555ceb9c54f881bac00f23036247.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 95",
+            "src": "apps/instagram/e317aa461f400b8c211044505b1a283e25dc26ae.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 96",
+            "src": "apps/instagram/4c36411684dee20b3053381a10c26fa8d827a3bc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 97",
+            "src": "apps/instagram/803c88b7a9d0f58a40192586c900c418482c7c62.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 98",
+            "src": "apps/instagram/518f58faea9bae315df25d4d4a02593b8fd8f8fd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 99",
+            "src": "apps/instagram/54062b5a13da158c341d2d2b9dedc658fee3d328.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 100",
+            "src": "apps/instagram/75d87f9994dc14cccea8a9f0a4be3021d33f3a3c.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 101",
+            "src": "apps/instagram/3f110b8eaeb38bdb07f26b11b61f35963e5b509f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 102",
+            "src": "apps/instagram/15083e20e0590fd8f215ee76b471af28f7162224.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 103",
+            "src": "apps/instagram/405f4aa0184c1f50673b0dc12229fde870ef4b7d.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 104",
+            "src": "apps/instagram/1600a8a60db5cddd55d9d22fcb0467715d37a577.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 105",
+            "src": "apps/instagram/f55905b520f6fd2e6300d2b79c75837412e6d724.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 106",
+            "src": "apps/instagram/a2b5ccdb66c9ddec3a48c287e60302c83303b20f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 107",
+            "src": "apps/instagram/4830cd63f85accaf8efa389435e771071e68ff45.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 108",
+            "src": "apps/instagram/0ee85902786670cc521a973eb6769fce563d280e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 109",
+            "src": "apps/instagram/25e2cdfa38092b9ed566611dd0d7b70cbebe9162.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 110",
+            "src": "apps/instagram/0d27d9c15cd072d1c701d69d1c75ae3f62350b95.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 111",
+            "src": "apps/instagram/486d584ca99acc786aff7c709b9727cac42847a8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 112",
+            "src": "apps/instagram/843b36f84bd95793317df87b0230c8cef88952b7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 113",
+            "src": "apps/instagram/34d56112d1575da9e87cae1ec0ecf22dcee76ffe.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 114",
+            "src": "apps/instagram/e3eddd9fceaeb6b9ef5a12e25e1fbe93de18d45c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 115",
+            "src": "apps/instagram/1dda485fe1ff8cc6187e74a669e30661ca6f6abe.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 116",
+            "src": "apps/instagram/f9af0dace31bb8f51a0612c97e430ff28cb5dc46.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 117",
+            "src": "apps/instagram/dcc1efd9d8ba9ad42294ea06a9df6003e7024945.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 118",
+            "src": "apps/instagram/6d1c9518c2cc5db9c679e5cb59b52795074fa8a2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 119",
+            "src": "apps/instagram/c22285b92cff5b12d1205d6a7270ce8331118412.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 120",
+            "src": "apps/instagram/bc77a2bdfc26143c0d577937bc720fcd7e123d25.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 121",
+            "src": "apps/instagram/5adaf132cf009221267074b9e20e9b0776103ab7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 122",
+            "src": "apps/instagram/87ec6acf845349a18f873b8d0b04ebf8548baa00.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 123",
+            "src": "apps/instagram/6de6e99f1a0256ae440f3c33a83047e847798164.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 124",
+            "src": "apps/instagram/0e1dfb5d08a3aa97c5dde9c10bff4eee1e67bb2b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 125",
+            "src": "apps/instagram/243c5a7009a0a31376b1fd83ccf5cfb46efb439e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 126",
+            "src": "apps/instagram/65c2620a5fb3553631c5583124a6754e70ebc151.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 127",
+            "src": "apps/instagram/1a920432164b0f718f8d86a0be3afcf6b8b9f308.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 128",
+            "src": "apps/instagram/8694cc43433ad2e0e1e356378a2bef8ecda4b5be.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 129",
+            "src": "apps/instagram/440b7098686d076b145f99fe8ff0ce2d5664c841.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 130",
+            "src": "apps/instagram/eaf89135caa936517382d04f266260d08db95bb5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 131",
+            "src": "apps/instagram/706e32d0d4669316098fd51a250f41a5abe4b46d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 132",
+            "src": "apps/instagram/83662d60f76a7b954448b4b77892ed5e8579a481.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 133",
+            "src": "apps/instagram/0ba78e159d3d084b27b010fdc8fadaf82b98d823.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 134",
+            "src": "apps/instagram/caa8885a66a00db26a42d99f66fcd2f2fa91a5c0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 135",
+            "src": "apps/instagram/3d26b911aa0831188809efdf430a578ee0e7d1ae.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 136",
+            "src": "apps/instagram/4c56bd51ea4eff5355697e1b3f8b45c5bb0558b7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 137",
+            "src": "apps/instagram/c129c4c51666fd6ae3d58d828efe83bfec7277ef.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 138",
+            "src": "apps/instagram/b16390a82ba10f6944cbc7c646c3af87f5e25269.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 139",
+            "src": "apps/instagram/7cff474b800d108b445586e469564a92e7310602.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 140",
+            "src": "apps/instagram/4e26b80a89a9670d278d2536ea1fa78a30c233e6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 141",
+            "src": "apps/instagram/28df083b39bbb2b468d63af2f4d1820a3b92f96e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 142",
+            "src": "apps/instagram/4f6c6f50d23347823317556bf2de144bb3d5ed0d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 143",
+            "src": "apps/instagram/5c57a2bdf8584cf1323e14a3d589abc52bc7878b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 144",
+            "src": "apps/instagram/ece382b66b77a236c5b98e028b69524534581d1c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 145",
+            "src": "apps/instagram/176864ae12290b669184d19dd70fea1d502c71fb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 146",
+            "src": "apps/instagram/4bf39e28dad9fa7631ae11463a57e5b276e15707.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 147",
+            "src": "apps/instagram/bbc280e58cf9b48086a2f03e3f6e8301b06edab1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 148",
+            "src": "apps/instagram/e57647dbbed9f3adc31f9454a5adad78cc87cc04.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 149",
+            "src": "apps/instagram/d94cf7146ac40c25278897004f2968e599575ebb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 150",
+            "src": "apps/instagram/da67b70b424c2f8c7f3cf464737820fdf6c16d0c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 151",
+            "src": "apps/instagram/cf8a5fc63f85d65d6a482dcb77b3122b0ac28c3c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 152",
+            "src": "apps/instagram/3f705eb8d994039239c3faf2b8abede0d6189560.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 153",
+            "src": "apps/instagram/b6ea4c3484c2617f5023e8d52a6f2bd2f734c099.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 154",
+            "src": "apps/instagram/1f5491d4fb63f4bf35fddc0d19bb11847548ac2d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 155",
+            "src": "apps/instagram/4dac8848721f8a334255366f4450549dd8603bf0.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 156",
+            "src": "apps/instagram/f673e520c63d2ba5c69ec945e76b2d27212b9f8d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 157",
+            "src": "apps/instagram/5dcfefc88a607a21217e372027245c9f2fc15f0a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 158",
+            "src": "apps/instagram/02590b1fceb8415def3c151977ea7dcd5ec26e3d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 159",
+            "src": "apps/instagram/625999b8f69cc2ca8956b54a3b56dcbe590f55f5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 160",
+            "src": "apps/instagram/6a2cb6b7c7468b61fac13c4ebd6464f25ffb59f6.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 161",
+            "src": "apps/instagram/7767e526f183ebf2379682d1f1db78a511eab13b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 162",
+            "src": "apps/instagram/2d0821beed4b772936a79db985718728b5e9e11e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 163",
+            "src": "apps/instagram/926e03b560986f5c84e28a1f11aba91d36289692.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 164",
+            "src": "apps/instagram/e29bbf7edd71a4ec0a0d304e7382c77884dab943.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 165",
+            "src": "apps/instagram/1069cd581ec9ff1c26984bb100a610d543b7d217.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 166",
+            "src": "apps/instagram/d4222280c3a56ae70c4c02711658f7d36ee75018.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 167",
+            "src": "apps/instagram/1acd9ec471ff70c231edfebc44a4ce313c1a493e.mp4",
+            "is_video": true
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "1061859052",
     "slug": "intolive-live-wallpapers",
     "name": "intoLive - Live Wallpapers",
@@ -28066,6 +28954,404 @@
           {
             "title": "Screen 45",
             "src": "apps/relay-quit-lust-addiction/aee0f5410196fda14b5e0d6042700a132395afbe.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6443709020",
+    "slug": "retro-photos-with-friends",
+    "name": "Retro — Photos with Friends",
+    "subtitle": "Memories, Albums & Recaps",
+    "publisher": "",
+    "icon": "apps/retro-photos-with-friends/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$25K",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.8",
+    "ratings_count": "20.2K",
+    "rank": "#1",
+    "total_screens": 69,
+    "stills_count": 68,
+    "videos_count": 1,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/retro-photos-with-friends/4da3de47204638d57ea1ea88c2d5a96e60db0775.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/retro-photos-with-friends/66af127cf934bff9da3c86750482fa432f52f40f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/retro-photos-with-friends/b9fab42a6ad5382289dd055adf1a930e40deac73.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/retro-photos-with-friends/8b175ca0dab1d6ab7d281f177209e5115d6c4a58.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/retro-photos-with-friends/f8548292da2e3dc068d51a5594c66d66094bec60.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/retro-photos-with-friends/1b709bba06a5c49995d8ee45d79f0b7109bc4dea.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/retro-photos-with-friends/2cfb5e0aa9bab4eca7f5fc40c50c299b0e11061b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/retro-photos-with-friends/dbef9eb67e11e0b2082dd328f138a6fe1193b8b7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/retro-photos-with-friends/680422a3788ed462137c76cea121c58afef46e32.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/retro-photos-with-friends/7918ded1364ebd1ed290039133d3472f98c0471c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/retro-photos-with-friends/c826e244380b89fecc9255682cf5d2e466609668.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/retro-photos-with-friends/b277e7bea3b1b4824695cada4b1d5f66a6cb5d36.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/retro-photos-with-friends/6b3a3f91a00fa8ef17ca894c19367d43adc66925.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/retro-photos-with-friends/06124e6e6b733d90209a1572ddf63fc23b66f415.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/retro-photos-with-friends/6c6dbe841150b9b2938eb123c7a336a361ed9ccf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/retro-photos-with-friends/013ab8584d2b739738ea8f5415950f557b937168.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/retro-photos-with-friends/9ca9ed0a4fbd9fb60ec7f1f0d7866c78fbc78b44.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/retro-photos-with-friends/ecdf37909090636e647bd26e67064e17ce7d8352.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/retro-photos-with-friends/22c45675b40691188c06a3b5c0749c0b15b3d19b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/retro-photos-with-friends/cc324de861fd29038fe476bd833772b1ea924aad.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/retro-photos-with-friends/81851b0e833ca0c08324da0f48a1a4a856c2238b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/retro-photos-with-friends/f3ad50c82b1a127ab52af371af005a9dd3f2682e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/retro-photos-with-friends/5e9b198c5dfa2168a54f2b13c9e17004fbe8c2ab.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/retro-photos-with-friends/df399b2447f5a216e5584320d2a23c83a07a27d2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/retro-photos-with-friends/9c365f9b40c2c7db51dbf1544b7ad0d198d7cfcd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/retro-photos-with-friends/1afb7a837708bb84d0e97bd400e397247608660a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/retro-photos-with-friends/28f1ded94f935e799577dd00c26fa146e99fb590.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/retro-photos-with-friends/ce8686a2d960b723382a2d79623dc3f458654337.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/retro-photos-with-friends/a6fd7fd026e3d27a4b422eedeb3594054795144d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/retro-photos-with-friends/25ac03b779215049c41cf9c4b84aa2777a6126e1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/retro-photos-with-friends/a0ffa4e63f3d7c0a7d7ebb4b95fbff334eb33f20.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/retro-photos-with-friends/a743badc0a1769f7fdff519e18ae0b2be08475ea.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/retro-photos-with-friends/524d78fc801ce0d84f958744635871b71e68249d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/retro-photos-with-friends/8da6da85dcf55c43e9731f7bbde7eb986a8016b2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/retro-photos-with-friends/8327cd4932e08981307cf666651112bc39986d15.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/retro-photos-with-friends/6b89e3f8831953ebf6e6038fe5530c67a79ee77d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/retro-photos-with-friends/c929670c05002b114f3a0cb43171938cb4de9ad2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/retro-photos-with-friends/7444d2a33f89756b8b172e53bfbc4d3134ab3043.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/retro-photos-with-friends/388adc5dad8b60be712dd559f649f252b154ed40.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/retro-photos-with-friends/f5f532fe9f0efe9ada49811504c96c547022fe7b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/retro-photos-with-friends/5bfd54ceaf76598d8ccef61cda603efa6d2840c8.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 42",
+            "src": "apps/retro-photos-with-friends/78199741b519a31822a4269e862d0eb45e98c0a8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/retro-photos-with-friends/9cc337e844fe36b9bcd950a20e68ec3f228ebffe.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/retro-photos-with-friends/f87972a66f776eba726d3f77578ec3b2c0b847d7.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 45",
+            "src": "apps/retro-photos-with-friends/79871d01c1d46edd2ac92e46078a43cfd6cc9f06.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/retro-photos-with-friends/e4c3a9729ddf7193548cddb8662d708a51959a58.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/retro-photos-with-friends/0184ea002839aa59fa55cadce586f5902d3471a7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/retro-photos-with-friends/7b0a4ad2d6b6a1e0951e504e2ab69ea9a8dd5a36.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/retro-photos-with-friends/020afb79da5594dbfaedbe0c081b627cb38d1857.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/retro-photos-with-friends/e9219893a3ce23aba482b08e1f971584ef9f4e70.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 51",
+            "src": "apps/retro-photos-with-friends/1ab9ff03ce80b95021d874ebef0d28e29a335f48.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/retro-photos-with-friends/9be6d4b463ecab92a7d7090db36a27ddcc8eb8ac.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/retro-photos-with-friends/4b399459a1bd55c3d9939287f812caaf7d53520a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 54",
+            "src": "apps/retro-photos-with-friends/a036b0bfa16e636615f644908efc60fd14b8fc0a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/retro-photos-with-friends/c3538af9cc32053752b4adda6e0d51c4e85ed6b3.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/retro-photos-with-friends/a2819999b797176250e1be208631005ada9255bc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/retro-photos-with-friends/1b24b7106518779790172ccc6e85b5de353e8ddb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/retro-photos-with-friends/0e376d8b0623bb84c50ed77f43716e25f544b12b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/retro-photos-with-friends/4b0db0dbfdebc7163294ef90bab22d26b2c6177c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/retro-photos-with-friends/4d9223d324a8760b5fa6b13bd9463a22d7d7cd2d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/retro-photos-with-friends/719a36c5633be9e3cef0d669705c57c616db23d1.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 62",
+            "src": "apps/retro-photos-with-friends/30f166de2513ac01a6786162cb0ee3423aba65f8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/retro-photos-with-friends/a690c03a2b82eb1332c52817517a0c552eb22938.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 64",
+            "src": "apps/retro-photos-with-friends/77456e6c345e067a1d9482e27058cb09f9db3e24.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 65",
+            "src": "apps/retro-photos-with-friends/1022bf821934a0806cc2576fd3f4e081f18cceb1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 66",
+            "src": "apps/retro-photos-with-friends/ddccf9174ec7c1707acc649b7e37abc9cc7c367b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 67",
+            "src": "apps/retro-photos-with-friends/997062329f79520081782901f8126e6817a7cd42.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 68",
+            "src": "apps/retro-photos-with-friends/a3ce5699484a320fab258c7ce92c5e7c28594383.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 69",
+            "src": "apps/retro-photos-with-friends/cd7aaf2d90a66b1ce1be9580ad3621441cb6e912.webp",
             "is_video": false
           }
         ]
