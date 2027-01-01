@@ -8201,6 +8201,279 @@
     ]
   },
   {
+    "id": "571800810",
+    "slug": "calm",
+    "name": "Calm screens, onboarding and paywall",
+    "subtitle": "Sleep, Meditation, Relaxation",
+    "publisher": "",
+    "icon": "apps/calm/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$2.5M",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "4.8",
+    "ratings_count": "2M",
+    "rank": "#1",
+    "total_screens": 44,
+    "stills_count": 42,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/calm/d9fb912c6dfe9888ee6b7d366df8bb15f66c80fe.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/calm/39c4eb40c88648f684010c6ccecc432aabd76e32.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/calm/02520aa66e5cc9dce71d433057b42b37a6c8871e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/calm/780812730f0d3cfbc1df888f19fd3cb2a4bb659b.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/calm/896ffba33e4a4059113d3076e9a530c65839ebb1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/calm/d1d1acc7a213ce454e0bec56983b3b336b639e4c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/calm/4d91b8373c3a8d5c222848662adbd4283cc888cf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/calm/2919a46418b3e121014d3aebfd94a43e53eb0ce1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/calm/da30b2118f856f7a826278d4e13032b87895ac03.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/calm/778fd4cbb1ed5a19d763fef7d9a17ba756457f45.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/calm/fb70e92467e0ef773b704f2642a32f7f48174748.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/calm/21a4e70444050e01ed5807661928623ef283d768.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/calm/16f71811b4180f5e85c27cc80bf2575943258e48.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/calm/7813539b8ca0a2e2a0e9ca0bcf9a7cea1fd34ce1.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/calm/644864f97839e5fda24b8be443777a7e40e5a3bb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/calm/670c8b3a88a01b49833522b9395b81137792a09b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/calm/002417dda77791f850871bdfd1ce6c772f92736d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/calm/b4d83ed60d719b61792124124970eb030c2013ae.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/calm/ca895a7f93790dfbc6b1a98c4cf75356813ba874.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/calm/badbe0e6f64da5f551ce4debbd9c2c31baf1fe78.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/calm/f9e1112a9751502f29f5337fe403b31b1dc21311.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/calm/96120f57f19ee264fc8fc51e482526a3f39327c2.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/calm/e458fad94f7915d6e27b80ddc918d95eee8c1674.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/calm/6f771dd92986fb064870858a2bd3ddc54352e93c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/calm/6168560279ddaaedc05b3a4fa3c5a44d47335dd4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/calm/e9fb5dfa2e06436c4a147d2abe08d812b6e6df24.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 27",
+            "src": "apps/calm/bac207a442d87c52040e4ebf6eed2bc5f30502bb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/calm/5e22c4db8714825c73e6e1c3520b590ed3478075.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/calm/c4a22aa6e00e34989a285764164e49680ad07647.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 30",
+            "src": "apps/calm/92e4d0d26557969dda306a223d971aaebe842c9a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/calm/97799c838b83f9c034c1d3966e446a7b3f06a916.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/calm/99fad7b9272192bcd90b630d0ef6f005ad4e2c9e.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/calm/ae1f368210dcfdc9dd677c7e32a53752ae56d060.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/calm/1e4c86fd777a9a2d438e77de212bfd5eec946c97.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/calm/263132df9df577d80fe693e57daf6151b7192dfc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/calm/53824f318edb69af286b039f44c3a37e65d79a31.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/calm/b2bc5da3f2a534c567989e9227f18e7067449a68.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/calm/8a45bd657165ccae41b4acb9ed7dd5e09271dafd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/calm/c4e898077e74da37ebc58d4b65dbd8813e3d6cdd.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/calm/df2c923ae4bf4bb490ffb2b2f40c93477b7c81c8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/calm/285402fa85e7406cee58cdf0b03422e3eedf95b7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/calm/7a0fb8ac752a60e6ad69c570814c2e3308a11e8b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/calm/6007763e6c374e8bdefd0f5c5663b3c93ce3d908.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/calm/0fa23f7a5793b78a2fa22a39942f4207dd360e86.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6756681102",
     "slug": "chappie-ai-email-writer-chat",
     "name": "Chappie AI Email Writer & Chat",
@@ -11641,6 +11914,484 @@
           {
             "title": "Screen 76",
             "src": "apps/filmora-ai-video-editor-maker/2df325be944085ba30d16b50ced4c2502b5d326c.webp",
+            "is_video": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1528595748",
+    "slug": "finch-self-care-pet",
+    "name": "Finch: Self-Care Pet",
+    "subtitle": "Daily Journal & Habit Tracker",
+    "publisher": "",
+    "icon": "apps/finch-self-care-pet/icon.webp",
+    "categories": [
+      "Mobile App"
+    ],
+    "revenue": "$1M",
+    "revenue_period_label": "Revenue • October 2026",
+    "downloads": "1K",
+    "rating": "5",
+    "ratings_count": "782K",
+    "rank": "#1",
+    "total_screens": 85,
+    "stills_count": 83,
+    "videos_count": 2,
+    "flow_categories": [
+      "Welcome",
+      "Onboarding",
+      "Paywall",
+      "Inside the App"
+    ],
+    "total_flows": 4,
+    "flows": [
+      {
+        "name": "Welcome",
+        "full_title": "Welcome Screen",
+        "screens": [
+          {
+            "title": "Screen 01",
+            "src": "apps/finch-self-care-pet/caa417bb03751ae964055f562d595897884f3680.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 02",
+            "src": "apps/finch-self-care-pet/f46f66ecc0a240bf7ffbf96a6c27ddbfe73516c8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 03",
+            "src": "apps/finch-self-care-pet/6a2da4d7b6f584010cae6ed3247e97a0954c7d52.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 04",
+            "src": "apps/finch-self-care-pet/b84e90dbe53859e6c6605d9e2966d01421437d09.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Onboarding",
+        "full_title": "Onboarding",
+        "screens": [
+          {
+            "title": "Screen 05",
+            "src": "apps/finch-self-care-pet/e1189b5a4dffc343336b025a92c5df437d62a69a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 06",
+            "src": "apps/finch-self-care-pet/ed5ab1b46e48ece024462d4f877a188759118a68.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 07",
+            "src": "apps/finch-self-care-pet/e58b4e201f4e61f69e46223764093d83ee384f51.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 08",
+            "src": "apps/finch-self-care-pet/3838046f27b7b69511cf3cb2bbb0ab6e79ed8d3b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 09",
+            "src": "apps/finch-self-care-pet/3f9e0144f30a8014440d9d15ef73f6c281fd392c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 10",
+            "src": "apps/finch-self-care-pet/df7965b56b3800fffa778c39938f3256378b24b8.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 11",
+            "src": "apps/finch-self-care-pet/ee0114146bb4d19f9bc65862f01fbc7188920a10.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 12",
+            "src": "apps/finch-self-care-pet/a5651177dd9f201ef2c1d0a0ae83cd6846a309dc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 13",
+            "src": "apps/finch-self-care-pet/f6fe1616ee25a59f6bef2b2027a325fc4d239b2a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 14",
+            "src": "apps/finch-self-care-pet/7e5ddef9f907931004be5d8be7fecdcb5be56fd7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 15",
+            "src": "apps/finch-self-care-pet/b4afbb6b1f191e3384c6bd463ce2fea81b15c236.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 16",
+            "src": "apps/finch-self-care-pet/2c9fe2a2d17996b9b3429cca3095149baa06b935.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 17",
+            "src": "apps/finch-self-care-pet/9c075b7e104e0cf9a0d9907e97ce029f410626ac.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 18",
+            "src": "apps/finch-self-care-pet/26d8de3602352c8144afa4b53dd8f346b289701e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 19",
+            "src": "apps/finch-self-care-pet/f601bf4b86b1393cf2fd825383b216d34dda9953.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 20",
+            "src": "apps/finch-self-care-pet/b4ec95aa7447d3b22f8c3155565bf5d9d1f1374d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 21",
+            "src": "apps/finch-self-care-pet/f89308f4f93e1edf35c5ac0fda6ce052ffcea615.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 22",
+            "src": "apps/finch-self-care-pet/a9f87bf8786cb7767934ae1d4f905198a4d154f0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 23",
+            "src": "apps/finch-self-care-pet/f015a6e5db500b8d206890b1907258cc3e9b154e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 24",
+            "src": "apps/finch-self-care-pet/d8208ffe532329e3dcc078e392106010d92c1423.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 25",
+            "src": "apps/finch-self-care-pet/e038c1b81851a6ef734ddd6af83628b8ac47214d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 26",
+            "src": "apps/finch-self-care-pet/58977fe461e85faa9680982743a8bfe71aeee737.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 27",
+            "src": "apps/finch-self-care-pet/be38337dacc8e877ec764a2ce0cd6df8b294c1ce.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 28",
+            "src": "apps/finch-self-care-pet/882de52ecf87294b5a0bf587c21e141448134476.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 29",
+            "src": "apps/finch-self-care-pet/b56322b645ce36beabffe417ff630d63c6adb805.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 30",
+            "src": "apps/finch-self-care-pet/5e74f5284a84cc8c19b2e5c80403116b32dd5a36.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 31",
+            "src": "apps/finch-self-care-pet/9c1776605329a16e73fbd44a63a9c42b780f1f3e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 32",
+            "src": "apps/finch-self-care-pet/321bcdad85aa82f52fc99b104eacf35b2d2bd87b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 33",
+            "src": "apps/finch-self-care-pet/a1476ff077241eee66c8781a10e083062535156d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 34",
+            "src": "apps/finch-self-care-pet/611b4816f6670d4c2b16f4fbde38afbfe3d61e25.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 35",
+            "src": "apps/finch-self-care-pet/2c890a1fe42a9001f9c6f563426f175b3d78b230.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 36",
+            "src": "apps/finch-self-care-pet/3ffb6ec3d38f7c72554caf02e6c07722c86b40e5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 37",
+            "src": "apps/finch-self-care-pet/f3c6dc8baf9a73b36a33ac9c718cf42b71d4ffdf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 38",
+            "src": "apps/finch-self-care-pet/6de6c0e207b0f8053ddcceed85b5890b86a913b7.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 39",
+            "src": "apps/finch-self-care-pet/81b35dacf0477e8be5b7b525ecb61301e14c0eb0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 40",
+            "src": "apps/finch-self-care-pet/a78b164447f1e8a7d3097f4ad08b8cb3f082af4a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 41",
+            "src": "apps/finch-self-care-pet/9dcb77b53da966199fcab83ca6739daee79db82b.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 42",
+            "src": "apps/finch-self-care-pet/84ac920771bcb87208178afccaa28f0c23948290.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 43",
+            "src": "apps/finch-self-care-pet/f5073f6d857e4a74fc3ba820e9034c4a035d6c4a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 44",
+            "src": "apps/finch-self-care-pet/eb6d7735de522a833b6ec584bde77e188d6ad4df.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 45",
+            "src": "apps/finch-self-care-pet/063420cfb99d1c744eced279ab199f2c01af08ef.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 46",
+            "src": "apps/finch-self-care-pet/5bf206b52246527afc82eff63fa10a107f20d9b5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 47",
+            "src": "apps/finch-self-care-pet/fb5e683f133d8972c44ddf5ec81c12294b44dc4a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 48",
+            "src": "apps/finch-self-care-pet/488d4f0d1f90512768b212688d6e5b2264bd5764.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 49",
+            "src": "apps/finch-self-care-pet/6e2d63c33330df01b8ad0c1868beaae40aaf405a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 50",
+            "src": "apps/finch-self-care-pet/28d625ba4b4e510d3023d514f271ca03661ee82a.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Paywall",
+        "full_title": "Paywall",
+        "screens": [
+          {
+            "title": "Screen 51",
+            "src": "apps/finch-self-care-pet/03b6668de75e90105ee9c085ee7c6594deede19a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 52",
+            "src": "apps/finch-self-care-pet/714d0f57c492de672c41244cec6f010cc15709d5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 53",
+            "src": "apps/finch-self-care-pet/d53560d8d7f7e943a4407385151f2bc8423adb74.webp",
+            "is_video": false
+          }
+        ]
+      },
+      {
+        "name": "Inside the App",
+        "full_title": "Inside the App",
+        "screens": [
+          {
+            "title": "Screen 54",
+            "src": "apps/finch-self-care-pet/99a15db833506b52aa8ffdabf5405dc7d11c898f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 55",
+            "src": "apps/finch-self-care-pet/790ee7ff085cd8f1db2c28e365ef2bdfa6c8a9b4.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 56",
+            "src": "apps/finch-self-care-pet/448193e5c230a29ec4706860c224ce50f9e03034.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 57",
+            "src": "apps/finch-self-care-pet/96c916a797d73e53fa8872d6b3a5e365c0265774.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 58",
+            "src": "apps/finch-self-care-pet/a849238cf594e905f7ba944489138c1024e8ea9f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 59",
+            "src": "apps/finch-self-care-pet/22e19dc8d63e8c83ab7276a24f22062f5485d36d.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 60",
+            "src": "apps/finch-self-care-pet/1f95f392a4a772ae28fd7aa6422a5c690c99b0de.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 61",
+            "src": "apps/finch-self-care-pet/451aa50c5fe39e908d0ed50f17939034ae675a18.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 62",
+            "src": "apps/finch-self-care-pet/f043e5c6f4eaee455fc1d7fb6ddc465e028e8a1c.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 63",
+            "src": "apps/finch-self-care-pet/bc645213d49713a0580cdd36aff071aa4262d35e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 64",
+            "src": "apps/finch-self-care-pet/39db893d0e2d3068e5a01d1bdfb6469e7c34705e.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 65",
+            "src": "apps/finch-self-care-pet/e6ac861ebe09f207c00dbb931b51587a7e4143cb.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 66",
+            "src": "apps/finch-self-care-pet/88ff9f9a6314c8159175ef78b6e36756f42e13cc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 67",
+            "src": "apps/finch-self-care-pet/217eb08c3ea4a5a18ad8964b4fd12dd19e4c93be.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 68",
+            "src": "apps/finch-self-care-pet/261234cbea7c2a6d4cae467d5eae8d233c0cddca.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 69",
+            "src": "apps/finch-self-care-pet/3899ded1431733fa9c707c7bad551e1618f0608a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 70",
+            "src": "apps/finch-self-care-pet/0b6e27e83f40a45b79412208c41f7a63023eecbc.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 71",
+            "src": "apps/finch-self-care-pet/01a0f93d321e837e388058bae39b55795d350b7f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 72",
+            "src": "apps/finch-self-care-pet/be313a36bdcca2f3d0de0b620b78ff4055be1310.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 73",
+            "src": "apps/finch-self-care-pet/cf5b4ed414f0b1387b3d7aa965044bcb75562ba5.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 74",
+            "src": "apps/finch-self-care-pet/8d2abb2c381bdd5c70c8413e7027d39dde39fb23.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 75",
+            "src": "apps/finch-self-care-pet/31093dc096e5ec193ce99b399aa07f951cc17477.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 76",
+            "src": "apps/finch-self-care-pet/4822cfc2c8a9ed4604d502d7c7cf9dc2f746a555.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 77",
+            "src": "apps/finch-self-care-pet/c50f48fc91015fd05efa0c0f8939d4c457e84fe0.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 78",
+            "src": "apps/finch-self-care-pet/5363e60968e80d2448b03f99430ae2ba78899a9f.mp4",
+            "is_video": true
+          },
+          {
+            "title": "Screen 79",
+            "src": "apps/finch-self-care-pet/792bcb75120f98f54e174c4e1759be4d1bdfc8f6.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 80",
+            "src": "apps/finch-self-care-pet/861535fcc804c444e88722993bef684ac51c7e14.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 81",
+            "src": "apps/finch-self-care-pet/b63b6e7c3fa954a70bf2cf40c8b6a9c124611a9f.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 82",
+            "src": "apps/finch-self-care-pet/59f35353abb3ccc13feb7aac61ec42294db2f609.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 83",
+            "src": "apps/finch-self-care-pet/76193058f2e0b0c3a5f5ae28029ceeb077768e8a.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 84",
+            "src": "apps/finch-self-care-pet/043303a1b865ecd3fe434489ead5dc7433238bbf.webp",
+            "is_video": false
+          },
+          {
+            "title": "Screen 85",
+            "src": "apps/finch-self-care-pet/30748084d40f96bcec3ca6659670c2fd3450724c.webp",
             "is_video": false
           }
         ]
